@@ -3,8 +3,9 @@
 // Checks the data the rebuilt SchoolDetail depends on, and that the page
 // no longer hardcodes audit values:
 //
-// Data (all 434 schools: 148 audited + 286 capture-only — the ASUN proof
-// 8 plus the Nov 20–21 rollout of the remaining 278 D-I schools):
+// Data (all 709 schools: 148 audited + 561 capture-only — the ASUN proof
+// 8 plus the Nov 20–21 rollout of the remaining 278 D-I schools, plus
+// the Nov 20 D-II rollout of 275 schools in 23 conferences):
 //   - the 9 restored fields are populated (heroAssetType, hasScoreboard,
 //     scoreboardPosition, genderBalance, lazyLoading, hasGalleries,
 //     captureDate, screenshotFile, headlineTone)
@@ -17,7 +18,9 @@
 //     where the sweep recorded them, and must not pollute Sheet counts.
 //   - genderBalance has its 3 real variants, not a single hardcoded value
 //   - captureDate is 2026-06-03 for all 148 audited schools
-//     (the 8 capture-only ASUN schools carry 2026-11-20)
+//     (capture-only schools carry 2026-11-20 or 2026-11-14: the 8
+//     ASUN proof schools carry 2026-11-20, all 275 D-II schools
+//     carry 2026-11-20)
 // Lib (src/lib/schoolPage.js):
 //   - themeFor covers the proven cases: Notre Dame ticket push, Purdue
 //     honors, Cincinnati coach, Duke schedule, Dickinson record chase,
@@ -31,7 +34,9 @@
 //     Fort Hays 65, Mount Marty 112) plus the 7 homepage-only audits
 //     from the missing-7 run (142–148), plus the 8 homepage-only
 //     captures from the ASUN proof run (149–156, audited 2026-11-20),
-//     each with media (audio/video/photos/social) and all four pillars
+//     plus the 278 D-I rollout captures (157–434) and the 275 D-II
+//     rollout captures (435–709, audited 2026-11-20), each with media
+//     (audio/video/photos/social) and all four pillars
 // Page (src/pages/SchoolDetail.jsx):
 //   - contains no hardcoded audit values: no 'Image' / 'Balanced' /
 //     'Top' literals in the fields list — every field reads school.*
@@ -61,9 +66,9 @@ function byName(name) {
   return school
 }
 
-// --- data: all 434 populated (148 audited + 286 capture-only) ----------------
-check('schools count', schools.length, 434)
-// Sheet-only fields: the 286 capture-only schools were never in the
+// --- data: all 709 populated (148 audited + 561 capture-only) ----------------
+check('schools count', schools.length, 709)
+// Sheet-only fields: the 561 capture-only schools were never in the
 // Sheet, so these are asserted over the 148 audited schools only.
 // Capture-only schools omit them (undefined), and the page renders '—'.
 // (Nov 14 capture-only records DO carry hasScoreboard, scoreboardPosition,
@@ -76,35 +81,55 @@ for (const f of newFields) {
   check(`field ${f} populated for all audited (missing)`, missing, 0)
 }
 check('hasScoreboard present for all audited', audited.filter((s) => typeof s.hasScoreboard !== 'boolean').length, 0)
-check('hasGalleries present for all 434', schools.filter((s) => typeof s.hasGalleries !== 'boolean').length, 0)
+// hasGalleries is boolean for every school with an athletics homepage.
+// The 3 UPR department pages (707–709) are not athletics homepages and
+// omit hasGalleries (like cms/streaming/NIL/tickets/video) entirely —
+// the page renders '—' for them instead of a Yes/No it never observed.
+const withHomepage = schools.filter((s) => !['UPR Bayamón', 'UPR Mayagüez', 'UPR Río Piedras'].includes(s.name))
+check('hasGalleries present for all 706 homepage schools', withHomepage.filter((s) => typeof s.hasGalleries !== 'boolean').length, 0)
+check('UPR pages omit hasGalleries', schools.filter((s) => ['UPR Bayamón', 'UPR Mayagüez', 'UPR Río Piedras'].includes(s.name) && 'hasGalleries' in s).length, 0)
+check('UPR pages omit cms/streaming/NIL/tickets/video', schools.filter((s) => ['UPR Bayamón', 'UPR Mayagüez', 'UPR Río Piedras'].includes(s.name) && ('cms' in s || 'streaming' in s || 'hasNIL' in s || 'hasTickets' in s || 'hasLiveStream' in s || 'hasVideo' in s)).length, 0)
 check('captureDate is 2026-06-03 for all audited', audited.filter((s) => s.captureDate !== '2026-06-03').length, 0)
-check('captureDate is 2026-11-20 for all 210 Nov 20 capture-only', schools.filter((s) => s.captureOnly && s.captureDate === '2026-11-20').length, 210)
+check('captureDate is 2026-11-20 for all 485 Nov 20 capture-only', schools.filter((s) => s.captureOnly && s.captureDate === '2026-11-20').length, 485)
 check('captureDate is 2026-11-14 for all 76 Nov 14 capture-only', schools.filter((s) => s.captureOnly && s.captureDate === '2026-11-14').length, 76)
 
-// --- capture-only rollout (ids 149–434) --------------------------------------
+// --- capture-only rollout (ids 149–709) --------------------------------------
 // Records built from the live sweeps only: no Sheet row, no editorial
 // audit yet. The page must say so (pending text) instead of rendering
 // empty blocks, and must never claim a field the capture didn't record.
 const captureOnly = schools.filter((s) => s.captureOnly)
-check('capture-only count', captureOnly.length, 286)
-check('capture-only are all Division I', captureOnly.filter((s) => s.div !== 'Division I').length, 0)
+check('capture-only count', captureOnly.length, 561)
+check('capture-only D-I count', captureOnly.filter((s) => s.div === 'Division I').length, 286)
+check('capture-only D-II count', captureOnly.filter((s) => s.div === 'Division II').length, 275)
+check('capture-only D-II ids are 435–709 with no gaps',
+  new Set(captureOnly.filter((s) => s.div === 'Division II').map((s) => s.id)).size === 275 && Math.min(...captureOnly.filter((s) => s.div === 'Division II').map((s) => s.id)) === 435 && Math.max(...captureOnly.filter((s) => s.div === 'Division II').map((s) => s.id)) === 709, true)
 check('capture-only editorial is empty (pending, not invented)',
   captureOnly.filter((s) => (s.love || s.strengths || s.areas || s.loveFull || s.strengthsFull || s.areasFull).trim()).length, 0)
 // Every capture-only school has at least one of heroCopy/headline verbatim.
-// 13 have only one: headline "" at Eastern Michigan, Kansas City, Omaha,
-// Eastern Washington, Abilene Christian, Eastern Kentucky; heroCopy "" at
-// Bethune-Cookman, Northwestern State, UIC, Northern Iowa, Monmouth,
-// North Carolina A&T, Memphis, Charlotte. Eastern Washington's heroCopy is
-// the verbatim first promo tile ("Football Season Tickets Available Now").
+// D-I, 14 have only one: headline "" at Eastern Michigan, Kansas City,
+// Omaha, Eastern Washington, Abilene Christian, Eastern Kentucky;
+// heroCopy "" at Bethune-Cookman, Northwestern State, UIC, Northern Iowa,
+// Monmouth, North Carolina A&T, Memphis, Charlotte. Eastern Washington's
+// heroCopy is the verbatim first promo tile ("Football Season Tickets
+// Available Now").
+// D-II, 63 have only one: headline "" at Wilmington, Emory & Henry,
+// Westmont, Eckerd, Nova Southeastern; heroCopy "" at 58 schools — the
+// whole Northern Sun (11 of 16) and RMAC (12 of 15) plus most of GNAC,
+// Pacific West, Northeast-10 and Sunshine State, where the sweeps record
+// a verbatim headline but no deck/sub-copy.
 check('capture-only heroCopy or headline present (missing both)',
   captureOnly.filter((s) => !(s.heroCopy || '').trim() && !(s.headline || '').trim()).length, 0)
-check('capture-only with both heroCopy and headline', captureOnly.filter((s) => (s.heroCopy || '').trim() && (s.headline || '').trim()).length, 272)
-check('capture-only ids are 149–434 with no gaps',
-  new Set(captureOnly.map((s) => s.id)).size === 286 && Math.min(...captureOnly.map((s) => s.id)) === 149 && Math.max(...captureOnly.map((s) => s.id)) === 434, true)
-check('capture-only CMS is Sidearm 276 / WMT 7 / PrestoSports 2 / omitted 1',
+check('capture-only with both heroCopy and headline', captureOnly.filter((s) => (s.heroCopy || '').trim() && (s.headline || '').trim()).length, 484)
+check('capture-only D-II with both heroCopy and headline', captureOnly.filter((s) => s.div === 'Division II' && (s.heroCopy || '').trim() && (s.headline || '').trim()).length, 212)
+check('capture-only ids are 149–709 with no gaps',
+  new Set(captureOnly.map((s) => s.id)).size === 561 && Math.min(...captureOnly.map((s) => s.id)) === 149 && Math.max(...captureOnly.map((s) => s.id)) === 709, true)
+check('capture-only CMS is Sidearm 537 / WMT 7 / PrestoSports 11 / omitted 6',
   JSON.stringify([captureOnly.filter((s) => s.cms === 'Sidearm Sports').length, captureOnly.filter((s) => s.cms === 'WMT Digital').length, captureOnly.filter((s) => s.cms === 'PrestoSports').length, captureOnly.filter((s) => !s.cms).length]),
-  JSON.stringify([276, 7, 2, 1]))
-const expectedConfCounts = { 'ASUN': 8, 'SWAC': 12, 'Southland': 12, 'MAC': 12, 'Horizon League': 12, 'Big West': 12, 'Northeast': 9, 'Ivy League': 8, 'Ohio Valley': 9, 'Southern': 11, 'Summit League': 8, 'West Coast': 10, 'America East': 9, 'Big Sky': 11, 'CUSA': 10, 'Missouri Valley': 11, 'Patriot League': 10, 'Big South': 9, 'MEAC': 8, 'Mountain West': 10, 'United Athletic': 9, 'Pac-12': 9, 'Atlantic 10': 14, 'Sun Belt': 14, 'MAAC': 13, 'CAA': 13, 'American': 13 }
+  JSON.stringify([537, 7, 11, 6]))
+check('capture-only D-II CMS is Sidearm 261 / PrestoSports 9 / omitted 5',
+  JSON.stringify([captureOnly.filter((s) => s.div === 'Division II' && s.cms === 'Sidearm Sports').length, captureOnly.filter((s) => s.div === 'Division II' && s.cms === 'PrestoSports').length, captureOnly.filter((s) => s.div === 'Division II' && !s.cms).length]),
+  JSON.stringify([261, 9, 5]))
+const expectedConfCounts = { 'ASUN': 8, 'SWAC': 12, 'Southland': 12, 'MAC': 12, 'Horizon League': 12, 'Big West': 12, 'Northeast': 9, 'Ivy League': 8, 'Ohio Valley': 9, 'Southern': 11, 'Summit League': 8, 'West Coast': 10, 'America East': 9, 'Big Sky': 11, 'CUSA': 10, 'Missouri Valley': 11, 'Patriot League': 10, 'Big South': 9, 'MEAC': 8, 'Mountain West': 10, 'United Athletic': 9, 'Pac-12': 9, 'Atlantic 10': 14, 'Sun Belt': 14, 'MAAC': 13, 'CAA': 13, 'American': 13, 'CCAA': 14, 'CACC': 11, 'CIAA': 12, 'Conference Carolinas': 15, 'Great American': 12, 'GLIAC': 11, 'GLVC': 15, 'Great Midwest': 13, 'Lone Star': 18, 'Gulf South': 11, 'SIAC': 15, 'PSAC': 17, 'Mountain East': 11, 'South Atlantic': 12, 'Peach Belt': 10, 'Northern Sun': 16, 'RMAC': 15, 'GNAC': 10, 'Pacific West': 10, 'Northeast-10': 10, 'Sunshine State': 11, 'MIAA': 2, 'Independent': 4 }
 const confCounts = captureOnly.reduce((m, s) => { m[s.conf] = (m[s.conf] || 0) + 1; return m }, {})
 const sortedCounts = (o) => JSON.stringify(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)))
 check('capture-only per-conference counts', sortedCounts(confCounts), sortedCounts(expectedConfCounts))
@@ -153,7 +178,7 @@ const themes = new Set(schools.map((s) => themeFor(s.hero)))
 const known = new Set(['Ticket push', 'Honors / academics', 'Celebration / title', 'Coach / staff', 'Schedule release', 'Game action', 'Event / ceremony', 'Recruiting / roster', 'Identity / brand', 'School news'])
 check('all themes are known', [...themes].filter((t) => !known.has(t)).length, 0)
 
-// --- emphasisFor / pillarSignals / ideasFromSchool for all 434 -------------
+// --- emphasisFor / pillarSignals / ideasFromSchool for all 709 -------------
 let emphasisBad = 0
 let pillarBad = 0
 let ideasBad = 0
@@ -174,9 +199,9 @@ for (const s of schools) {
     if (idea.stealIt === 'Copy the layout, not the copy — adapt what they did to your school.') ideasBad++
   }
 }
-check('emphasisFor valid for all 434 (bad)', emphasisBad, 0)
-check('pillarSignals valid for all 434 (bad)', pillarBad, 0)
-check('ideasFromSchool 1–2 valid ideas for all 434 (bad)', ideasBad, 0)
+check('emphasisFor valid for all 709 (bad)', emphasisBad, 0)
+check('pillarSignals valid for all 709 (bad)', pillarBad, 0)
+check('ideasFromSchool 1–2 valid ideas for all 709 (bad)', ideasBad, 0)
 
 // Spot checks on the derived ideas.
 const nd = ideasFromSchool(byName('Notre Dame Fighting Irish'))
@@ -198,13 +223,14 @@ const fgcuIdeas = ideasFromSchool(byName('Florida Gulf Coast Eagles'))
 check('FGCU ideas carry the Nov 20 capture date', fgcuIdeas.every((i) => i.captureDate === '2026-11-20'), true)
 
 // --- live notes --------------------------------------------------------------
-// 296 schools: the 3 fully audited live (Ohio State 13, Fort Hays 65,
+// 571 schools: the 3 fully audited live (Ohio State 13, Fort Hays 65,
 // Mount Marty 112), the 7 homepage-only audits from the missing-7 run
-// (142–148), the 8 ASUN proof captures (149–156) and the 278 rollout
-// captures (157–434). The original 18 keep per-id checks; the 278 new
-// ones are checked in aggregate (per-id lines for 296 schools would be
-// ~3,000 lines of output).
-check('liveNotes covers exactly 296 schools', Object.keys(liveNotes).length, 296)
+// (142–148), the 8 ASUN proof captures (149–156), the 278 D-I rollout
+// captures (157–434) and the 275 D-II rollout captures (435–709). The
+// original 18 keep per-id checks; the 278 + 275 new ones are checked in
+// aggregate (per-id lines for 571 schools would be ~5,000 lines of
+// output).
+check('liveNotes covers exactly 571 schools', Object.keys(liveNotes).length, 571)
 for (const id of [13, 65, 112, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156]) {
   const n = getLiveNotes(id)
   check(`liveNotes[${id}] exists`, !!n, true)
@@ -231,6 +257,19 @@ for (const id of [13, 65, 112, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151,
     if (!n.steal) bad++
   }
   check('liveNotes[157–434] all present with right date, media, pillars, steal (bad)', bad, 0)
+}
+{
+  // D-II rollout entries 435–709: all Nov 20 captures.
+  let bad = 0
+  for (let id = 435; id <= 709; id++) {
+    const n = getLiveNotes(id)
+    if (!n || n.schoolId !== id) { bad++; continue }
+    if (n.audited !== '2026-11-20') bad++
+    for (const k of ['audio', 'video', 'photos', 'social']) if (!n.media[k]) bad++
+    for (const k of ['tickets', 'sportHub', 'roster', 'giving']) if (!n.pillars[k]) bad++
+    if (!n.steal) bad++
+  }
+  check('liveNotes[435–709] all present with right date, media, pillars, steal (bad)', bad, 0)
 }
 check('no live notes for Nebraska (not audited live)', getLiveNotes(1), null)
 check('liveNotes ids all exist in schools.js',

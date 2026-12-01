@@ -5370,6 +5370,4956 @@ export const liveNotes = {
       },
     steal: 'A branded long-form vertical (\'The Roundhouse\') given its own homepage section with podcast, previews and features, plus NIL as a top-level nav item with its own dropdown — NIL as a first-class destination, not a footer link.',
   },
+  // Cal Poly Humboldt Lumberjacks — id 435 (homepage capture only, Nov 20, 2026)
+  435: {
+    schoolId: 435,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video present via a Contentstream section (All-Axess S3).',
+        photos: 'No photo galleries on the homepage.',
+        social: 'Prominent Contentstream SOCIAL MEDIA section with embedded @humboldtathletics posts.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only, under the GAME-DAY dropdown.',
+        sportHub: 'Story hero on the first win of the season; streaming via CCAA on FloCollege plus CCAA Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named in the body as NIL Influxer Merch.',
+      },
+    steal: 'The embedded social feed paired with an NIL Influxer Merch link — social proof and NIL merch on the same homepage.',
+  },
+  // Cal Poly Pomona Broncos — id 436 (homepage capture only, Nov 20, 2026)
+  436: {
+    schoolId: 436,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video present in a BRONCOS VIDEOS section, though playlist thumbnails rendered blank or title-only.',
+        photos: 'Galleries available via Quick Links only, no gallery section on the homepage.',
+        social: 'FOLLOW THE BRONCOS section with Instagram, X, Facebook, YouTube, TikTok and Threads (@cppbroncos); no feed section on the homepage.',
+      },
+    pillars: {
+        tickets: 'Tickets are prominent: a header icon, Buy Tickets, and a 26-27 season-ticket banner.',
+        sportHub: 'Story hero on the late rally past Biola, 74-73; streaming via FloSports (header Watch icon, footer logo).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage.',
+      },
+    steal: 'A season-ticket banner in the hero area, selling next season while the current story leads.',
+  },
+  // Chico State Wildcats — id 437 (homepage capture only, Nov 20, 2026)
+  437: {
+    schoolId: 437,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No video section on the homepage.',
+        photos: 'Photo galleries present in a THROUGH THE LENS section (4 galleries).',
+        social: 'KEEP UP WITH WHAT\'S HOT section with Instagram and Facebook buttons only, no feed content.',
+      },
+    pillars: {
+        tickets: 'Tickets present via Buy tickets in the Next Home Event panel and a 2025-26 Tickets Link banner.',
+        sportHub: 'Story hero on the push for a third straight West Region Championship; streaming via FloSports with a Live video link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage.',
+      },
+    steal: 'The THROUGH THE LENS gallery section — a named, browsable photo home on the homepage.',
+  },
+  // Cal State Dominguez Hills Toros — id 438 (homepage capture only, Nov 20, 2026)
+  438: {
+    schoolId: 438,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No dedicated video section on the homepage.',
+        photos: 'No galleries; Instagram photo tiles only.',
+        social: 'Instagram Content Stream (#DHORNSUP, @torosathletics) plus footer text links.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only, under GAMEDAY > Tickets/Parking and Buy Tickets Online.',
+        sportHub: 'Story hero on the loss to Hawai\'i Pacific; streaming via FloSports/FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage.',
+      },
+    steal: 'The Instagram Content Stream carrying the photo load where no gallery section exists.',
+  },
+  // Cal State East Bay Pioneers — id 439 (homepage capture only, Nov 20, 2026)
+  439: {
+    schoolId: 439,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video present in a PIONEERS VISUAL MEDIA section (4 videos, all dated May 27, about 6 months old).',
+        photos: 'Galleries via Quick Link only, no gallery section on the homepage.',
+        social: 'Header icons (Instagram, Facebook, X) only; no feed section.',
+      },
+    pillars: {
+        tickets: 'Tickets are prominent: a header icon and Buy Tickets.',
+        sportHub: 'Story hero on the men\'s basketball No. 2 national ranking; streaming via FloSports/FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: Student-Athlete NIL and The Pioneers Exchange.',
+      },
+    steal: 'Leading the homepage with a national ranking story — the ranking itself is the hero.',
+  },
+  // Cal State LA Golden Eagles — id 440 (homepage capture only, Nov 20, 2026)
+  440: {
+    schoolId: 440,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Latest Videos section is empty — There are currently no videos — despite a View More button.',
+        photos: 'Photo galleries present (3 tiles, latest Oct 24).',
+        social: 'Follow Us: Instagram, Facebook and YouTube in a yellow bar, plus footer links; no feed.',
+      },
+    pillars: {
+        tickets: 'Tickets present via TICKETS nav, Buy Tickets and Fan Zone.',
+        sportHub: 'Story hero on the rally to beat Vanguard, under a 2026 DII Men\'s Soccer Championship Tournament Central banner; streaming via FloSports/FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage.',
+      },
+    steal: 'The Tournament Central promo banner above the stories — a championship hub teased from the homepage.',
+  },
+  // Cal State Monterey Bay Otters — id 441 (homepage capture only, Nov 20, 2026)
+  441: {
+    schoolId: 441,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No dedicated video section; only scoreboard Live video links and a Watch button.',
+        photos: 'Photo Galleries section present (3 cards, newest Volleyball vs Menlo College, 13 days old).',
+        social: 'No social presence at all on the homepage — no icons, links or Instagram text anywhere; the only CCAA school with none.',
+      },
+    pillars: {
+        tickets: 'Tickets are prominent: a header Tickets button, Quick Links Tickets, and scoreboard Buy tickets links.',
+        sportHub: 'Story hero on the unbeaten Otters\' 80-64 road win over Chaminade; a Watch button and Live video links, with FloCollege named only as a sponsor graphic.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: Shop Athletic Solutions NIL Store and Shop Influxer NIL and Fan Store.',
+      },
+    steal: 'Dated photo gallery cards (newest 13 days old) — galleries with visible recency.',
+  },
+  // Cal State San Bernardino Coyotes — id 442 (homepage capture only, Nov 20, 2026)
+  442: {
+    schoolId: 442,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video present in a YOTES VIDEO section (3 videos; freshest May 12, two are 2024 games against other schools).',
+        photos: 'No dedicated homepage photo-gallery section; Photo Galleries appears only as a navigation link.',
+        social: 'Extensive mid-homepage social: a YOTES SOCIAL promo tile (Instagram, X, Facebook, Threads, TikTok, YouTube) plus a Content Stream / #10TEAMSONEPACK embedded feed with filters and a LOAD MORE button — the strongest social section in the conference.',
+      },
+    pillars: {
+        tickets: 'Tickets are prominent: a header TICKETS link and a Get Your Tickets Today! / BUY NOW ad tile.',
+        sportHub: 'Story hero on the women\'s volleyball win over #18 Point Loma; streaming via FloCollege (Watch on the CCAA on FloCollege tile).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is prominent: a NIL STORE logo/link in the top-right header, the most NIL-forward homepage in the conference.',
+      },
+    steal: 'The header NIL STORE link plus the six-platform YOTES SOCIAL section with an embedded feed.',
+  },
+  // Cal State San Marcos Cougars — id 443 (homepage capture only, Nov 20, 2026)
+  443: {
+    schoolId: 443,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No dedicated video section; only the scoreboard Live video link for WBB vs Biola.',
+        photos: 'No homepage gallery section or dated gallery cards; only a header Galleries icon link.',
+        social: 'Header only, no embedded feed: Facebook, Twitter/X and Instagram links in the top black strip.',
+      },
+    pillars: {
+        tickets: 'Tickets are prominent: a header Tickets link and scoreboard Buy tickets links.',
+        sportHub: 'Story hero on the men\'s basketball season\'s first win; streaming via FloCollege (logo in the top header bar).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage.',
+      },
+    steal: 'The CSUSM BY THE NUMBERS strip (Fall 2025 GPA 3.324, 43 CCAA titles) — program proof by the numbers on the homepage.',
+  },
+  // Cal State Stanislaus Warriors — id 444 (homepage capture only, Nov 20, 2026)
+  444: {
+    schoolId: 444,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video present and fresh: 10 social-stream videos, newest Nov 17 (Inaugural Trev Tuesday), with Load More Content.',
+        photos: 'No photo-gallery section or Gallery label; story photos only.',
+        social: 'Header/main-nav icon links (Twitter, Facebook, Instagram, YouTube, RSS, Phone) plus a Warriors on Social Media content stream with filters, @StanStateAthletics.',
+      },
+    pillars: {
+        tickets: 'Tickets are absent anywhere on the homepage — no Tickets word or link at all; the only CCAA school with no ticket presence.',
+        sportHub: 'Story hero on the men\'s golf fall finish, ninth in the West Region; streaming via CCAA on FloCollege with live-video links in the scoreboard.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage, though a Stan State Influxer Website Quick Link is present.',
+      },
+    steal: 'The Warriors on Social Media content stream with 10 fresh videos (newest Nov 17) — the freshest video in the conference.',
+  },
+  // Fresno Pacific Sunbirds — id 445 (homepage capture only, Nov 20, 2026)
+  445: {
+    schoolId: 445,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video present in a SUNBIRDS SPORTS SHOW section (Play Video #59, Live from the Sunbird Golf Classic), plus live-video links.',
+        photos: 'Photo galleries link only, in the Fan Zone menu; no gallery grid or preview on the homepage.',
+        social: 'Connect with Us: Instagram, Facebook and Twitter links at the top of the page; no social-stream section on the homepage body.',
+      },
+    pillars: {
+        tickets: 'Tickets present: the splash itself promotes 2026 NCAA Volleyball Regional Tickets, plus a calendar Buy tickets link and TicketSmarter in the Fan Zone menu.',
+        sportHub: 'Story hero on the five-set NCAA Regional volleyball win; streaming via FloCollege (orange Watch Live header button).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage.',
+      },
+    steal: 'The orange Watch Live header button and Watch Live on FloCollege menu link — streaming sold from the header.',
+  },
+  // Menlo Oaks — id 446 (homepage capture only, Nov 20, 2026)
+  446: {
+    schoolId: 446,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video present and fresh: a Videos / Oaks All-Access section with a YouTube channel link and 8 videos, newest Nov 17 (Makolla Toure B, Oak of the Week).',
+        photos: 'A PHOTOS link in the main nav only; no gallery grid or preview on the homepage body.',
+        social: 'Header top-right icons (Facebook, Instagram, YouTube, TikTok, Twitter/X) plus a Social Oaks content stream with filters, @menloathletics.',
+      },
+    pillars: {
+        tickets: 'Tickets present via Ticket Information under Inside Athletics and a scoreboard Buy tickets link.',
+        sportHub: 'Story hero on the tennis ITA national/regional rankings; streaming via FloCollege, named only inside a Social Oaks post, with Live Web Streaming under Game Coverage.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage.',
+      },
+    steal: 'The Oaks All-Access video section (8 videos, newest Nov 17) with a direct YouTube channel link.',
+  },
+  // San Francisco State Gators — id 447 (homepage capture only, Nov 20, 2026)
+  447: {
+    schoolId: 447,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No dedicated video section and the word video does not appear in homepage text; video appears only as clips inside the #CHOMPCITY Instagram stream.',
+        photos: 'Photo galleries present in a GATORS PHOTOS section with a Photo Archives link (3 tiles, freshest Sept 18, 2026).',
+        social: 'Header icons (X, Facebook, Instagram) plus a mid-page #CHOMPCITY content stream with filters, team handles and a LOAD MORE button.',
+      },
+    pillars: {
+        tickets: 'Tickets present via TICKETS in the FANS menu, plus a Season Pass hero slide selling season passes.',
+        sportHub: 'Story hero on the overtime win for the women\'s basketball first win of the season; streaming via FloCollege (CCAA ON FLOCOLLEGE in the FANS menu).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: NAME, IMAGE, & LIKENESS (NIL) in the INSIDE ATHLETICS menu.',
+      },
+    steal: 'The Season Pass hero slide selling season passes inside the story carousel.',
+  },
+  // UC Merced Bobcats — id 448 (homepage capture only, Nov 20, 2026)
+  448: {
+    schoolId: 448,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video present in a dedicated VIDEOS / VIDEOZONE section (4 tiles, all dated Mar 13, all titled from 2022-2023 — nothing newer than 2023).',
+        photos: 'Photo galleries present in a GALLERIES section (5 tiles, including a duplicated Men\'s Volleyball vs. UCLA title).',
+        social: 'Gold Follow Us: bar under the main nav (Facebook, X, Instagram) plus a mid-page #BOBCATS Contentstream with filters, all posts from @ucmercedbobcats.',
+      },
+    pillars: {
+        tickets: 'Tickets are prominent: a gold TICKETS link in the top nav, Box Office in FAN ZONE, and a TICKETS tile in the footer carousel.',
+        sportHub: 'Story hero on the women\'s basketball loss at Western Oregon; a gold WATCH LIVE link (destination go.flocollege.com/teams/uc-merced, though FloCollege is never named on the page).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage or in its menus.',
+      },
+    steal: 'The prominent gold TICKETS top-nav link and Box Office — the most prominent ticket link in the conference.',
+  },
+  // Caldwell Cougars — id 449 (homepage capture only, Nov 20, 2026)
+  449: {
+    schoolId: 449,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No dedicated video section or player; Live video links for upcoming events only.',
+        photos: 'Photo Galleries link in the Fan Zone menu only; no gallery preview or dates on the homepage body.',
+        social: 'Header red bar COUGAR NETWORK with X / Instagram / Facebook / YouTube icons; the homepage Content Stream / COUGAR FAN ZONE section rendered with its heading only and no posts visible.',
+      },
+    pillars: {
+        tickets: 'No standalone Tickets link; TicketSmarter appears twice in menus and as a footer sponsor logo.',
+        sportHub: 'Story hero on the bowlers at the FDU Jersey Jamboree; streaming not named, only generic Live video links and a Live Events menu item.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage.',
+      },
+    steal: 'The COUGAR NETWORK header bar — all four social platforms named in one red strip.',
+  },
+  // Chestnut Hill Griffins — id 450 (homepage capture only, Nov 20, 2026)
+  450: {
+    schoolId: 450,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No dedicated video section; Video links in the scoreboard only.',
+        photos: 'A gallery icon link in the footer only; no gallery preview or dates on the homepage body.',
+        social: 'Mid-page GRIFFIN FAN ZONE with Twitter / Instagram / Facebook FOLLOW US / LIKE US buttons, an embedded Instagram post and a Facebook page plugin; footer icon row too.',
+      },
+    pillars: {
+        tickets: 'TICKETS appears under every sport in the Sports menu (19 occurrences); no standalone homepage tickets button or section.',
+        sportHub: 'Story hero on the Griffins\' first win of the season, with a scoreboard strip above the main navigation; streaming via CACC Network in the main navigation.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage.',
+      },
+    steal: 'The GRIFFIN FAN ZONE with an embedded Instagram post and Facebook plugin, plus a scoreboard strip above the nav.',
+  },
+  // Dominican University New York Chargers — id 451 (homepage capture only, Nov 20, 2026)
+  451: {
+    schoolId: 451,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No video section on the homepage.',
+        photos: 'No photo gallery link or section on the homepage.',
+        social: 'Header and footer Facebook / Twitter / Instagram icons, plus a mid-page Social Stream with Facebook and Instagram tabs; the Instagram tab shows No Posts! with a LOAD MORE link.',
+      },
+    pillars: {
+        tickets: 'Tickets are absent: the word ticket(s) does not appear anywhere in the homepage text.',
+        sportHub: 'Story hero on the Lady Chargers hosting the 13th Annual Regina Rivera Memorial Game; streaming not named — event links are Live stats / Recap / Box Score only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage.',
+      },
+    steal: 'The annual memorial-game hero — a tradition event leading the homepage.',
+  },
+  // Felician Golden Falcons — id 452 (homepage capture only, Nov 20, 2026)
+  452: {
+    schoolId: 452,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No dedicated video section and no photo-gallery section; the Instagram feed includes at least one reel.',
+        photos: 'No photo-gallery section on the homepage.',
+        social: 'Facebook, X, Instagram and YouTube icons in the top-right header, plus a mid-page Instagram section, Stay Connected @felicianathletics, showing 4 posts and a Load More Posts button.',
+      },
+    pillars: {
+        tickets: 'No standalone Tickets button or link; only TicketSmarter - Ticket Resale Marketplace under the Fan Zone menu.',
+        sportHub: 'Story hero on the wrestling trip to the Bridgeport Open; streaming not named in homepage copy, only a footer logo/link to CACC Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named on the homepage.',
+      },
+    steal: 'The mid-page Instagram Stay Connected section with a Load More Posts button.',
+  },
+  // Georgian Court Lions — id 453 (homepage capture only, Nov 20, 2026)
+  453: {
+    schoolId: 453,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No dedicated video section on the homepage.',
+        photos: 'Photo galleries present in a PHOTO GALLERIES section with an ALL GALLERIES link, dated Nov 10-19, 2026 — the freshest galleries in the conference.',
+        social: 'No social icons in the header; Facebook, Twitter, Instagram and YouTube links in the footer only, plus a mid-page #goLions on Instagram section with a FOLLOW US link and 9 posts.',
+      },
+    pillars: {
+        tickets: 'No standalone Tickets button or link; only a Tickets item in the Fan Zone menu.',
+        sportHub: 'Story hero on the Lions hitting the road for the first time this season, presented with a GAME DAY graphic; no streaming platform named on the homepage.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named on the homepage.',
+      },
+    steal: 'Fresh photo galleries (Nov 10-19) with a live countdown ticking to the next game.',
+  },
+  // Goldey-Beacom Lightning — id 454 (homepage capture only, Nov 20, 2026)
+  454: {
+    schoolId: 454,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video present in a LIGHTNING VIDEOS section (6 videos, with a MORE VIDEOS link to YouTube).',
+        photos: 'No photo-gallery section on the homepage; no gallery/photos copy (Flickr appears only in the Fan Zone menu).',
+        social: 'LIGHTNING LINKS Content Stream mid-page, with All/Twitter/Facebook/Instagram/YouTube filters and posts from @GBCLightning, plus a LOAD MORE button.',
+      },
+    pillars: {
+        tickets: 'One Buy tickets link on the homepage, for men\'s basketball at Saint Thomas Aquinas via the opponent\'s TicketSauce page; no home-game ticket link visible.',
+        sportHub: 'Story hero on the volleyball season ending against Mercy at the NCAA Tournament; live-video links go to FloCollege and to CACC Network — the only school in the conference naming two streaming platforms.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named on the homepage.',
+      },
+    steal: 'The LIGHTNING VIDEOS section plus dual streaming names (FloCollege and CACC Network) in the event links.',
+  },
+  // Holy Family University — id 455 (homepage capture only, Nov 20, 2026)
+  455: {
+    schoolId: 455,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video present and fresh — latest entries Oct 31, Oct 28 and Oct 24, 2026 (Volleyball at Jefferson; Luiz Recchimuzzi free kick vs. Chestnut Hill; Volleyball at Dominican).',
+        photos: 'Photo galleries present but stale by comparison — the top three are 2026 Graduation (May 16), 2026 Hall of Fame Ceremony (Apr 16) and 2026 Athletics Banquet (Apr 9), with no fall 2026 gallery in the top three.',
+        social: 'Facebook, X and Instagram icons at top right of the header, a SOCIAL MEDIA tab in the hero area, and Instagram links for each sport in the nav menus.',
+      },
+    pillars: {
+        tickets: 'No Tickets link or ticket presence found on the homepage.',
+        sportHub: 'Story hero on Johnson and Kilian named to the inaugural CACC Sportsmanship Team; streaming not named on the homepage.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named on the homepage.',
+      },
+    steal: 'Fresh videos (Oct 24-31) in a VIDEOS tab right below the hero — the freshest video in the conference.',
+  },
+  // Post Eagles — id 456 (homepage capture only, Nov 20, 2026)
+  456: {
+    schoolId: 456,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Top Videos / VIDEO CENTRAL section present, though its six entries are misdated (all Nov 20 but titled with future December dates).',
+        photos: 'Photo presence via a top-level PHOTOS link and Game Photos (Flickr) in the menus; no homepage photo-gallery section observed.',
+        social: 'No header social icons observed; social promotion via a Social Media Directory under FANS and per-sport X/Instagram links in the menus.',
+      },
+    pillars: {
+        tickets: 'Tickets present via TicketSmarter - Official Ticket Resale Marketplace in the FANS menu and as a footer sponsor; no standalone top-level Tickets link.',
+        sportHub: 'Gameday hub hero — a rotating Top Stories carousel beside a dominant EVENTS / RESULTS rail and a Next Game countdown; streaming via Watch Live (CACC Network) and Watch Live (YouTube).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: Name, Image And Likeness in the Athletics menu.',
+      },
+    steal: 'The gameday hub — an EVENTS / RESULTS rail with Watch links on every event plus a Next Game countdown.',
+  },
+  // Thomas Jefferson Rams — id 457 (homepage capture only, Nov 20, 2026)
+  457: {
+    schoolId: 457,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No standalone Videos or Photo Galleries section; video appears only as embedded social clips in RAMS SOCIAL (Great Moments in Rams History series).',
+        photos: 'Photo Galleries is a menu link only; no gallery section on the homepage.',
+        social: 'Strongest social promotion in the conference: Instagram, Facebook, X/Twitter and YouTube icons at top right of the header, plus a mid-page RAMS SOCIAL embedded feed with filters and a Load More button.',
+      },
+    pillars: {
+        tickets: 'Tickets present via a per-event Tickets link in the Scoreboard for the Nov 20 women\'s volleyball event; no top-level Tickets nav link.',
+        sportHub: 'Story hero on the fourth volleyball championship (CACC Tournament sweep); streaming via CACC Network in the Fan Zone menu and as a footer logo, plus per-event Watch Live links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: Name, Image, and Likeness Policy (NIL) in the Inside Athletics menu.',
+      },
+    steal: 'The RAMS SOCIAL embedded feed (All / Instagram / YouTube / Facebook filters, Load More).',
+  },
+  // University of Bridgeport Purple Knights — id 458 (homepage capture only, Nov 20, 2026)
+  458: {
+    schoolId: 458,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Videos tab present but its panel was empty in the page and visually blank — no videos listed on the homepage.',
+        photos: 'Photo galleries present and fresh (4 galleries, Nov 11-16, 2026); thumbnails rendered on scroll.',
+        social: 'Header top-right icons (Instagram, X, Facebook, YouTube) and a Follow Us band near the footer with the same four icons; icons/links/placement only.',
+      },
+    pillars: {
+        tickets: 'Minimal ticket presence: no general Tickets nav item; the only Tickets link found was a per-event link for the Nov 14 women\'s basketball event vs. Dist. Columbia.',
+        sportHub: 'Story hero on Andersson and Krepela named UB\'s Crumbl Purple Knights of the Week; streaming not named — per-event Video / Video Recap links exist with no platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage.',
+      },
+    steal: 'Fresh photo galleries (Nov 11-16) — the conference\'s only current galleries alongside Georgian Court\'s.',
+  },
+  // Wilmington Wildcats — id 459 (homepage capture only, Nov 20, 2026)
+  459: {
+    schoolId: 459,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No dedicated homepage video gallery — only the empty YouTube panel and per-event Video links.',
+        photos: 'A very long photo-gallery carousel/list is present, but its thumbnails did not render — titles only over a blank grey area; the bulk of the list is 2015-2019, with Hoopfest 2025 the most recent dated title.',
+        social: 'Header #CAThletics plus Facebook, X and Instagram icons; the homepage is dominated by four social panels (TWITTER, FACEBOOK, INSTAGRAM, YOUTUBE) — only Instagram renders content (6 tiles, fresh, referencing the Nov 18 game); Twitter shows only a link, Facebook an empty white iframe, YouTube an empty white body.',
+      },
+    pillars: {
+        tickets: 'Tickets are absent anywhere on the homepage — no Tickets word, link or nav item found.',
+        sportHub: 'Brand/broken hero — no story hero; a WILMU brand banner over a Wildcats image, with a Top Stories tab bar containing no story copy at all; streaming not named, only per-event Video links in the schedule.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage.',
+      },
+    steal: 'The four-panel social wall (Twitter / Facebook / Instagram / YouTube) directly under the brand banner — the idea is strong even though three of the four panels render empty here.',
+  },
+  // Bluefield State Big Blue — id 460 (homepage capture only, Nov 20, 2026)
+  460: {
+    schoolId: 460,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section on the homepage.',
+        photos: 'Galleries present, latest "VB vs JCSU", Nov 5.',
+        social: 'No social icons on the homepage; X and Instagram appear only per-sport inside the mega-menu.',
+      },
+    pillars: {
+        tickets: 'TICKETS / FANS nav item present.',
+        sportHub: 'Hero is a men\'s wrestling story recap; a SPORTS NETWORK nav item is listed but no streaming platform is named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Galleries stay fresh — latest "VB vs JCSU", Nov 5 — even with no video section.',
+  },
+  // Bowie State Bulldogs — id 461 (homepage capture only, Nov 20, 2026)
+  461: {
+    schoolId: 461,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section on the homepage.',
+        photos: 'Galleries present — "2026 Golf Classic" (Oct 6, 172 photos) and "VB vs VUU" (Sep 28).',
+        social: 'Quick Links text links (Twitter / Facebook / Instagram); no footer social icons.',
+      },
+    pillars: {
+        tickets: 'Prominent yellow header TICKETS button.',
+        sportHub: 'Hero is a game recap ("Bulldogs Outlast Panthers for First Win in Conference Play"); streaming is the in-house Bulldogs Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named via an "NIL Marketplace" link (MOGL).',
+      },
+    steal: 'A prominent yellow header TICKETS button plus an NIL Marketplace (MOGL) link.',
+  },
+  // Claflin Panthers — id 462 (homepage capture only, Nov 20, 2026)
+  462: {
+    schoolId: 462,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'A "VIDEOS" heading is present but empty — no items.',
+        photos: 'Galleries are a link plus a "PANTHERS PHOTOS" banner, with no titles or dates.',
+        social: 'Icon-only Facebook / Twitter / YouTube / Instagram in the scoreboard bar, plus FAN ZONE > SOCIAL MEDIA.',
+      },
+    pillars: {
+        tickets: 'FAN ZONE > TICKETS, and the homepage opens behind a "Basketball Season Tickets" splash.',
+        sportHub: 'Hero is a story carousel ("PANTHERS BATTLE HARD IN CONFERENCE OPENER TO BOWIE STATE…"); "Watch Live (CIAASN)" names the CIAA Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus ("SPRY Login" under Compliance is not labelled NIL).',
+      },
+    steal: '"Watch Live (CIAASN)" names the stream outright in the nav.',
+  },
+  // Elizabeth City State Vikings — id 463 (homepage capture only, Nov 20, 2026)
+  463: {
+    schoolId: 463,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video only via Live video links; no video section.',
+        photos: 'Gallery linked under Traditions only; no gallery section on the homepage.',
+        social: 'Buried — X and Instagram appear only in per-sport dropdowns; a "VIKINGS MEDIA / #VIKINGPRIDE" slideshow sits mid-page.',
+      },
+    pillars: {
+        tickets: 'TICKETS nav, "2026 Online Tickets".',
+        sportHub: 'Hero is a story rotator ("Vikings\' Great Season Ends in Three-Set Loss to Top-Seed Fayetteville State"); streaming is the CIAA Vikings Sports Network / CIAA Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'CIAA Vikings Sports Network branding — the stream carries the school name, not just the conference.',
+  },
+  // Fayetteville State Broncos — id 464 (homepage capture only, Nov 20, 2026)
+  464: {
+    schoolId: 464,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video present — "All-Access Videos", a 5-item list.',
+        photos: 'Galleries in Fan Zone and the Media Wall.',
+        social: 'Extensive — a "MEDIA WALL" (Facebook / photos / Twitter / Instagram) plus a "SOCIAL MEDIA PLATFORMS" menu.',
+      },
+    pillars: {
+        tickets: 'Ticket links present.',
+        sportHub: 'Hero is a bowling story ("BRONCOS FINISH 6TH AT CSU SHOOTOUT, MITCHELL AND SARKO LEAD FAYETTEVILLE STATE"); streaming is the Broncos Sports Network plus the CIAA Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named via an "NIL Disclosure Form" and an Influxer signup/merch link.',
+      },
+    steal: 'The MEDIA WALL — Facebook, photos, Twitter and Instagram in one mid-page block.',
+  },
+  // Johnson C. Smith Golden Bulls — id 465 (homepage capture only, Nov 20, 2026)
+  465: {
+    schoolId: 465,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video only via Live video / YouTube filter links; no video section.',
+        photos: 'Galleries prominent and fresh by event — "HOMECOMING 26" and "Commemorative Classic \'26".',
+        social: 'A floating right rail plus a "Connect with the Golden Bulls" section and footer links.',
+      },
+    pillars: {
+        tickets: 'TICKETS nav, per-game Buy tickets links, ticket office phone, and an urbantixs link.',
+        sportHub: 'Hero is a women\'s basketball recap ("Lincoln (Pa.) Edges JCSU Women\'s Basketball in CIAA Opener, 68-67"); streaming is the JCSU Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Fresh event galleries — "HOMECOMING 26" and "Commemorative Classic \'26" — led by event, not by date.',
+  },
+  // Lincoln Lions — id 466 (homepage capture only, Nov 20, 2026)
+  466: {
+    schoolId: 466,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video present — 4 titles, undated.',
+        photos: 'No gallery section; photos appear only in the Social Zone.',
+        social: 'Footer icons plus a mid-page "SOCIAL ZONE" Content Stream (Facebook photo posts).',
+      },
+    pillars: {
+        tickets: 'TICKETS menu; TicketSmarter is the official seller.',
+        sportHub: 'Hero is a story recap ("LIONS RALLIES PAST JOHNSON C. SMITH IN CIAA OPENER"); streaming is not named — only a generic "Live Video Stream".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A mid-page SOCIAL ZONE Content Stream that puts Facebook photo posts on the homepage itself.',
+  },
+  // Livingstone Blue Bears — id 467 (homepage capture only, Nov 20, 2026)
+  467: {
+    schoolId: 467,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section on the homepage.',
+        photos: 'Galleries present — "BLUE BEARS IN ACTION" — but stale 2023 tiles are still in rotation.',
+        social: 'Header icons plus a "SOCIAL MEDIA" Content Stream (@bluebearathletics, Nov 19 posts).',
+      },
+    pillars: {
+        tickets: 'FAN ZONE > Tickets.',
+        sportHub: 'Hero is a men\'s basketball recap ("MEN\'S BASKETBALL OPENS CIAA PLAY WITH 80-63 VICTORY OVER SHAW"); no stream is named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A homepage SOCIAL MEDIA Content Stream carrying current (@bluebearathletics, Nov 19) posts.',
+  },
+  // Shaw Bears — id 468 (homepage capture only, Nov 20, 2026)
+  468: {
+    schoolId: 468,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section on the homepage.',
+        photos: 'Galleries present — "LATEST PHOTOS", newest Sept 18, with no November photos.',
+        social: 'Mid-page Content Stream only (@su_bears); no header or footer social icons.',
+      },
+    pillars: {
+        tickets: 'Tickets menu, with football and basketball prices listed.',
+        sportHub: 'Hero is a men\'s basketball recap ("Men\'s Basketball Falls to Livingstone in CIAA Opener"); streaming is the in-house Shaw Bears Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Ticket prices listed right in the Tickets menu for football and basketball.',
+  },
+  // Virginia State Trojans — id 469 (homepage capture only, Nov 20, 2026)
+  469: {
+    schoolId: 469,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Radio Broadcast listed under GAMEDAY; no listen link detailed.',
+        video: 'Video present — "VSU Sports" section with YouTube-linked "Meet The Trojan" episodes 6–3, undated.',
+        photos: 'Galleries present — four 2026 galleries, no exact dates shown.',
+        social: 'Minimal — YouTube only, via two different handles.',
+      },
+    pillars: {
+        tickets: 'Orange TICKETS item in the top nav, plus season-ticket forms and "Purchase Game Tickets".',
+        sportHub: 'Hero is a national-title story ("BACK-TO-BACK NATIONAL CHAMPIONS! … WOMEN\'S SOCCER NATIONAL TITLE"); streaming is the Trojans Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named in the ATHLETICS menu — "NIL Marketplace/Opendorse" and "NIL Policy and Guidelines".',
+      },
+    steal: 'An orange TICKETS nav item plus an NIL Marketplace/Opendorse menu link.',
+  },
+  // Virginia Union Panthers — id 470 (homepage capture only, Nov 20, 2026)
+  470: {
+    schoolId: 470,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'A "Listen to Us" (Anchor podcast) button sits in the social row.',
+        video: 'Video present — "PANTHER VISION" YouTube section, freshest "Panther Walk" dated Nov 12.',
+        photos: 'Galleries present but stale — latest Aug 30, 2025 ("VUU FOOTBALL HALL OF FAME").',
+        social: 'Prominent — four maroon buttons: Facebook, X, Instagram, and "Listen to Us" (Anchor podcast); a Subscribe link points to YouTube.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the top nav, "Ticket Prices" in the ATHLETICS menu, and a per-game Buy tickets link; the homepage opens behind an "Order NCAA Playoff Tickets" splash.',
+        sportHub: 'Hero is a game-result rotator ("Women\'s Basketball: Shepherd 79, VUU 65"); no streaming platform is named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage.',
+      },
+    steal: 'A four-button social row — Facebook, X, Instagram, plus a podcast listen button.',
+  },
+  // Winston-Salem State Rams — id 471 (homepage capture only, Nov 20, 2026)
+  471: {
+    schoolId: 471,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: '"Live audio" goes to a StreamGuys player.',
+        video: 'Video inside the Content Stream — embedded YouTube/Facebook videos, fresh Oct 2026; no standalone video section.',
+        photos: 'No photo-gallery section on the homepage.',
+        social: 'The strongest in the conference — a "Quick Links" sidebar (Instagram, Facebook, Twitter, YouTube) plus an embedded Content Stream with filters and "Load More".',
+      },
+    pillars: {
+        tickets: 'TICKETS in the top nav and a header ticket icon, plus per-game Buy tickets links; the homepage opens behind a "2026 Basketball Season Tickets" splash.',
+        sportHub: 'Hero is a gameday hub — "WSSU Athletics Announces 2026-27 Men\'s and Women\'s Basketball Game Themes" with theme nights and "FREE ENTRY w/ Can Good"; streaming is the WSSU Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage; the HORN$ PROGRAM is a giving/booster program, not NIL.',
+      },
+    steal: 'A theme-nights gameday hub ("FREE ENTRY w/ Can Good") with a live countdown, plus the conference\'s strongest social setup.',
+  },
+  // Barton Bulldogs — id 472 (homepage capture only, Nov 20, 2026)
+  472: {
+    schoolId: 472,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No dedicated video or photo-gallery section; only story photos, a promo rotator, and images inside the social stream.',
+        photos: 'No photo-gallery section on the homepage.',
+        social: 'X, Instagram, and Facebook icons top-right in the header; mid-page "BULLDOG SOCIAL" Content Stream, current Nov 20.',
+      },
+    pillars: {
+        tickets: 'TICKETS is a top-level main-nav item.',
+        sportHub: 'Hero is a same-day men\'s basketball recap ("BARTON MEN\'S BASKETBALL FALLS TO COLUMBUS STATE, 81-74…"); streaming is not named — generic "Live video" links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A same-day (Nov 20) game recap leading the hero, backed by a current "BULLDOG SOCIAL" Content Stream.',
+  },
+  // Belmont Abbey Crusaders — id 473 (homepage capture only, Nov 20, 2026)
+  473: {
+    schoolId: 473,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video present — "#RaiseTheRed" shows 8 YouTube video tiles, no dates shown.',
+        photos: 'No photo-gallery section; Galleries is only a link/icon in the footer and right rail.',
+        social: 'Persistent floating right-rail icons (X, Instagram, Facebook, YouTube, Galleries, RSS, Contribute), repeated in the footer; mid-page "#RaiseTheRed" content stream.',
+      },
+    pillars: {
+        tickets: 'No top-level TICKETS nav; "TICKETING" appears in navigation text and the footer lists TicketSmarter as official resale marketplace.',
+        sportHub: 'Hero is a men\'s basketball story rotator ("TRIO TOPS DOUBLE FIGURES AS CRUSADERS IMPROVE TO 5-0"); streaming is not named — generic "Live video" links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Persistent floating right-rail social icons plus a "CRUSADERS WEATHER REPORT" strip.',
+  },
+  // Chowan Hawks — id 474 (homepage capture only, Nov 20, 2026)
+  474: {
+    schoolId: 474,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No embedded video player or photo-gallery section; a "Game Day Central — LIVE STATS & VIDEO" tile is present.',
+        photos: 'No gallery thumbnails or dates; "PHOTO GALLERY" text appears only in a rotating promo/menu area.',
+        social: 'Facebook, X, Instagram, and Email icons top-right in the header; rotating "FOLLOW US ON SOCIAL MEDIA @CUHAWKS" banner; no social feed.',
+      },
+    pillars: {
+        tickets: 'No top-level TICKETS nav; "TICKET INFO" appears in homepage text and GAMEDAY CENTRAL is a top-level nav item.',
+        sportHub: 'Hero is a coaching-staff story ("Chowan Men\'s Lacrosse Welcomes Jason Vergara to Coaching Staff"); streaming is not named — generic "Live video" links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A top-level GAMEDAY CENTRAL nav item pairing live stats and video in one tile.',
+  },
+  // Converse Valkyries — id 475 (homepage capture only, Nov 20, 2026)
+  475: {
+    schoolId: 475,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No dedicated video section and no play-video buttons; Contentstream items are image/social posts.',
+        photos: 'No photo galleries on the homepage.',
+        social: 'X, Facebook, and Instagram icons in the top purple header bar, and a "Contentstream" (#GOVALKYRIES) with filters and a LOAD MORE button.',
+      },
+    pillars: {
+        tickets: '"Buy tickets" links for both Nov 21 basketball games vs Young Harris, plus Tickets in the Fan Zone menu and TicketSmarter resale.',
+        sportHub: 'Hero is a volleyball tournament preview ("CONVERSE VOLLEYBALL PREVIEW: NCAA TOURNAMENT"); streaming is not named — generic "Live video" links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named via a top-level "NIL" nav item with Policy, Disclosure Form, and Merchandise.',
+      },
+    steal: 'A top-level NIL nav item — Policy, Disclosure Form, and Merchandise in one place.',
+  },
+  // Emmanuel Lions — id 476 (homepage capture only, Nov 20, 2026)
+  476: {
+    schoolId: 476,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Footer menu lists an "Emmanuel University Digital Network" with Apple Podcast, Spotify Podcast, and YouTube.',
+        video: 'Video yes — Content Stream, 6 YouTube videos with play buttons; latest Oct 30.',
+        photos: 'A "Photo Galleries" section with 5 galleries, all 2025 and stale.',
+        social: 'No social icons in the header; mid-page Content Stream (#GOEULIONS) with filters and icon buttons (YouTube, X, Instagram, Facebook).',
+      },
+    pillars: {
+        tickets: 'No Tickets link and no ticket mention on the homepage.',
+        sportHub: 'Hero is a men\'s tennis ranking story ("Martins Ranked 12th in ITA Southeast Regional Poll!"); no streaming name and no live-video links in the Nov 21 schedule carousel.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage.',
+      },
+    steal: 'A Content Stream that mixes 6 YouTube videos with social posts under one #GOEULIONS feed.',
+  },
+  // Erskine Flying Fleet — id 477 (homepage capture only, Nov 20, 2026)
+  477: {
+    schoolId: 477,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No homepage video section/thumbnails — Live Video is a menu item only.',
+        photos: 'No homepage gallery section/thumbnails — Photo Gallery / Game Photos are menu items only.',
+        social: 'No visible social icons or social section; Facebook, X, and Instagram appear only inside collapsed Teams dropdowns.',
+      },
+    pillars: {
+        tickets: 'Top-level "TICKETS" nav link, plus "Ticket Policies & Parking" in the menu.',
+        sportHub: 'Hero is a women\'s basketball recap ("ERSKINE WOMEN\'S BASKETBALL | FLEET FALL AT UNBEATEN NEWBERRY"); streaming is FloSports, named in the WATCH menu — the only platform named in the conference.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage.',
+      },
+    steal: 'A WATCH menu that names FloSports outright — the only streaming platform named in the conference.',
+  },
+  // Francis Marion Patriots — id 478 (homepage capture only, Nov 20, 2026)
+  478: {
+    schoolId: 478,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video yes — "VIDEO ZONE" / "MORE VIDEOS"; lead item "2026 Athletic Awards Gala", with 2023 items still listed.',
+        photos: 'Photo galleries yes — "FMU Galleries", six shown, no dates shown.',
+        social: '"Social Media" section, "@FMUSPORTS", mid-page below Video Zone, with filters; per-sport Facebook/X links in the Sports menus.',
+      },
+    pillars: {
+        tickets: 'Top-nav TICKETS, including "2026-27 TICKET INFORMATION", "PURCHASE SINGLE GAME TICKETS", and season passes for MBB/WBB, soccer, and volleyball.',
+        sportHub: 'Hero is an award story ("DAVE\' EARNS INAUGURAL IWSOC BRONZE PLAYMAKER AWARD"); streaming is not named — generic "Live video" links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named via a top-nav "NIL" link, also under Inside Athletics.',
+      },
+    steal: 'Top-nav TICKETS with season passes for every sport, plus a top-nav NIL link.',
+  },
+  // King Tornado — id 479 (homepage capture only, Nov 20, 2026)
+  479: {
+    schoolId: 479,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Podcasts section — "Through the Storm: Episode 1" and "F24"–"F22" episodes, no dates shown.',
+        video: 'Video yes — "Video Zone" / "All Videos" ("Through the Strom: Episode 1", "Hour-A-Thon Thank You Video", "Inside The Tornado", "Tornado Watch"), no dates shown.',
+        photos: 'No homepage gallery grid; only a "Galleries Promo" image link and a Multimedia menu link to "Photo Galleries".',
+        social: 'Header top-right Facebook / Twitter / Instagram links; a red floating social bar mid-page; no dedicated social-feed section.',
+      },
+    pillars: {
+        tickets: 'Only as resale — Fan Central menu: "TicketSmarter - Official Ticket Resale Marketplace"; no direct ticket-sales link.',
+        sportHub: 'Hero is a story-led grid with a Gameday Countdown and Calendar below ("Women\'s Swimming Finishes First Day of Small College Championship in Historic Ways"); streaming is not named — generic "Live video" links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named via Inside Athletics > "NIL Policy".',
+      },
+    steal: 'A Gameday Countdown + Calendar sitting directly under the Top Stories grid.',
+  },
+  // Lees-McRae Bobcats — id 480 (homepage capture only, Nov 20, 2026)
+  480: {
+    schoolId: 480,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Podcasts: "Inside The Den", Ep. 46 down to Ep. 37, no dates shown.',
+        video: 'Video yes — Content Stream videos, freshest Sep 15, 2026 ("Julie Eskes - Bobcat Banter Documentary").',
+        photos: 'No homepage gallery grid; only a "Photo Galleries" menu link.',
+        social: '"Content Stream" / "BOBCATSMEDIA", mid-page below the Schedule, with Facebook / Twitter / Instagram / Youtube links and filters.',
+      },
+    pillars: {
+        tickets: 'No Tickets link — the word "ticket" does not appear in homepage text.',
+        sportHub: 'Hero is a women\'s basketball recap ("Women\'s Basketball Defeats Tusculum, 75-61"); streaming is not named and the Nov 21 events carried "Live stats" links only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named via a menu link, "NIL Policy".',
+      },
+    steal: 'Dated documentary-style videos in the Content Stream — "Bobcat Banter Documentary" (Sep 15, 2026).',
+  },
+  // Mount Olive Trojans — id 481 (homepage capture only, Nov 20, 2026)
+  481: {
+    schoolId: 481,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No dedicated video section or "Video" text on the homepage.',
+        photos: 'Photo galleries yes — "GALLERIES" with three items, latest May 28, 2026; a facilities slideshow is also present.',
+        social: '"Content Stream" near the bottom with All / Instagram / Facebook filters and embedded Instagram posts; per-sport Facebook / X / Instagram links in the Sports menus.',
+      },
+    pillars: {
+        tickets: '"Tickets" and "Seat Campaign" under the FANS menu.',
+        sportHub: 'Hero is a preseason-poll story ("Mount Olive Picked to Win Third Straight Conference Carolinas Women\'s Indoor Track & Field Championship"); streaming is the Trojan Sports Network, via a promo tile to conferencecarolinasdn.com.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named in the Inside Athletics menu — "Name, Image, & Likeness Information" and "NIL Activity Form".',
+      },
+    steal: 'A Seat Campaign link under FANS — tickets framed as a campaign, not just a link.',
+  },
+  // North Greenville Trailblazers — id 482 (homepage capture only, Nov 20, 2026)
+  482: {
+    schoolId: 482,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video present — "Latest Videos", newest "2026 Fall World Series - Game 4", but six of eight are "NGU Men\'s Volleyball 2024" clips.',
+        photos: 'Photo galleries present — "2026 Trailblazer Athletic Awards", "\'26 Indoor Track and Field Championship", "Football vs. West Alabama", "Women\'s Volleyball vs. Converse".',
+        social: 'Mid-page "Trailblazer Media" section with All / Instagram / Facebook filters and a "Load More" button; no social icons in the header.',
+      },
+    pillars: {
+        tickets: 'Top-nav "Tickets" linking to a Hometown Ticketing box office.',
+        sportHub: 'Hero is a men\'s basketball recap ("North Greenville Back in the Win Column After Downing Claflin"); streaming is not named — no live-video link observed.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named via "NIL Merchandise" under the Fan Zone menu.',
+      },
+    steal: 'A top-nav Tickets link straight to a Hometown Ticketing box office.',
+  },
+  // UNC Pembroke Braves — id 483 (homepage capture only, Nov 20, 2026)
+  483: {
+    schoolId: 483,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video yes — "Video" / "Podcasts" tabs with six videos, fresh: latest November 15, 2026.',
+        photos: 'No Galleries section on the homepage; a "Photo Store" promo appears in the bottom Rotator and in Fan Zone.',
+        social: 'A dedicated "Follow Us" section mid-page with Instagram, Twitter, Facebook, YouTube, Snapchat, and TikTok icons/links, plus a contentstream with #BraveNation posts.',
+      },
+    pillars: {
+        tickets: 'Prominent — a header "Tickets" link to tickets.uncpbraves.com, plus "Buy tickets" links in Upcoming events and a TicketSmarter resale link.',
+        sportHub: 'Hero is a swimming record story ("Two Schools Records Fall On First Day Of TYR Invite"); live-video links per event go to conferencecarolinasdn.com, ESPN, and watch.liberty.edu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named in menus — "NIL Store" and "Bravehawk NIL Exchange".',
+      },
+    steal: 'A dedicated "Follow Us" section with six platforms and handles shown, plus the freshest video in the conference (Nov 11–15).',
+  },
+  // Shorter Hawks — id 484 (homepage capture only, Nov 20, 2026)
+  484: {
+    schoolId: 484,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: '"Listen Live" in the FANS menu.',
+        video: 'Video present — "Latest Videos", all four women\'s volleyball, newest Nov 01.',
+        photos: 'Photo galleries present but badly stale — all four from 2023, still branded GSC.',
+        social: 'Mid-page "Social Media" section with All / Instagram / Facebook filters, all posts "@ShorterHawks", with a "Load More Social Posts" button; no header social icons.',
+      },
+    pillars: {
+        tickets: 'A "Tickets" item under the FANS menu (no top-nav Tickets link).',
+        sportHub: 'Hero is a game preview ("Hawks Welcome Francis Marion in Conference Home Opener this Saturday"); streaming is not named and no live-video link was observed.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named via an "NIL Guide" under Inside Athletics.',
+      },
+    steal: 'A "Latest Videos" section kept current (newest Nov 01) even while the galleries sit at 2023.',
+  },
+  // Southern Wesleyan Warriors — id 485 (homepage capture only, Nov 20, 2026)
+  485: {
+    schoolId: 485,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No "Latest Videos" or video section — "video" appears only in the "Live video" event links.',
+        photos: 'No photo galleries on the homepage — no gallery/photo section at all.',
+        social: 'Mid-page "WARRIORS SOCIAL ZONE" with Facebook / Twitter / Instagram icon links, posts from "@SWUWARRIORS", and a "LOAD MORE" button; also a "#TeamSWU" promo image link.',
+      },
+    pillars: {
+        tickets: 'No top-nav Tickets item; per-event "Buy tickets for …" links inside Upcoming Events.',
+        sportHub: 'Hero is a men\'s basketball recap ("WARRIORS DROP ROAD CONTEST AGAINST BOBCATS"); streaming is the SWU SPORTS NETWORK in the top nav, with per-game "Live video" links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage.',
+      },
+    steal: 'A "WARRIORS SOCIAL ZONE" with a "#TeamSWU" promo image above it.',
+  },
+  // Young Harris Mountain Lions — id 486 (homepage capture only, Nov 20, 2026)
+  486: {
+    schoolId: 486,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video yes — the "Media" section is a YouTube content stream (@yhcathletics) with six videos, but stale: four are 2025 previews/interviews.',
+        photos: 'No Galleries section; photos are represented only by Flickr links.',
+        social: 'Header icons top-right (Instagram, Facebook, X, Flickr) plus a mid-page "Media" section with text links to Instagram, Facebook, YouTube, X, and Flickr (@yhcathletics); no embedded feed.',
+      },
+    pillars: {
+        tickets: 'A header "Tickets" menu with "Buy Tickets" and "Ticket Info", plus "Buy Your Tickets" under Inside Athletics.',
+        sportHub: 'Hero is a men\'s basketball recap ("Mountain Lions drop home opener to UVA Wise"); streaming is not named and no live-streaming link was found.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named anywhere on the homepage.',
+      },
+    steal: 'A header Tickets menu carrying both "Buy Tickets" and "Ticket Info" in one place.',
+  },
+  // Arkansas Tech Golden Suns — id 487 (homepage capture only, Nov 20, 2026)
+  487: {
+    schoolId: 487,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Live audio links on the scoreboard; no listen section on the homepage.',
+        video: 'No video section and no gallery section or link on the homepage.',
+        photos: 'No gallery section or link on the homepage.',
+        social: 'Header FOLLOW US text links plus a populated ContentStream social section with 6 Instagram posts from @atuathletics.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS in the main nav, plus Buy Tickets under Fan Central.',
+        sportHub: 'Story rotator leads with a women\'s basketball season-opener loss; streaming is generic Live video only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to NIL policy, forms and resources, not in the homepage body.',
+      },
+    steal: 'Populated Instagram ContentStream with 6 posts from @atuathletics.',
+  },
+  // East Central Tigers — id 488 (homepage capture only, Nov 20, 2026)
+  488: {
+    schoolId: 488,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Live audio links on the scoreboard; no listen section on the homepage.',
+        video: 'No embedded video section; only a TIGER VIDEOS promo tile linking to YouTube, with no dates or titles.',
+        photos: 'Galleries are a promo tile plus a Fan Zone link only, with no titles or dates.',
+        social: 'No feed section; only a Quick Links bar near the footer with X and Facebook icons.',
+      },
+    pillars: {
+        tickets: 'Menu/schedule-only tickets: Tickets under Fan Zone plus Buy tickets icons on home events; no header button.',
+        sportHub: 'Top Stories rotator leads with a women\'s basketball home-opener win; streaming is generic Live video only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Top Stories rotator leads with a current home-opener win story.',
+  },
+  // Harding Bisons — id 489 (homepage capture only, Nov 20, 2026)
+  489: {
+    schoolId: 489,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Live audio via the Harding Sports Network nav (Home Live Video/Audio, Archived Games).',
+        video: 'FEATURED VIDEOS section present and fresh, 3 items to Nov 14.',
+        photos: 'GALLERIES section present and fresh, 3 items to Nov 19, including a 35-photo volleyball gallery.',
+        social: 'Header social icons plus a Content Stream section that is empty, a large blank white band.',
+      },
+    pillars: {
+        tickets: 'White Tickets header button plus Ticket Information under Quick Links.',
+        sportHub: 'News-grid lead is a volleyball regional-opener story; streaming is the in-house Harding Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage.',
+      },
+    steal: 'Fresh FEATURED VIDEOS and GALLERIES sections, both current to Nov 19.',
+  },
+  // Henderson State Reddies — id 490 (homepage capture only, Nov 20, 2026)
+  490: {
+    schoolId: 490,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'LATEST VIDEOS right-rail section present, 6 YouTube items, freshest Nov 14.',
+        photos: 'No gallery or photo wording on the homepage.',
+        social: 'Right-rail icon links plus a populated SOCIAL MEDIA FEED with Instagram swim posts and Facebook previews of the Nov 20 stories.',
+      },
+    pillars: {
+        tickets: 'Labelled Tickets pill at the top right, next to Donate and Shop.',
+        sportHub: 'Gameday-hub layout leads with a calendar, Top Stories and Latest Videos in one view; no streaming platform named, only a Live Streams menu item.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to the Henderson State NIL Policy.',
+      },
+    steal: 'Gameday-hub layout: calendar, Top Stories and Latest Videos in one view.',
+  },
+  // Northwestern Oklahoma State Rangers — id 491 (homepage capture only, Nov 20, 2026)
+  491: {
+    schoolId: 491,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'LISTEN LIVE WITH CLASSIC HITS 105.7 is the audio offer, plus Live audio scoreboard links.',
+        video: 'Videos section is present but empty: There are currently no videos.',
+        photos: 'No gallery section in the body; PHOTO GALLERIES is a Fan Zone link only.',
+        social: 'Social Stream headed #RANGERNATION with FOLLOW US text links only; no embedded feed or posts visible.',
+      },
+    pillars: {
+        tickets: 'Menu/schedule-only tickets: TICKETS under Fan Zone; no header button.',
+        sportHub: 'Single Top Story leads with a women\'s basketball home-opener win; streaming is generic Live video only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link, not in the homepage body.',
+      },
+    steal: 'Single Top Story layout with a scoreboard strip above the news.',
+  },
+  // Oklahoma Baptist Bison — id 492 (homepage capture only, Nov 20, 2026)
+  492: {
+    schoolId: 492,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'No video section on the homepage body; only a header Watch icon.',
+        photos: 'No galleries; no gallery or photo wording on the homepage.',
+        social: 'Header social-icons grid and per-sport links; a BISON SOCIAL heading shows promos rather than social posts.',
+      },
+    pillars: {
+        tickets: 'Header ticket icon in the top icon bar plus a TICKETS menu with season-ticket and tournament-pass options.',
+        sportHub: 'Top Stories rotator leads with a women\'s cross country regional preview; streaming is the in-house Bison Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to the Name, Image & Likeness Policy.',
+      },
+    steal: 'Large Bison Sports Network promo slide plus a header Watch icon.',
+  },
+  // Ouachita Baptist Tigers — id 493 (homepage capture only, Nov 20, 2026)
+  493: {
+    schoolId: 493,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Live audio via generic Live Coverage / Broadcasts menu items and scoreboard links.',
+        video: 'VIDEOS section present and fresh, lead Nov 19 men\'s basketball vs. Delta State.',
+        photos: 'Galleries are menu-only (Fan Zone); no dated gallery section on the body.',
+        social: 'Populated SOCIAL MEDIA Content Stream with Nov 20 posts from @ouachitatigers, plus footer social icons.',
+      },
+    pillars: {
+        tickets: 'Menu/schedule-only tickets: Fan Zone Purchase Football Tickets (football only); no header button.',
+        sportHub: 'Top Stories rotator leads with a men\'s basketball win; streaming is generic Live video only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage.',
+      },
+    steal: 'Populated Nov 20 social feed and fresh Nov 19 videos.',
+  },
+  // Southeastern Oklahoma State Savage Storm — id 494 (homepage capture only, Nov 20, 2026)
+  494: {
+    schoolId: 494,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Generic Live video links on the scoreboard; no listen/audio section noted.',
+        video: 'STORM WATCH video section present, football full games, freshness undated.',
+        photos: 'STORM GALLERIES present, latest Oct 2, about 7 weeks old, all women\'s volleyball.',
+        social: 'Content Stream region contains only the heading STORM ZONE, with no posts; no social icons or links visible in header or footer.',
+      },
+    pillars: {
+        tickets: 'TICKETS is a top-level main-nav link.',
+        sportHub: 'Top Stories rotator leads with a women\'s basketball overtime loss; streaming is the in-house SE Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to the Opendorse NIL Marketplace.',
+      },
+    steal: 'TICKETS as a top-level main-nav link.',
+  },
+  // Southern Arkansas Muleriders — id 495 (homepage capture only, Nov 20, 2026)
+  495: {
+    schoolId: 495,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'YouTube / MULERIDER VIDEOS present but stale, only May 2025 softball championship games.',
+        photos: 'Content Stream galleries present but very stale, newest Fall 2020, with 1982 and 2001 galleries still shown.',
+        social: 'Header icons only; the Content Stream shows galleries, with no dated social post visible.',
+      },
+    pillars: {
+        tickets: 'Tickets icon link at the top right plus Tickets under Inside Athletics and Ticket Information in footer Quick Links.',
+        sportHub: 'Stories grid leads with a women\'s basketball loss; streaming is not named, only a header Watch icon and a Live Coverage menu item.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to NIL Headquarters.',
+      },
+    steal: 'Stories-grid homepage with no brand or commercial hero.',
+  },
+  // Southern Nazarene Crimson Storm — id 496 (homepage capture only, Nov 20, 2026)
+  496: {
+    schoolId: 496,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Live Video / Live Stats in the Fan Zone menu only; no listen/audio section noted.',
+        video: 'No dedicated video section on the homepage.',
+        photos: 'Photo Galleries / STORMSHOTS present and fresh, three galleries all dated Nov 18.',
+        social: 'Populated Content Stream / #BOLTSUP with at least 6 Facebook and Instagram posts from @SNUATHLETICS.',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: Fan Zone SNU Tickets; no header button.',
+        sportHub: 'Single large story hero is a women\'s basketball road loss; no streaming platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link, with Influxer and Opendorse Marketplace named inside the menu.',
+      },
+    steal: 'Three Nov 18 STORMSHOTS photo galleries, all dated the same week as capture.',
+  },
+  // Southwestern Oklahoma State Bulldogs — id 497 (homepage capture only, Nov 20, 2026)
+  497: {
+    schoolId: 497,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'No standalone video section; video appears only as an item inside the Content Stream, Nov 14 football win, shown as 0 Views.',
+        photos: 'No gallery section or items on the homepage.',
+        social: 'Populated Content Stream with Facebook and Instagram posts dated Nov 19 from @SWOSU Athletics.',
+      },
+    pillars: {
+        tickets: 'TICKETS header button in the main nav bar to Hometown Ticketing, plus per-game Buy tickets links in the scoreboard.',
+        sportHub: 'Top Stories carousel leads with a men\'s basketball first win of the season; streaming is in-house BulldogTV, identified from link destinations.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link, not in the homepage body.',
+      },
+    steal: 'Header TICKETS button to Hometown Ticketing plus per-game Buy tickets links in the scoreboard.',
+  },
+  // Arkansas-Monticello Boll Weevils — id 498 (homepage capture only, Nov 20, 2026)
+  498: {
+    schoolId: 498,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Live Video / Live Coverage in the Fan Zone menu; no listen/audio section noted.',
+        video: 'Dedicated VIDEO ZONE present, 2026 season archive including a Week 11 postgame interview.',
+        photos: 'No gallery section on the homepage; only a Photo Galleries link in the Fan Zone menu.',
+        social: 'Header icons plus a populated #WINNERSWORK stream, Facebook posts only visible in the capture.',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: TICKETS / Buy Tickets in the main navigation; no header button.',
+        sportHub: 'Top Stories lead is a football All-GAC awards story; streaming is the GAC Sports Network via link destinations.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Dedicated VIDEO ZONE season archive for football.',
+  },
+  // Davenport Panthers — id 499 (homepage capture only, Nov 20, 2026)
+  499: {
+    schoolId: 499,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'Videos section present and fresh, latest football postgame Nov 14, 2026.',
+        photos: 'Photo Galleries present, 2026-season titles including football vs UIndy, vs Truman State and vs Gannon.',
+        social: 'Header icons plus a populated Content Stream (#DUWORK / #DUINGWORK); Facebook current to Nov 20, Instagram stale.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS in the top bar to Vivenu, plus a Tickets Page under Inside Athletics.',
+        sportHub: 'Stories carousel leads with a football postseason-awards story; streaming is FloCollege/FloSports.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage, including menus.',
+      },
+    steal: 'Fresh dated video set, latest Nov 14 football postgame.',
+  },
+  // Ferris State Bulldogs — id 500 (homepage capture only, Nov 20, 2026)
+  500: {
+    schoolId: 500,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Audio Webcasts in the top utility bar.',
+        video: 'RECENT VIDEOS heading present with a View All link, but the section is empty with no video items in the DOM.',
+        photos: 'No gallery section; only a Photo Store utility link.',
+        social: 'SOCIAL MEDIA section heading with a Load more link, but no social cards or posts in the homepage DOM.',
+      },
+    pillars: {
+        tickets: 'Tickets dropdown in the main nav plus Purchase Tickets in the top utility bar.',
+        sportHub: 'Story carousel in the DOM leads with a volleyball regional-championship story, but no hero headline or image was visible on screen; streaming is FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage.',
+      },
+    steal: 'Current Nov 19-20 story content despite the page being effectively unusable under a full-viewport ad takeover.',
+  },
+  // Grand Valley State Lakers — id 501 (homepage capture only, Nov 20, 2026)
+  501: {
+    schoolId: 501,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Radio noted on the gameday graphic: 97 LAV-FM for football at Northwood.',
+        video: 'Videos section present, freshness undated, including the football coaches show and a volleyball regional preview.',
+        photos: 'No gallery section on the body; Photo Galleries is a FANS-menu link only.',
+        social: 'Social Media section heading exists but is empty, a solid blue panel with no posts; no social icons in the header.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS in the main nav to Vivenu, plus per-event Tickets links in the schedule.',
+        sportHub: 'Top Stories lead is a football playoff preview with a gameday graphic (Sat. Nov. 21, 1 PM, Hantz Stadium, WATCH: ESPN+); streaming names ESPN+ and Flo.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu item under FANS.',
+      },
+    steal: 'Playoff gameday graphic beside the lead story with an ESPN+ watch line.',
+  },
+  // Lake Superior State Lakers — id 502 (homepage capture only, Nov 20, 2026)
+  502: {
+    schoolId: 502,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'No dedicated video section; only a Be Superior Podcast menu item.',
+        photos: 'LAKER GALLERIES present but stale, all March 2026, about 8.5 months old.',
+        social: 'Header icons plus a populated #BELIEVEINBLUE feed with posts from @LSSUAthletics and team accounts.',
+      },
+    pillars: {
+        tickets: 'Header nav TICKETS with a Buy Now submenu.',
+        sportHub: 'Top Stories carousel leads with a women\'s basketball recap; streaming is FloCollege plus CCHA TV on Midco Sports Plus.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to The Be Superior NIL Fund.',
+      },
+    steal: 'Populated #BELIEVEINBLUE social feed.',
+  },
+  // Michigan Tech Huskies — id 503 (homepage capture only, Nov 20, 2026)
+  503: {
+    schoolId: 503,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'Videos section present and fresh: Nov 19 highlights and postgame, plus Nov 17 press conferences.',
+        photos: 'No gallery or photos section on the homepage.',
+        social: 'Header icons plus a populated Social Media feed with posts from the Nordic ski team and hockey.',
+      },
+    pillars: {
+        tickets: 'Header nav Tickets plus per-event Buy tickets links in the schedule.',
+        sportHub: 'Top Stories carousel leads with a football All-GLIAC story; streaming is FloCollege plus Midco Sports Plus.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage, including collapsed nav menus.',
+      },
+    steal: 'Fresh same-week video set: Nov 17-19 highlights and postgame pressers.',
+  },
+  // Northern Michigan Wildcats — id 504 (homepage capture only, Nov 20, 2026)
+  504: {
+    schoolId: 504,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'Videos / Latest Videos present and fresh, Nov 13-17, including hockey highlights and media availability.',
+        photos: 'Galleries present and fresh, Oct 25 to Nov 6, including hockey vs Mankato.',
+        social: 'Header icons repeated in the footer, but no social feed on the homepage.',
+      },
+    pillars: {
+        tickets: 'Header nav TICKETS plus a promo-slider ticket ad plus a Claim your seat ticket splash gate.',
+        sportHub: 'Commercial hero is a ticket promo slider above the story carousel; no streaming platform is promoted as a watch option.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is a top-level nav link, the strongest NIL placement in the conference.',
+      },
+    steal: 'Top-level NIL nav link and a Claim your seat ticket splash.',
+  },
+  // Purdue Northwest Lions — id 505 (homepage capture only, Nov 20, 2026)
+  505: {
+    schoolId: 505,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'LIONS SPORTS VIDEOS present and fairly fresh, Oct 26 season previews and an Aug 25 volleyball preview.',
+        photos: 'Galleries present via the hero story Photo Gallery link, a Fan Info menu link and a Galleries filter in the social wall, but no dated gallery list on the homepage.',
+        social: 'Header icons plus a populated LIONS SOCIAL WALL #POWERONWARD with Instagram and Facebook posts.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS in the top nav plus Tickets under Game Day Info.',
+        sportHub: 'Top Stories rotator leads with a women\'s basketball win; streaming is FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage body text and the Inside Athletics menu.',
+      },
+    steal: 'Populated LIONS SOCIAL WALL #POWERONWARD.',
+  },
+  // Roosevelt Lakers — id 506 (homepage capture only, Nov 20, 2026)
+  506: {
+    schoolId: 506,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Video item includes live audio: Roosevelt women\'s basketball at Maryville.',
+        video: 'Video present and fresh inside Lakers Media, including Makin Waves: November 19th, with no standalone video section.',
+        photos: 'Galleries present via the Galleries filter and gallery items including an NCAA Tournament men\'s soccer gallery; no dates shown.',
+        social: 'Header icons plus a populated LAKERS MEDIA stream with Instagram posts from @rulakers and YouTube items.',
+      },
+    pillars: {
+        tickets: 'White pill Tickets button top right plus Ticket Information in the Fans menu.',
+        sportHub: 'Top Stories lead is a women\'s basketball overtime win; streaming is FloCollege, named via a footer sponsor ad, with a header Livestream button naming no platform.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus; only Influxer merchandise appears in the Fans menu.',
+      },
+    steal: 'CHICAGO IS OUR CAMPUS brand slideshow lower on the page.',
+  },
+  // Saginaw Valley State Cardinals — id 507 (homepage capture only, Nov 20, 2026)
+  507: {
+    schoolId: 507,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'FEATURED VIDEOS present and fresh, including a Nov 20 men\'s basketball postgame interview.',
+        photos: 'GALLERIES present and fresh, latest men\'s basketball vs. Olivet, 29 photos, 10 hours old.',
+        social: 'Header icons plus footer Follow Us links; the Content Stream section is present as a heading but empty, with no social posts rendered.',
+      },
+    pillars: {
+        tickets: 'Purchase Tickets button top right plus a Ticket Info menu and Tickets in Quick Links.',
+        sportHub: 'Top Stories lead is a men\'s basketball comeback win; streaming is FloCollege, named only as a footer sponsor logo, with no Watch/Livestream button in the header.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage body text and the Athletics menu.',
+      },
+    steal: 'Same-day postgame video and fresh dated galleries, latest 10 hours old.',
+  },
+  // Wisconsin-Parkside Rangers — id 508 (homepage capture only, Nov 20, 2026)
+  508: {
+    schoolId: 508,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'Rangers Media Videos tab present and fresh, latest Parkside Preview Nov 19, 2026.',
+        photos: 'Photos tab present but stale, latest May 24, 2025, no gallery newer than May 2025.',
+        social: 'Header icon rows plus a Follow the Rangers block; a #DefendTheDen section is present but empty, heading only.',
+      },
+    pillars: {
+        tickets: 'Pill Tickets button in the green header to the university ticketing site.',
+        sportHub: 'Top Stories rotator leads with a wrestling win over MSU Moorhead; no streaming platform is named on the page, only a Live video link pointing to FloWrestling.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link under Inside Athletics.',
+      },
+    steal: 'Fresh Rangers Media video tab, latest Nov 19.',
+  },
+  // Wayne State Warriors — id 509 (homepage capture only, Nov 20, 2026)
+  509: {
+    schoolId: 509,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio section noted on the homepage.',
+        video: 'No standalone video section; video lives inside the Warrior Social Feed, freshest Nov 20, 2026.',
+        photos: 'IMAGE GALLERIES present and fresh, latest women\'s soccer vs. McKendree Nov 13.',
+        social: 'Populated WARRIOR SOCIAL FEED with YouTube videos and @wsuwarriors Facebook and Instagram posts, including a Nov 20 postgame press conference.',
+      },
+    pillars: {
+        tickets: 'TICKETS dropdown in the main nav plus a TICKETS Quick Links tile and per-event Buy tickets links in the schedule.',
+        sportHub: 'Top Stories lead is a men\'s basketball home loss; streaming is FloCollege, with a Warrior Sports Network menu item also named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage text and menus.',
+      },
+    steal: 'Populated Warrior Social Feed with a same-day postgame press conference.',
+  },
+  // Drury Panthers — id 510 (homepage capture only, Nov 20, 2026)
+  510: {
+    schoolId: 510,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'PANTHERS VIDEOS section present and fresh, latest items dated Nov 18, 2026.',
+        photos: 'No homepage gallery section; only a menu link to Photo Galleries.',
+        social: 'Header icons only (X, Instagram, Facebook, YouTube); no social feed on the homepage.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the header nav plus Buy tickets links in the schedule.',
+        sportHub: 'Story-led Top Stories rotator; streaming via the GLVC Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to the Panthers Team and NIL Store.',
+      },
+    steal: 'A fresh, dated PANTHERS VIDEOS section (Nov 17-18) that leads with postgame reaction.',
+  },
+  // Lewis Flyers — id 511 (homepage capture only, Nov 20, 2026)
+  511: {
+    schoolId: 511,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No dedicated video section; video present via Contentstream YouTube tiles, undated.',
+        photos: 'No homepage gallery section; only a menu link to Lewis Athletics Flickr.',
+        social: 'Header icons plus a populated Contentstream feed, YouTube-only in the 8 tiles shown, with no dates on the tiles.',
+      },
+    pillars: {
+        tickets: 'Menu and schedule ticket links, plus a 2026-27 hoop ticket ad in the promo slider; no header button.',
+        sportHub: 'Story-led Top Stories rotator; streaming via the Great Lakes Valley Conference Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to the NIL Player/Team Store.',
+      },
+    steal: 'The Contentstream as the video home when there is no dedicated video section.',
+  },
+  // Lincoln Blue Tigers — id 512 (homepage capture only, Nov 20, 2026)
+  512: {
+    schoolId: 512,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No video section, tiles, or heading on the homepage.',
+        photos: 'No homepage gallery section; only a menu link to Photo Galleries.',
+        social: 'Footer icons only (Facebook, Twitter/X, Instagram); no header icons and no social feed.',
+      },
+    pillars: {
+        tickets: 'Tickets is a top-level header nav link, plus Buy tickets links in the scoreboard ticker.',
+        sportHub: 'Story-led Top Stories hero with a scoreboard ticker; live video via the GLVC Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link under Inside Athletics.',
+      },
+    steal: 'A very short homepage that still leads with a same-day Elite Eight story and a scoreboard ticker.',
+  },
+  // Maryville Saints — id 513 (homepage capture only, Nov 20, 2026)
+  513: {
+    schoolId: 513,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No dedicated video section on the homepage.',
+        photos: 'Galleries present via the Saints Media feed, undated on the tiles.',
+        social: 'Populated SAINTS MEDIA feed (Facebook, Instagram, and gallery tiles).',
+      },
+    pillars: {
+        tickets: 'Menu-only ticketing; Hometown Ticketing appears only as a footer sponsor ad.',
+        sportHub: 'Story-led Top Stories carousel; streaming promoted as GLVCSN, the official streaming network of the Saints.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The GLVCSN promo framing the conference network as the official streaming network of the Saints.',
+  },
+  // McKendree Bearcats — id 514 (homepage capture only, Nov 20, 2026)
+  514: {
+    schoolId: 514,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'BEARCAT VISION video section present but stale, all three items dated Feb 2024.',
+        photos: 'BEARCAT PHOTOS galleries present but stale, latest Oct 2024.',
+        social: 'Gold utility bar icons plus a populated Conetnt Stream feed with same-day Nov 20 gameday posts.',
+      },
+    pillars: {
+        tickets: 'Header utility ticket icon plus Fan Zone Ticket Sales and Buy Tickets links.',
+        sportHub: 'Story-led Top Stories hero; GLVC Sports Network named only as a footer logo link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link under Inside Athletics.',
+      },
+    steal: 'A populated content stream carrying same-day gameday posts under the BearcatsUnleashed tag.',
+  },
+  // Missouri S&T Miners — id 515 (homepage capture only, Nov 20, 2026)
+  515: {
+    schoolId: 515,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No video section and no photo gallery section on the homepage at all.',
+        photos: 'No photo gallery section on the homepage.',
+        social: 'Populated Miner Pride feed with six MinerSports Facebook posts from Nov 19-20.',
+      },
+    pillars: {
+        tickets: 'Top-level Tickets button in the main nav, with a gold Donate Now button beside it.',
+        sportHub: 'Story-led six-slide carousel; GLVC Sports Network named in the Fan Zone menu and footer.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to the Missouri S and T NIL Policy.',
+      },
+    steal: 'A top-level Tickets button in the main nav with a gold Donate button beside it.',
+  },
+  // Quincy Hawks — id 516 (homepage capture only, Nov 20, 2026)
+  516: {
+    schoolId: 516,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No dedicated video section; only Live video links in the Hawks Schedule.',
+        photos: 'No homepage gallery section; Photo Galleries appears only in the MEDIA menu.',
+        social: 'Footer icons plus per-story share links; the Get Connected section is a heading with no content.',
+      },
+    pillars: {
+        tickets: 'Menu-only ticketing (Basketball Season Tickets under Fan Zone); no header button.',
+        sportHub: 'Story-led Top Stories carousel; streaming via the GLVC Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link under Athletics.',
+      },
+    steal: 'Per-event Live video links inside the Hawks Schedule for swimming and basketball.',
+  },
+  // Rockhurst Hawks — id 517 (homepage capture only, Nov 20, 2026)
+  517: {
+    schoolId: 517,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'A Video region heading exists but is empty, with no videos; Promo and Awards regions are likewise empty.',
+        photos: 'No photo galleries on the homepage.',
+        social: 'STAY CONNECTED section with links only (Instagram, Twitter, Facebook); no embedded feed.',
+      },
+    pillars: {
+        tickets: 'Top-level TICKETS link in the main nav plus Buy tickets links in Upcoming Events.',
+        sportHub: 'Brand and gameday-hub lead with an UPCOMING EVENTS strip; streaming via the Rockhurst Sports Network (GLVCSN).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The UPCOMING EVENTS strip as the page lead, ahead of the story grid.',
+  },
+  // Southwest Baptist Bearcats — id 518 (homepage capture only, Nov 20, 2026)
+  518: {
+    schoolId: 518,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No dedicated video section on the homepage.',
+        photos: 'No homepage gallery section; Photo Gallery appears only in the menus.',
+        social: 'No homepage social section or feed; X and Instagram links only under the Multimedia menu.',
+      },
+    pillars: {
+        tickets: 'Menu-only ticketing under Fan Zone; no header button.',
+        sportHub: 'Story hero behind a full-screen gameday takeover; no streaming platform named, only generic Live Video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to NIL Information under Fan Zone.',
+      },
+    steal: 'A full-screen gameday takeover with records and a View Gameday arrow, though it was showing yesterday\'s Nov 19 matchup on Nov 20.',
+  },
+  // Truman State Bulldogs — id 519 (homepage capture only, Nov 20, 2026)
+  519: {
+    schoolId: 519,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No dedicated video section; video appears only as a YouTube link inside a social post.',
+        photos: 'No gallery section on the homepage; Top Stories images only.',
+        social: 'Populated BEWAREOFDOG content stream with Facebook posts, filters, and a Load more button.',
+      },
+    pillars: {
+        tickets: 'TICKETS and FANS header button with Single Game Tickets in its submenu.',
+        sportHub: 'Story-led Top Stories hero above a score ticker; GLVC Sports Network named only as a footer logo link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link under Inside Athletics.',
+      },
+    steal: 'The populated BEWAREOFDOG content stream with game-day, send-off, and podcast posts.',
+  },
+  // Illinois Springfield Prairie Stars — id 520 (homepage capture only, Nov 20, 2026)
+  520: {
+    schoolId: 520,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'PRAIRIE STARS moments video playlist present and fresh, five videos dated Nov 18, 2026.',
+        photos: 'No homepage gallery section; only a PHOTOS link in the icon row.',
+        social: 'Icons and links only (Facebook, Twitter, Instagram, YouTube, Photos, GLVCSN); no social feed.',
+      },
+    pillars: {
+        tickets: 'Menu and schedule ticket links (BUY TICKETS under Events); no header button.',
+        sportHub: 'Story-led Top Stories rotator; streaming via the GLVC Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The fresh WePlayed moments video playlist with five Nov 18 clips.',
+  },
+  // Indianapolis Greyhounds — id 521 (homepage capture only, Nov 20, 2026)
+  521: {
+    schoolId: 521,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'Videos section present with three postgame videos, undated on the homepage.',
+        photos: 'Galleries section present, including GLVC semifinal and quarterfinal galleries, undated on the homepage.',
+        social: 'Header social icons plus a populated Greyhound Media content stream with filters and a Load More button.',
+      },
+    pillars: {
+        tickets: 'Schedule-only ticketing, as per-event Buy tickets links; no header button.',
+        sportHub: 'Story-led Top Stories hero; Live video links are generic, with the GLVC Sports Network named only as a footer logo link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The on-page Galleries section with tournament galleries beside the postgame Videos section.',
+  },
+  // Missouri-St. Louis Tritons — id 522 (homepage capture only, Nov 20, 2026)
+  522: {
+    schoolId: 522,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'Video present only inside the Stay Connected feed as YouTube items, undated.',
+        photos: 'No homepage gallery section; the photo gallery appears only in the Fan Zone menu.',
+        social: 'Populated Stay Connected feed with Instagram, Facebook, and YouTube posts, including Nov 20 items.',
+      },
+    pillars: {
+        tickets: 'Menu and schedule ticket links in the Events bar; no header button.',
+        sportHub: 'Commercial hero of sponsor promos; streaming via the GLVC Sports Network, with generic Watch and Live video event links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to the Triton Team and NIL Store.',
+      },
+    steal: 'The populated Stay Connected feed carrying the Nov 20 women\'s soccer regional title.',
+  },
+  // Upper Iowa Peacocks — id 523 (homepage capture only, Nov 20, 2026)
+  523: {
+    schoolId: 523,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'Video present only inside Peacock Socials as YouTube items, fresh from Nov 14-18.',
+        photos: 'No homepage gallery section; only a footer Gallery icon link.',
+        social: 'Populated PEACOCK SOCIALS feed with Instagram, Facebook, and YouTube posts dated Nov 14-18.',
+      },
+    pillars: {
+        tickets: 'Menu-only ticketing under Fan Zone; no header button and no per-event ticket links visible.',
+        sportHub: 'Story-led Top Stories rotator; no streaming platform named on the homepage.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only in menu links, including an Influxer NIL agreement and Influxer NIL merchandise.',
+      },
+    steal: 'The populated Peacock Socials feed with fresh Nov 14-18 video.',
+  },
+  // William Jewell Cardinals — id 524 (homepage capture only, Nov 20, 2026)
+  524: {
+    schoolId: 524,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'Dedicated Videos section present and fresh, with postgame clips from Nov 12 and Nov 18.',
+        photos: 'No homepage gallery section; Photo Galleries appears only in the Fan Zone menu.',
+        social: 'Header icons plus a Contentstream section that is empty, with filters only and no posts loaded.',
+      },
+    pillars: {
+        tickets: 'Menu-only ticketing under Fan Zone; no header button.',
+        sportHub: 'Brand hero banner over a campus aerial, with a story slideshow below; streaming via the GLVC Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link under Inside Athletics.',
+      },
+    steal: 'A dedicated Videos section with fresh postgame and Inside The Nest episodes.',
+  },
+  // Ashland Eagles — id 525 (homepage capture only, Nov 20, 2026)
+  525: {
+    schoolId: 525,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No dedicated video section and no photo gallery section on the homepage.',
+        photos: 'No photo gallery section on the homepage.',
+        social: 'No social icons, links, or feed on the homepage; only a STAY CONNECTED banner image with no clickable links.',
+      },
+    pillars: {
+        tickets: 'TICKETS header nav item plus Buy tickets links in the schedule for the Nov 24 games.',
+        sportHub: 'Story-led Top Stories rotator; streaming via FloCollege, named in the footer.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A same-day lead story paired with a header TICKETS nav item.',
+  },
+  // Cedarville Yellow Jackets — id 526 (homepage capture only, Nov 20, 2026)
+  526: {
+    schoolId: 526,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'Yellow Jackets Media VIDEOS tab present and fresh, four videos from Nov 14-17.',
+        photos: 'PHOTOS tab present and fresh, four galleries from Nov 11-17.',
+        social: 'Header icons plus a populated Content Stream with Instagram and Facebook posts.',
+      },
+    pillars: {
+        tickets: 'Menu and schedule ticketing via HomeTown Ticketing; no header TICKETS button (the header has WATCH LIVE instead).',
+        sportHub: 'Featured Story hero; streaming via FloCollege, with a Great Midwest Digital Network link among the header icons.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Fresh video and photo tabs (Nov 11-17) with a populated Content Stream.',
+  },
+  // Hillsdale Chargers — id 527 (homepage capture only, Nov 20, 2026)
+  527: {
+    schoolId: 527,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'VIDEOS section present and fresh, with Nov 18-19 highlights and postgame pressers.',
+        photos: 'PHOTOS section present but stale, with only Feb 2025 and Apr 2025 galleries.',
+        social: 'Header icons only (Facebook and Instagram); no social feed section on the homepage.',
+      },
+    pillars: {
+        tickets: 'Menu and promo ticketing (Purchase Tickets, a Tickets on sale promo, TicketSmarter); no header button.',
+        sportHub: 'Story-led Top Stories rotator; streaming via FloCollege, with a header LIVE VIDEO link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Same-day video highlights (Nov 18-19) in a dedicated VIDEOS section.',
+  },
+  // Kentucky Wesleyan Panthers — id 528 (homepage capture only, Nov 20, 2026)
+  528: {
+    schoolId: 528,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No dedicated video section; Video appears only as scoreboard Live video links.',
+        photos: 'No homepage gallery section; Photo Gallery appears only in the Multimedia menu.',
+        social: 'Populated Content Stream with eight Facebook posts dated Nov 14-18, but no Instagram post shown.',
+      },
+    pillars: {
+        tickets: 'Menu and schedule ticketing (Online Tickets, Basketball Tickets, Buy tickets links); no header button.',
+        sportHub: 'Story-led Top Stories carousel; streaming via FloCollege, with live-video links to FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A populated Facebook Content Stream with Nov 14-18 posts.',
+  },
+  // Lake Erie Storm — id 529 (homepage capture only, Nov 20, 2026)
+  529: {
+    schoolId: 529,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No video section; the word Video does not occur on the homepage at all.',
+        photos: 'No homepage gallery section; Photo Gallery appears only in the Fan Zone menu.',
+        social: 'A Socialmedia section with Instagram and Facebook tabs, both rendered as empty white placeholder boxes.',
+      },
+    pillars: {
+        tickets: 'Menu-only ticketing under Fan Zone plus a TicketSmarter link; no header button.',
+        sportHub: 'Story-led Top Stories carousel; FloCollege appears only as a footer sponsor logo, with generic Live Stream links in the Fan Zone.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The Count Down module counting down to the next Storm event.',
+  },
+  // Malone Pioneers — id 530 (homepage capture only, Nov 20, 2026)
+  530: {
+    schoolId: 530,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'A header Audio icon links to the Great Midwest Digital Network.',
+        video: 'Pioneers Media video tiles present but stale, with every dated item from September 2023.',
+        photos: 'Pioneers Media photo tiles present but stale, with every dated item from September 2023.',
+        social: 'Header icon row only (Facebook, Twitter, YouTube, Instagram); no embedded social feed on the homepage.',
+      },
+    pillars: {
+        tickets: 'Menu and schedule ticketing (Purchase Online Tickets, Buy tickets links, and a ticket promo tile); no header button.',
+        sportHub: 'Story-led Top Stories carousel; streaming via FloCollege, with a header Audio link to the Great Midwest Digital Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only in menu links to the NIL Policy and NIL Reporting Form.',
+      },
+    steal: 'The CHRIST CENTERED. ATHLETE FOCUSED. COACH DRIVEN. tagline above the hero.',
+  },
+  // Northwood Timberwolves — id 531 (homepage capture only, Nov 20, 2026)
+  531: {
+    schoolId: 531,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'A Recent Videos heading is present but no video items are listed under it.',
+        photos: 'No gallery section on the homepage.',
+        social: 'Header icons only (Instagram, Facebook, Twitter, YouTube); no social feed section on the homepage.',
+      },
+    pillars: {
+        tickets: 'Tickets in the main nav plus a utility ticket icon, a Next Event ticket link, and a playoff ticket story.',
+        sportHub: 'Story carousel in the DOM that rendered as a blank white block; FloCollege named in the sponsors carousel and footer, with a Broadcasts link in the nav.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The playoff ticket story for the Northwood vs. Grand Valley State NCAA playoff game.',
+  },
+  // Ohio Dominican Panthers — id 532 (homepage capture only, Nov 20, 2026)
+  532: {
+    schoolId: 532,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No standalone video section, but video is present inside the Claws Out feed, including a Nov 16 sports update.',
+        photos: 'No gallery section on the homepage.',
+        social: 'Populated Claws Out social feed with Instagram and YouTube posts from ODU Athletics.',
+      },
+    pillars: {
+        tickets: 'Menu and schedule ticketing (Fan Zone Tickets, Buy Tickets in the Next Matchup block); no header button.',
+        sportHub: 'Story-led Top Stories grid below a scoreboard strip; streaming via FloCollege and the Great Midwest Digital Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The populated Claws Out feed carrying video posts inside it.',
+  },
+  // Thomas More Saints — id 533 (homepage capture only, Nov 20, 2026)
+  533: {
+    schoolId: 533,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No video section on the homepage and no video items in the homepage content.',
+        photos: 'No gallery section on the homepage.',
+        social: 'A SAINTS SOCIAL heading is present mid-page, but no posts appeared during the capture.',
+      },
+    pillars: {
+        tickets: 'Menu and sidebar ticketing (QUICK LINKS Tickets, Ticket Information, and a GAME DAY TICKETS promo slider); no header button.',
+        sportHub: 'Story-led Top Stories carousel; streaming via FloCollege, with a Great Midwest Digital Network menu link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Right-rail QUICK LINKS with Live on FloCollege.',
+  },
+  // Tiffin Dragons — id 534 (homepage capture only, Nov 20, 2026)
+  534: {
+    schoolId: 534,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'A WTUD Dragon Radio link is present on the homepage.',
+        video: 'No standalone video section; only Live video scoreboard links.',
+        photos: 'No photo-gallery section on the homepage.',
+        social: 'Populated Content Stream DragonNation with Facebook and Instagram posts mirroring the Nov 19 basketball stories.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS button plus Buy tickets links in the scoreboard.',
+        sportHub: 'Story-led Top Stories carousel; FloCollege named in a sponsor rotator, with a generic WATCH LIVE header link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The populated DragonNation stream with a header TICKETS button.',
+  },
+  // Findlay Oilers — id 535 (homepage capture only, Nov 20, 2026)
+  535: {
+    schoolId: 535,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No standalone video section; the only video element is the Great Midwest Digital Network promo slide.',
+        photos: 'Latest photos and GALLERIES section present but stale, with the only dated gallery from March 25, 2026.',
+        social: 'Header icons plus a populated Content Stream with two Instagram posts from findlayoilers.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS button plus TICKET INFORMATION under FANS.',
+        sportHub: 'Story-led Top Stories carousel; streaming via the Great Midwest Digital Network, the only school in the conference naming no Flo platform.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link under ABOUT.',
+      },
+    steal: 'A same-day lead story with a header TICKETS button.',
+  },
+  // Ursuline Arrows — id 536 (homepage capture only, Nov 20, 2026)
+  536: {
+    schoolId: 536,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or radio presence noted on the homepage.',
+        video: 'No standalone video section; Arrows on YouTube is menu-only.',
+        photos: 'No gallery thumbnails or dates on the homepage; only an ARROW SHOTS gallery rotator link.',
+        social: 'A Social Media Content Stream region is present mid-page but empty, with no posts, links, or handles rendered.',
+      },
+    pillars: {
+        tickets: 'Menu and schedule ticketing (Ticket Information, TicketSmarter resale); no header button.',
+        sportHub: 'Story slider beside a live Gameday Countdown; FloCollege appears in the footer sponsor rotator, with the Great Midwest Digital Network in the menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The live Gameday Countdown beside the story slider.',
+  },
+  // Walsh Cavaliers — id 537 (homepage capture only, Nov 20, 2026)
+  537: {
+    schoolId: 537,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Q92 Sports Football Audio is listed in the FAN ZONE menu.',
+        video: 'No standalone video section; video lives inside the social stream as play-video cards, freshest Nov 16, 2026.',
+        photos: 'No photo-gallery section on the homepage; the word gallery does not appear in homepage text.',
+        social: 'Header icons plus a populated Social and awards stream with video cards from WalshCavaliers.',
+      },
+    pillars: {
+        tickets: 'Menu-only ticketing under FAN ZONE; no header TICKETS button.',
+        sportHub: 'Story-led Top Stories carousel; streaming via FloCollege, with a G-MAC Digital Network link in the social region.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link to the NIL Policy.',
+      },
+    steal: 'The populated social stream with fresh Nov 16 video cards.',
+  },
+  // Angelo State Rams — id 538 (homepage capture only, Nov 20, 2026)
+  538: {
+    schoolId: 538,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'LISTEN LIVE button on the hero, alongside FLOCOLLEGE, LIVE STATS, TICKETS and GAME NOTES buttons.',
+        video: 'Video section fresh — latest Press Conference - Chuck Waddington (November 16th, 2026), plus ASU Backstage Pass Episode 8.',
+        photos: 'Galleries present, dates not displayed — Rambelles Golf Tournament (24 images), 2026 Ram Club Golf Tournament (68 images), Rambelles vs. Lubbock Christian (25 images).',
+        social: 'Follow Us icons/links only (Facebook, Instagram, X, YouTube); no embedded feed.',
+      },
+    pillars: {
+        tickets: 'Header Tickets in the main nav, plus a TICKETS button on the hero.',
+        sportHub: 'Story hero (MBB home-opener preview) with FloCollege watch links. Streaming: FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (NIL at ASU under the Athletics menu).',
+      },
+    steal: 'The hero-button row — FLOCOLLEGE / LISTEN LIVE / LIVE STATS / TICKETS / GAME NOTES on one story hero.',
+  },
+  // Cameron Aggies — id 539 (homepage capture only, Nov 20, 2026)
+  539: {
+    schoolId: 539,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'No standalone Video section; videos only inside the Content Stream and stale — latest Men\'s & Women\'s Golf 26 Preview, Sep 9.',
+        photos: 'Galleries absent — no Galleries heading or gallery text anywhere on the homepage.',
+        social: 'Populated Content Stream with Facebook/YouTube/Instagram filters and live posts, plus header icons (Instagram, Facebook, Twitter, YouTube).',
+      },
+    pillars: {
+        tickets: 'Gold Tickets button in the main nav, Fan Zone > Tickets, and a Promo A Purchase basketball tickets tile.',
+        sportHub: 'Story hero (MBB recap) under a promo row: Watch Cameron athletics live on Flo College. Streaming: FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (Name, Image & Likeness (NIL) under Recruits > NCAA Compliance Hub).',
+      },
+    steal: 'The populated Content Stream — including a Black (& Gold) Friday Sale post for a $100 basketball season pass starting Monday 11/23.',
+  },
+  // Dallas Baptist Patriots — id 540 (homepage capture only, Nov 20, 2026)
+  540: {
+    schoolId: 540,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Patriots Multimedia Videos tab, fresh — latest Nov 19 DBU Volleyball Press Conference after Loss to UT Tyler, plus Nov 16 women\'s-soccer highlights/presser.',
+        photos: 'Galleries present but stale — latest #10 Women\'s Soccer vs. OK Christian, Sep 26; then Sep 19 and Sep 17.',
+        social: 'Populated Patriots Multimedia Social tab with posts from DBU Women\'s Soccer and DBU Athletics, plus a Load More button; no social icons in main nav.',
+      },
+    pillars: {
+        tickets: 'Tickets (with Shop / Give) in the top-right header; also Fans > Gameday Buy Tickets / Ticket Interest Form.',
+        sportHub: 'Top Stories grid led by a women\'s-soccer regional-championship story. Streaming: ESPN+ for baseball, FloCollege for other sports.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The Patriots Multimedia tabbed section (Social / Videos / Galleries) and the ESPN+ baseball carve-out alongside FloCollege.',
+  },
+  // Eastern New Mexico Greyhounds — id 541 (homepage capture only, Nov 20, 2026)
+  541: {
+    schoolId: 541,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Video fresh in the Content Stream — Nona Borden previews Lubbock Christian matchup, Art Briles sets his sights on Sul Ross State, 2026 College Daze Rodeo: Short Round.',
+        photos: 'Galleries absent — no gallery/photos section.',
+        social: 'Populated Content Stream with Facebook/Instagram/Twitter/YouTube filters and video cards.',
+      },
+    pillars: {
+        tickets: 'BUY TICKETS in the main nav, plus PURCHASE TICKETS in the calendar.',
+        sportHub: 'Story hero (cross-country regional-championship preview). Streaming: FloCollege (sponsor banner Live on FloCollege).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (EASTERNIL (OPENDORSE) under Student-Athletes).',
+      },
+    steal: 'The populated in-stream video cards — coach and athlete previews sitting inside the Content Stream, not a separate video page.',
+  },
+  // Lubbock Christian Chaparrals — id 542 (homepage capture only, Nov 20, 2026)
+  542: {
+    schoolId: 542,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Video mixed freshness — LCU Women\'s Basketball Highlights vs. Western Colorado (11/9/26) fresh, and LCU WBB Highlights vs. ENMU - 1/17/26 (10 months old).',
+        photos: 'Galleries absent — no gallery/photos section.',
+        social: 'Content Stream / SOCIAL MEDIA heading, but the feed area was blank/empty; social links in the Fan Zone menu (Facebook, Twitter, Youtube).',
+      },
+    pillars: {
+        tickets: 'Menu-only — Fan Zone menu Tickets and TicketSmarter - Official Ticket Resale Marketplace; no header tickets button.',
+        sportHub: 'Story hero (WBB home-tournament preview). Streaming: FloSports, named only via a footer logo/link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The gameday graphic inside the hero — date, time and opponent for the home tournament, even though this capture got the day of the week wrong (Saturday, Nov. 20 — a Friday).',
+  },
+  // Midwestern State Mustangs — id 543 (homepage capture only, Nov 20, 2026)
+  543: {
+    schoolId: 543,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Audio broadcast in the Social feed — 11-7: Midwestern State vs UT Permian Basin - Audio Broadcast (Nov 8).',
+        video: 'No standalone Videos section; videos inside the Social feed, fresh — 2026 NCAA DII Men\'s Soccer Second Round Postgame Interview: MSU (Nov 15).',
+        photos: 'Galleries present but stale — 2024 items in the Social feed (2024 United Soccer Coaches All-Region, Dec 10; 2024 D2CCA All-South Central Region Men, Nov 26).',
+        social: 'Populated Social Content Stream (mixed Twitter/Instagram/YouTube/galleries), with footer icons for Instagram, Twitter, YouTube.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the main nav; also Buy Tickets Online and per-event Buy tickets links in the schedule.',
+        sportHub: 'FloCollege promo banner (LIVE ON FLOCOLLEGE) above the Stories grid. Streaming: FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (Midwestern State NIL Policy under Inside Athletics > Student-Athlete Zone).',
+      },
+    steal: 'The LIVE ON FLOCOLLEGE hero banner — the streaming offer is the first thing on the page, above the stories.',
+  },
+  // Oklahoma Christian Eagles — id 544 (homepage capture only, Nov 20, 2026)
+  544: {
+    schoolId: 544,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'EAGLE VIDEOS, most recent Aug 18, 2026 — Volleyball 2026 Media Day and Women\'s Soccer 2026 Media Day (08.18.26), Men\'s Soccer Media Day (08.17.26).',
+        photos: 'Galleries absent — no gallery section.',
+        social: 'SOCIAL MEDIA heading + SOCIAL MEDIA DIRECTORY link, but the feed area rendered as a large blank white space; no icons/posts visible.',
+      },
+    pillars: {
+        tickets: 'Schedule-only — Buy tickets links only in the Upcoming calendar (e.g. WBB vs Oklahoma Baptist, Nov 21); no header button.',
+        sportHub: 'Stories carousel led by a cross-country regional preview. Streaming: FloCollege (header WATCH ON FLO|COLLEGE).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (top-level nav NIL with NIL MARKETPLACE submenu; no NIL in body copy).',
+      },
+    steal: 'The header WATCH ON FLO|COLLEGE link paired with a LIVE STREAMS - OKLAHOMA CHRISTIAN ATHLETICS (FLOCOLLEGE) menu item.',
+  },
+  // St. Edward's Hilltoppers — id 545 (homepage capture only, Nov 20, 2026)
+  545: {
+    schoolId: 545,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'No Videos section; video appears only as one Instagram reel inside the social feed (highlights and freshman Nolan Barkley).',
+        photos: 'Galleries present and fresh inside the Social Media section — Women\'s Basketball vs. Black Hills State (Nov 13), Men\'s Basketball Homecoming (Nov 7), Women\'s Basketball Homecoming (Nov 7).',
+        social: 'Populated Social Media stream for @seuathletics with three Instagram posts and a Load More Social Posts button, plus header icons (Facebook, X, Instagram).',
+      },
+    pillars: {
+        tickets: 'Tickets first item in a prominent Quick Links row under the header, plus Fans menu Tickets and a Pack the RAC! / Buy Tickets promo.',
+        sportHub: 'News grid led by an MBB recap (105-67 win over Texas A&M-San Antonio). Streaming: FloCollege (Live Stream on FloCollege in the Fans menu).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent as a named term — no NIL in homepage text or menus (an Influxer merch store is linked without the word NIL).',
+      },
+    steal: 'The fresh in-feed galleries (Nov 7-13) and the Pack the RAC! ticket promo.',
+  },
+  // St. Mary's Rattlers — id 546 (homepage capture only, Nov 20, 2026)
+  546: {
+    schoolId: 546,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'FEATURED VIDEOS, but stale — latest Coleman\'s Corner: Spring 2026 (Jun 17), then baseball postgame interviews (May 4 and May 3); nothing newer than June.',
+        photos: 'GALLERIES fresh and dated with counts — MBB at Colo. Sch. of Mines 11/13/2026 (10 photos), WBB vs Concordia 11/9/2026 (22 photos), Casino Night 11/6/2026 (21 photos).',
+        social: 'Header + footer icons (Facebook, Twitter/X, Instagram, YouTube), but the Content Stream section contains no posts.',
+      },
+    pillars: {
+        tickets: 'White Tickets button in the top nav bar (with Shop), plus Buy Tickets in Quick Links, a Tickets link in the game countdown, and a 2026-2027 GAME TICKETS promo.',
+        sportHub: 'Top Stories lead (WBB matinee at UCO) with a Watch on FloCollege scoreboard badge. Streaming: FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (NIL Policy under Inside Athletics > FOR STUDENT-ATHLETES; no NIL in body copy).',
+      },
+    steal: 'The dated GALLERIES cards with photo counts (Nov 13, 10 photos) and the white header Tickets button.',
+  },
+  // Sul Ross Lobos — id 547 (homepage capture only, Nov 20, 2026)
+  547: {
+    schoolId: 547,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Video absent — no video section.',
+        photos: 'Galleries present but stale — latest 11-16-2024 SRSU FB VS. UTPB, then Nov 15 and Nov 12, 2024 (about 2 years old).',
+        social: 'Empty feeds — headings Facebook, Twitter, Instagram with no posts shown; Fan Zone menu links Twitter/Facebook/YouTube.',
+      },
+    pillars: {
+        tickets: 'Menu-only — Fan Zone > TICKETS; no header button.',
+        sportHub: 'Story hero (MBB) behind a GAMEDAY! splash gate for ticket and Flo Sports information. Streaming: FloSports.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (NAME, IMAGE AND LIKENESS (NIL) under Inside Athletics > Student-Athlete Information).',
+      },
+    steal: 'The GAMEDAY! splash gate — ticket and Flo Sports information up front, with Continue to Home and Skip Permanently links.',
+  },
+  // Texas A&M International Dustdevils — id 548 (homepage capture only, Nov 20, 2026)
+  548: {
+    schoolId: 548,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'No dedicated video section (only per-event live-video links).',
+        photos: 'Galleries present and fresh — TAMIU vs CBS MBB Nov 19, TAMIU VS Southwestern Adventist Nov 17, Nov 9, Nov 7, Nov 6, Oct 30.',
+        social: 'Social heading with a Dustdevil Media Wall, filters All / Photos only; the wall is photo galleries only, no social posts shown.',
+      },
+    pillars: {
+        tickets: 'Tickets in the main header nav (also Watch, Donate).',
+        sportHub: 'Story hero (WBB road win at Colorado Christian) under a cross-country WATCH LIVE! gameday promo. Streaming: none named — only generic per-event Video / Live video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The fresh gallery rail (Nov 6-19) and the cross-country WATCH LIVE! promo sitting above the lead story.',
+  },
+  // Texas A&M–Kingsville Javelinas — id 549 (homepage capture only, Nov 20, 2026)
+  549: {
+    schoolId: 549,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Videos / Javelina Sports Network, fresh — latest NOVEMBER 20 MBB Postgame press conference vs CSU-Mesa 11/20/26, then Nov 18 and Nov 16.',
+        photos: 'Galleries present and fresh — FB vs UTPB 11/14, Fb vs SRU 10/7 Senior Night, FB VS MSU 10/31, FB vs ASU 10/24, MBB Scrimmage 10/20.',
+        social: 'Icons/links only — header icons for Facebook, X/Twitter, Instagram, YouTube, plus a #GoJavelinas section with Facebook / Twitter / Instagram links; no populated feed.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the main header nav.',
+        sportHub: 'Story hero flanked by gameday-hub elements: Countdown To Gameday (WBB at Incarnate Word, Nov 23) + Event Zone scoreboard. Streaming: Flo (flo logo under the Scoreboard).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The Countdown To Gameday + Event Zone scoreboard framing around a story hero — the conference\'s only gameday-hub hero framing.',
+  },
+  // Texas Woman's Pioneers — id 550 (homepage capture only, Nov 20, 2026)
+  550: {
+    schoolId: 550,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'PIONEERS VIDEOS, stale — latest items dated 09.19.26 (TWU VS SRSU postgame interview and TWU SOCCER DEFEATS SRSU 2-0), two months old at capture.',
+        photos: 'Galleries absent — no gallery/photo section or menu item on the homepage.',
+        social: 'SOCIAL ZONE heading with no posts visible/loaded; per-sport X and Instagram links appear in the Sports menus.',
+      },
+    pillars: {
+        tickets: 'Menu-only (plus schedule-only) — TICKETS under FANS/VISITORS and per-event TICKETS / BUY TICKETS FOR… links in the Pioneers Calendar; no header button.',
+        sportHub: 'Top Stories rotator led by a women\'s-soccer season-closer at No. 1 DBU. Streaming: FloCollege (FLOCOLLEGE under FANS/VISITORS; FloSports logo in footer).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The per-event TICKETS / BUY TICKETS FOR… links in the Pioneers Calendar — tickets sold event by event even without a header button.',
+  },
+  // UT Permian Basin Falcons — id 551 (homepage capture only, Nov 20, 2026)
+  551: {
+    schoolId: 551,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'VIDEO ZONE, freshness mixed/undated — UTPB Athletics Hall of Fame: 2008 Volleyball Team, 2026 Lone Star Conference Football Media Day, UTPB Texas Roadhouse Press Conference - 4/20/26 - Volleyball.',
+        photos: 'Galleries absent — no gallery/photo section on the homepage.',
+        social: 'Populated FALCONS SOCIAL feed with All/Instagram/Facebook filters and posts (Picked up the W on the road! #BeGreat; Tiger Invitational, Nov. 20).',
+      },
+    pillars: {
+        tickets: 'Orange Tickets button in the header (with Give Now and Shop).',
+        sportHub: 'Top Stories rotator led by an all-conference football honors story. Streaming: FloCollege (Flo College logo/link in the footer).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (NIL as a top-level header menu button).',
+      },
+    steal: 'The populated FALCONS SOCIAL feed and the orange header Tickets button.',
+  },
+  // UT Dallas Comets — id 552 (homepage capture only, Nov 20, 2026)
+  552: {
+    schoolId: 552,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Videos, undated and brand-led — The Acceptance- UTD\'s Historic Call with the NCAA, Championship ready- UT Dallas Approved as Full NCAA Division II Member, 2025-26 Comet MVP\'s.',
+        photos: 'No homepage gallery section; menu-only links exist — Photo Galleries (Through 2022) and Photo Galleries (Current).',
+        social: 'Icons/links only — Comets Social Zone contains only Facebook, Twitter and Instagram links; no posts shown.',
+      },
+    pillars: {
+        tickets: 'Menu-only (plus promo tile and schedule-only) — Tickets in the Fan Zone menu, a Promo 1 - TICKETS tile, and per-event TICKETS links in the scoreboard; no header button.',
+        sportHub: 'Top Stories led by an All-Academic cross-country story. Streaming: FloCollege (Watch Live on FloCollege in the Fan Zone menu).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (NIL (Name, Image, Likeness) under Compliance).',
+      },
+    steal: 'Leading with an All-Academic Team story as the featured Top Story — honors as the hero.',
+  },
+  // UT Tyler Patriots — id 553 (homepage capture only, Nov 20, 2026)
+  553: {
+    schoolId: 553,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'VIDEO ZONE, fresh — latest UT Tyler Volleyball vs DBU NCAA Regional Round 1 Postgame Press Conference 11-19-26, plus items dated 11-19, 11-18, 11-14, 11-12, 11-11-26.',
+        photos: 'No homepage gallery section (menu-only Photo Gallery links under Fan Zone and Recruits); only the WELCOME HOME hero slideshow.',
+        social: 'No labelled social section or populated feed; four unlabeled new-window icon links in the footer area.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the SHOP / DONATE / TICKETS row, plus Tickets in the Fan Zone.',
+        sportHub: 'Brand hero (WELCOME HOME slideshow over a basketball-court photo) above a WBB Top Stories lead. Streaming: FloCollege (FloCollege (Watch Live) in the Fan Zone menu).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (Name, Image and Likeness under Student-Athletes; not in body copy).',
+      },
+    steal: 'The WELCOME HOME brand hero and the fresh VIDEO ZONE — press conferences dated Nov 11-19, the freshest video rail in the conference.',
+  },
+  // West Texas A&M Buffaloes — id 554 (homepage capture only, Nov 20, 2026)
+  554: {
+    schoolId: 554,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'VIDEOS, fresh — now playing WT Insider Episode 13, November 18, then WT Insider Episode 12, October 21, and weekly press conferences dated October 12.',
+        photos: 'Galleries absent — no photo-gallery section or menu item found on the homepage.',
+        social: 'SOCIAL MEDIA heading and #BUFFNATION with links WTAthletics and WTAMUBuffs; no populated feed items captured.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the main nav, with TICKETS / PURCHASE TICKETS / Ticketing Central in its menu.',
+        sportHub: 'Top Stories lead (No. 25 Lady Buffs rally to beat RV UC-Colorado Springs). Streaming: FloCollege (FloCollege link beside the schedule).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (NIL listed in the Department menu; not in body copy).',
+      },
+    steal: 'The WT Insider weekly video series — Episode 13 dated November 18, a standing show rather than one-off clips.',
+  },
+  // Western New Mexico Mustangs — id 555 (homepage capture only, Nov 20, 2026)
+  555: {
+    schoolId: 555,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'No dedicated video section — only Live video links in Events + YouTube under the Multimedia menu.',
+        photos: 'Galleries present but stale — only Men\'s Tennis vs St Mary\'s Mar. 28, Women\'s Tennis vs St Mary\'s Mar. 28 and Men\'s Tennis vs St Mary\'s Mar. 27 (March, about eight months old).',
+        social: 'Empty feed — header icons for Twitter, TikTok, Facebook, Instagram + YouTube, plus a #RareBreed content stream with Follow Us On Twitter and LOAD MORE; the feed area itself was empty.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the main nav, plus Tickets under each sport\'s menu.',
+        sportHub: 'Story rotator led by a WBB home-opener win with a FINAL SCORE graphic (WNMU 79, MSUD 77). Streaming: FloCollege (named only via a FLO COLLEGE sponsor logo in the footer).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The FINAL SCORE graphic on the hero slide — the result (WNMU 79, MSUD 77) shown on the story itself.',
+  },
+  // Auburn Montgomery Warhawks — id 556 (homepage capture only, Nov 20, 2026)
+  556: {
+    schoolId: 556,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'No dedicated video section and no photo-gallery section; one video embedded only in the social stream (All in Campaign Teaser).',
+        photos: 'No photo-gallery section on the homepage.',
+        social: 'Populated Trending at AUM feed (All / IG / FB / YouTube filters) with Load More, plus header icons (IG, FB, Twitter/X, YouTube).',
+      },
+    pillars: {
+        tickets: 'Tickets in main nav (dropdown), plus a schedule Tickets link for Nov 21 MBB vs Selma.',
+        sportHub: 'Story carousel topped by a corporate-partnership announcement. Streaming: FloSports (header and footer logo/link).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The populated Trending at AUM feed with platform filters and Load More.',
+  },
+  // Christian Brothers Buccaneers — id 557 (homepage capture only, Nov 20, 2026)
+  557: {
+    schoolId: 557,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'No dedicated video section (YouTube Channel is a menu link only).',
+        photos: 'Galleries yes and fresh — Bucs Media: First Round vs UAH 26 (Nov 16), Senior Night VB 26 (Nov 13), Mark Sullivan Golf Scramble (Nov 10).',
+        social: 'Populated #BUCNation / @cbubucs feed with LOAD MORE, plus Follow Us icons (IG, X, FB).',
+      },
+    pillars: {
+        tickets: 'Prominent TICKETS button top-right, plus Tickets under FANS.',
+        sportHub: 'Story hero (MBB home-opener loss to Harding) under a Donate Banner promo. Streaming: FloCollege (FloCollege Streaming Network in the MULTIMEDIA menu).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The fresh Bucs Media galleries (Nov 10-16) and the prominent top-right TICKETS button.',
+  },
+  // Delta State Statesmen — id 558 (homepage capture only, Nov 20, 2026)
+  558: {
+    schoolId: 558,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'GOSTATESMEN.TV, fresh — Mississippi Farm Bureau Press Conference 11/16/2026, C Spire Statesmen Highlights: Week of 11.9-11.14, press conferences 11/10 and 11/2.',
+        photos: 'Galleries yes and fresh — latest FB vs Valdosta (senior day) 11.14.26.',
+        social: 'Header and sticky-bar icons (Mail, RSS, FB, IG, Twitter/X); Statesman Social Media section items are photo galleries, not social-post text — no populated text feed observed.',
+      },
+    pillars: {
+        tickets: 'TICKETS dropdown in the green header nav, with Direct Ticket Purchase Here, TicketSmarter resale, and 2026 Hall of Fame Induction Ceremony Tickets.',
+        sportHub: 'Story / gameday-preview hero (Lady Statesmen at the Washburn Classic). Streaming: FloCollege (Watch on FloCollege) plus in-house GOSTATESMEN.TV.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The in-house GOSTATESMEN.TV press-conference hub, fresh to Nov 16.',
+  },
+  // Lee Flames — id 559 (homepage capture only, Nov 20, 2026)
+  559: {
+    schoolId: 559,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Podcast in the Content Stream — latest card Burn \'Em Up Podcast Episode 100 - Athletic Director John Maupin (Oct 28).',
+        video: 'Video present, mixed fresh/stale — the Content Stream is the video feed (latest Oct 28; rest Jan-May).',
+        photos: 'No gallery section on the homepage body; menu-only Photo Galleries under MULTIMEDIA.',
+        social: 'Populated Content Stream #FiredUp with All/Twitter/IG/YouTube/FB filters; latest card Oct 28, older cards Jan-May.',
+      },
+    pillars: {
+        tickets: 'No ticket presence — 0 mentions in full homepage/menu text; no header button, no FANS-menu item. The only Gulf South school with no ticket presence at all.',
+        sportHub: 'Story hero (WBB win over an unnamed opponent, 69-38, to go 2-1). Streaming: FloCollege (Watch Games Live on FloCollege).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (Name, Image and Likeness under INSIDE ATHLETICS; not in body).',
+      },
+    steal: 'The Burn \'Em Up Podcast reaching Episode 100 with the athletic director — a milestone episode carried in the Content Stream.',
+  },
+  // Mississippi Christian Choctaws — id 560 (homepage capture only, Nov 20, 2026)
+  560: {
+    schoolId: 560,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Choctaw #moments, fresh — latest Game Digest - MIC at TNU Men\'s soccer 2026/10/31, plus Sep 19 items and one 2025/11/16 item.',
+        photos: 'No gallery section on the homepage body; menu-only CHOCTAW PHOTOS under DEPARTMENT/MULTIMEDIA.',
+        social: 'Empty feed — Content Stream #COTM shows All/Twitter/IG/Headlines filters and LOAD MORE but no posts rendered; footer links are FB/Twitter/IG only.',
+      },
+    pillars: {
+        tickets: 'Tickets (opens in new window) in the top bar, alongside Donate/Shop; also ATHLETIC TICKET SALES under DEPARTMENT.',
+        sportHub: 'Story hero (MBB rally past Pensacola Christian) under a scoreboard strip. Streaming: FloSports (WATCH CHOCTAWS ON FLOSPORTS).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The Choctaw #moments WePlayed highlights — game digests as the video rail.',
+  },
+  // Trevecca Nazarene Trojans — id 561 (homepage capture only, Nov 20, 2026)
+  561: {
+    schoolId: 561,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Videos / LATEST VIDEO, all Nov 17 vs Bryan College — Coach Nate Moran postgame interview, highlights, plus halftime and pregame clips.',
+        photos: 'Galleries mixed — 2025-26 Men\'s and Women\'s Basketball Head Shots 10/12 (fresh), but Baseball 6/16 and Kenny Thomas #19 First Pitch 6/16 (June, stale).',
+        social: 'Empty feed — Content Stream heading reads SOCIAL MEDIA but no posts rendered; MEDIA / NEWS > SOCIAL lists X/Twitter, Facebook, Instagram; no social icons in the footer.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the top nav; also Tickets under INSIDE TREVECCA and FANZONE.',
+        sportHub: 'Story hero (MBB throttle Bryan (Tenn.), break the century mark). Streaming: none named — only an unnamed Live Stream link under MEDIA / NEWS.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The all-Nov-17 LATEST VIDEO set — postgame interview, highlights, halftime and pregame from one game, all on one day.',
+  },
+  // Union Bulldogs — id 562 (homepage capture only, Nov 20, 2026)
+  562: {
+    schoolId: 562,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Video Gallery, fresh — 2026-27 Union Men\'s Basketball Preseason Interviews, Nov 11; 2026-27 Union Women\'s Basketball Preseason Interviews, Nov 9.',
+        photos: 'Photo Galleries, fresh — W. Cross Country at GSC Championship, Nov 6; M. Cross Country at GSC Championship, Nov 6; Women\'s Golf at the Flager Fall Slam, Oct 29.',
+        social: 'Icons/links only — FB, IG, X/Twitter in header (and in menus); no embedded/populated social feed on the homepage.',
+      },
+    pillars: {
+        tickets: 'Menu/Quick Links + schedule-only — Buy Tickets in Quick Links, Ticket Information under Fans, plus per-event Tickets links in Schedule (e.g. MBB vs Maryville, Nov 21); no header button.',
+        sportHub: 'Story hero (cross-country teams turn focus to NCAA D2 South Region Championships). Streaming: FloCollege (Quick Link Watch on FloCollege).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (Name, Image, Likeness under Compliance menu; no NIL item in body copy).',
+      },
+    steal: 'The fresh Video Gallery and Photo Galleries (both Nov 6-11) with current Nov 20 top stories — the conference\'s cleanest homepage.',
+  },
+  // Alabama Huntsville Chargers — id 563 (homepage capture only, Nov 20, 2026)
+  563: {
+    schoolId: 563,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'No video section — no Video Gallery; only the ChargerTV Clips Quick Link.',
+        photos: 'No photo-galleries section on the homepage.',
+        social: 'Populated SOCIAL MEDIA content stream with All/IG/Twitter/FB filters and a Load More button; header also has X/FB/IG icons.',
+      },
+    pillars: {
+        tickets: 'Prominent pill Tickets button in header, alongside Shop and Donate; also Ticket Information in menus plus a TicketSmarter resale link.',
+        sportHub: 'Story hero (volleyball advances to second round of South Region Championship). Streaming: FloSports (GSC Live on FloSports) and FloCollege (FloCollege Ad sponsor tile).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (Influxer NIL Merchandise and Athletic Solutions NIL Merchandise links in a menu; no NIL item in body copy).',
+      },
+    steal: 'The prominent pill Tickets header button alongside Shop and Donate.',
+  },
+  // Montevallo Falcons — id 564 (homepage capture only, Nov 20, 2026)
+  564: {
+    schoolId: 564,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Video fresh, but only inside the Multimedia stream (no separate Video Gallery) — four YouTube postgame interviews, NCAA Women\'s Soccer South Region, dated Nov 16, Nov 15, Nov 15, Nov 14.',
+        photos: 'No photo-galleries section on the homepage.',
+        social: 'Populated Multimedia content stream with All/IG/FB/YouTube filters and Load more; posts include the career-goal-record post on Lainey Farabaugh and STILL DANCING.',
+      },
+    pillars: {
+        tickets: 'Menu-only — Tickets under Fans / Game Day; no header button and no Buy Tickets button on the homepage.',
+        sportHub: 'Story hero (women\'s soccer claims first South Region title) behind a Montevallo Volleyball GSC Champions splash gate. Streaming: FloCollege (Watch menu) plus Falcon Athletics Network on YouTube.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (Name, Image and Likeness under Athletes menu, plus NIL MERCHANDISE / Influxer NIL Store under Shop; no NIL in body copy).',
+      },
+    steal: 'The populated Multimedia stream with fresh Nov 14-16 postgame interviews, reached through a volleyball championship splash gate.',
+  },
+  // West Alabama Tigers — id 565 (homepage capture only, Nov 20, 2026)
+  565: {
+    schoolId: 565,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'VIDEOS / LATEST VIDEOS, fresh — lead Head Coach Scott Cochran After UWA\'s 45-17 Win over Monroe, plus postgame clips after wins over Valdosta State (28-24), Chowan (29-26) and Barton (17-7); no dates shown.',
+        photos: 'Galleries mixed fresh/stale — Softball 05.11.26 and #16 MEN\'S RODEO 04.05.26, then Women\'s Volleyball 09.16.25 and GENERAL 03.17.25 (latest gallery ~6 months old).',
+        social: 'Empty feed — a Social Media / SOCIAL content-stream section is present but renders no posts (blank black area); social links/icons exist elsewhere (FB/X/IG per sport, STAY CONNECTED under Fans).',
+      },
+    pillars: {
+        tickets: 'TICKETS in main header navigation (also listed under Inside Athletics).',
+        sportHub: '5-slide story rotator led by a cross-country NCAA South Regional preview. Streaming: FloSports (UWA ATHLETICS ON FLOSPORTS menu; YouTube also named).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only (NAME, IMAGE, AND LIKENESS under Inside Athletics; no NIL acronym and no NIL mention in body copy).',
+      },
+    steal: 'The LATEST VIDEOS in-season football postgame series — a coach clip after every win.',
+  },
+  // Valdosta State Blazers — id 566 (homepage capture only, Nov 20, 2026)
+  566: {
+    schoolId: 566,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio player noted on the homepage in the Nov 20 capture.',
+        video: 'Videos / BLAZERS VIDEO, mixed/stale — lead Valdosta State Athletics Press Conference 261002 (opaque date code = Oct 2, 2026, ~7 weeks old), plus Valdosta State Blazers Live Stream and a V-State Club membership video; no readable dates shown.',
+        photos: 'Galleries absent — no Galleries/Photos section on the homepage.',
+        social: 'Populated Content Stream / CONNECT WITH BLAZER NATION with All/IG/Twitter filters and a LOAD MORE button; six posts rendered (24 Hours TICKETS, Gameday Timeline, Know before you go, White out).',
+      },
+    pillars: {
+        tickets: 'TICKETS in main header navigation, plus Buy tickets links in Events schedule (e.g. Football vs Edward Waters, Nov 21, 2026).',
+        sportHub: '8-slide story rotator led by a WBB road-contest preview at Georgia Southwestern. Streaming: FloSports (Multimedia menu Subscribe to FloSports).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The CONNECT WITH BLAZER NATION content stream and its gameday posts — Gameday Timeline, Know before you go, White out.',
+  },
+  // Albany State Golden Rams — id 567 (homepage capture only, Nov 20, 2026)
+  567: {
+    schoolId: 567,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No video section on the homepage; only menu links to video and gallery.',
+        photos: 'No gallery section on the homepage; only a Photo Gallery link.',
+        social: 'Header icons for Facebook, Twitter and Instagram; no embedded feed.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only (Tickets dropdown) plus buy-tickets links in the schedule; no header Tickets button.',
+        sportHub: 'Hero slideshow is empty; the effective lead is a men\'s basketball SIAC-opener news card, with live video via the SIAC Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The empty hero slideshow is the warning, not the steal — the steal is the centre THE NEWS card leading with the next SIAC game.',
+  },
+  // Allen Yellow Jackets — id 568 (homepage capture only, Nov 20, 2026)
+  568: {
+    schoolId: 568,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No video section on the homepage; only a YouTube menu link.',
+        photos: 'Photo galleries are present but stale — newest Jan 22, 2026, the rest from 2023.',
+        social: 'No social icons or links in the header or footer; the THE HIVE content stream rendered no posts.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS link in the main navigation.',
+        sportHub: 'Story-led hero on an undefeated men\'s basketball win; live video is offered with no platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named in the body — a NIL banner below Top Stories plus a YELLOW JACKET NIL COLLECTIVE menu item.',
+      },
+    steal: 'Allen\'s body-level NIL banner below Top Stories, the conference\'s only body-level NIL naming.',
+  },
+  // Benedict Tigers — id 569 (homepage capture only, Nov 20, 2026)
+  569: {
+    schoolId: 569,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present and fresh — Latest Videos, newest Nov 19, including Inside Benedict Football, SIAC Championship Edition.',
+        photos: 'Galleries are present and fresh inside Stay Connected — 152 football photos from Nov 14.',
+        social: 'Populated Stay Connected feed with Instagram and Facebook posts dated Nov 13–20.',
+      },
+    pillars: {
+        tickets: 'Header Tickets link in the main navigation, plus Ticket Information under Fan Zone and buy-tickets links in the schedule.',
+        sportHub: 'Gameday-hub hero for the Nov 21 NCAA playoff game vs Newberry, with an ESPN+ logo on the graphic.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Benedict\'s gameday-hub hero with ESPN+ logo and Nov 21 playoff graphic, backed by fresh video and fresh football galleries.',
+  },
+  // Central State Marauders — id 570 (homepage capture only, Nov 20, 2026)
+  570: {
+    schoolId: 570,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present but stale — a 2024–2025 season highlight video and a 2024 season preview.',
+        photos: 'No gallery section on the homepage; Photos appears only as a menu link.',
+        social: 'Header icons for Facebook, Twitter, Instagram and YouTube, plus a Social Media section whose Instagram feed showed no posts.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS link in the main navigation; Purchase Online sits under Fan Zone.',
+        sportHub: 'Stale story-led hero (a May 2026 golf outing, no November story); streaming is the in-house Marauder Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Nothing to steal from the stale hero — the cautionary note is a homepage with no November story at all.',
+  },
+  // Clark Atlanta Panthers — id 571 (homepage capture only, Nov 20, 2026)
+  571: {
+    schoolId: 571,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present, undated on the homepage — volleyball and basketball game videos with a YouTube channel link.',
+        photos: 'Galleries are present — spring 2026 tennis, softball, baseball and softball galleries.',
+        social: 'Populated #gopanthers Instagram section with captioned posts linking the SIAC Network stream.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS link in the main navigation; social posts also link ticket sales.',
+        sportHub: 'Four-tile Top Stories grid led by a men\'s basketball crossover loss; live streaming via the SIAC Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only — a Clark Atlanta University NIL Marketplace item under Support Athletics.',
+      },
+    steal: 'Clark Atlanta\'s #gopanthers Instagram section that links straight to the SIAC Network stream.',
+  },
+  // Edward Waters Tigers — id 572 (homepage capture only, Nov 20, 2026)
+  572: {
+    schoolId: 572,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present, mixed and stale — a live stream, a Signing Day video and a 2025 press conference, plus a video titled Baseball Test.',
+        photos: 'Galleries are present — ROAR Awards, women\'s soccer, volleyball and football galleries.',
+        social: 'Populated SOCIAL content stream (@EWUTigerAthletics) with Twitter, Instagram and Facebook posts, including the ESPN+ playoff post.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS link in the main navigation.',
+        sportHub: 'Fresh Nov 20 story-led hero on the first-ever NCAA Division II football playoff appearance; the game streams on ESPN+.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Edward Waters\' Nov 20 HISTORY IN THE MAKING playoff lead story paired with a populated social feed.',
+  },
+  // Fort Valley State Wildcats — id 573 (homepage capture only, Nov 20, 2026)
+  573: {
+    schoolId: 573,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No video section on the homepage.',
+        photos: 'No gallery section on the homepage; only a Photo Galleries menu and footer link.',
+        social: 'Header icons for Facebook, Twitter/X and Instagram; the Content Stream showed no posts.',
+      },
+    pillars: {
+        tickets: 'Ticket-icon Tickets link top-right, plus a Ticket Info menu.',
+        sportHub: 'Story-led hero on a Nov 20 men\'s basketball loss to Tuskegee; only generic live-video links, no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Fort Valley State\'s top-right ticket-icon Tickets link — small, visible, and in the header.',
+  },
+  // Kentucky State Thorobreds — id 574 (homepage capture only, Nov 20, 2026)
+  574: {
+    schoolId: 574,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No video section on the homepage.',
+        photos: 'Galleries are present — a fresh football gallery (365 photos) plus two stale galleries from 2020.',
+        social: 'Header and footer social icons plus a populated Content Stream with four Facebook posts, including a pep-rally post.',
+      },
+    pillars: {
+        tickets: 'White Tickets button top-right, a Tickets nav link, and a Tickets link inside the countdown.',
+        sportHub: 'Story-plus-gameday-hub hero on the Nov 21 NCAA football playoff game, with a live countdown; streaming is the in-house Kentucky State Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Kentucky State\'s live playoff countdown to Carson-Newman with a Tickets link inside it.',
+  },
+  // Lane Dragons — id 575 (homepage capture only, Nov 20, 2026)
+  575: {
+    schoolId: 575,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'A Videos heading is present but no videos are listed behind it.',
+        photos: 'No gallery section on the homepage; only a Photo Gallery menu link.',
+        social: 'Footer social icons plus a Dragon Social Media section whose embedded feed is broken or empty.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only, under Dragon Zone > Tickets; no header button.',
+        sportHub: 'Story-led hero on women\'s basketball earning first national recognition; only generic live-video links, no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Lane\'s story-led hero built around a schedule graphic rather than a game photo — a recognition story as the lead.',
+  },
+  // LeMoyne–Owen Magicians — id 576 (homepage capture only, Nov 20, 2026)
+  576: {
+    schoolId: 576,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'A Videos heading is present but no video items are listed behind it.',
+        photos: 'No galleries on the homepage — no Gallery text on the page.',
+        social: 'Twitter, Instagram and Facebook accordion headings with links; the feeds were collapsed and no populated feed was visible.',
+      },
+    pillars: {
+        tickets: 'No Tickets entry in the header or menus; only a homepage promo tile, BUY TICKETS / BECOME A MEMBER OF THE CROWD.',
+        sportHub: 'Story-led hero on the volleyball season\'s program records; schedule live-video links point to the SIAC Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The cautionary finding, not a steal: every checked schedule live-video link points to Edward Waters\' SIAC Network page, not LeMoyne–Owen\'s.',
+  },
+  // Miles Golden Bears — id 577 (homepage capture only, Nov 20, 2026)
+  577: {
+    schoolId: 577,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present and fresh — a YouTube embed, Golden Bears are playoff bound, plus a player interview.',
+        photos: 'No galleries on the homepage.',
+        social: 'Twitter and Instagram Follow Us and Facebook Like Us link bars; no embedded feed content.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only under the Bears Den menu; a rotating promo banner also reads PURCHASE YOUR GOLDEN BEARS FOOTBALL TICKETS HERE.',
+        sportHub: 'Story-led hero on a Nov 19 men\'s basketball win over Clark Atlanta (64–62); schedule video links point to the SIAC Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Miles\' Golden Bears are playoff bound YouTube embed as the video lead.',
+  },
+  // Morehouse Maroon Tigers — id 578 (homepage capture only, Nov 20, 2026)
+  578: {
+    schoolId: 578,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'A Videos heading is present but no video items are listed behind it.',
+        photos: 'No galleries on the homepage.',
+        social: 'Populated social feed with All, Instagram, Facebook and YouTube filter tabs and a Load More button.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only under the Athletics menu (listed twice); a tixs new promo tile also appears on the homepage.',
+        sportHub: 'Story-led hero on a men\'s basketball Player of the Week honor; schedule video correctly points to the SIAC Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Morehouse\'s populated social feed with All, Instagram, Facebook and YouTube filter tabs.',
+  },
+  // Savannah State Tigers — id 579 (homepage capture only, Nov 20, 2026)
+  579: {
+    schoolId: 579,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present and fresh — Featured Videos with Nov 18 pre-home-opener interviews.',
+        photos: 'No gallery section on the homepage; Photo Galleries appears only as a Quick Link and in the main nav.',
+        social: 'Header icons for Facebook, X, Instagram and YouTube; no embedded or populated feed.',
+      },
+    pillars: {
+        tickets: 'Blue Tickets pill in the orange header, plus a Tickets link in the scoreboard.',
+        sportHub: 'Story-led hero on a men\'s basketball conference-opener loss to LeMoyne-Owen; streaming is the in-house Savannah State Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Savannah State\'s blue Tickets pill in the orange header, plus fresh Nov 18 pre-home-opener interview videos.',
+  },
+  // Spring Hill Badgers — id 580 (homepage capture only, Nov 20, 2026)
+  580: {
+    schoolId: 580,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'The SIAC Videos area was blank white with only a More Videos button, and a homepage video player sat buffering at total time 0:00.',
+        photos: 'No gallery section on the homepage; Photo Galleries is a menu link only.',
+        social: 'Header icons for Facebook, Twitter and Instagram; a Fan Zone Twitter/Instagram tab block showed no populated feed.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only and resale-only — TicketSmarter, the Official Ticket Resale Marketplace, under Inside Athletics; no ticket links on the schedule.',
+        sportHub: 'Story-led hero on a Nov 14 women\'s basketball one-point win over West Alabama; FloCollege is named in the footer sponsor row.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Spring Hill is the SIAC\'s only FloCollege naming — in the footer sponsor row and the Inside Athletics menu.',
+  },
+  // Tuskegee Golden Tigers — id 581 (homepage capture only, Nov 20, 2026)
+  581: {
+    schoolId: 581,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present but stale — Featured Videos led by a 2024 All Sports ESPY Awards recap and a 2024 football spring game.',
+        photos: 'Galleries are present but stale — March galleries, including a 158-photo men\'s basketball semifinal gallery.',
+        social: 'Header social icons plus a Social Media section showing six Instagram cards from @mytuathletics, with older August and October captions.',
+      },
+    pillars: {
+        tickets: 'Black Tickets pill in the gold header, plus a Tickets dropdown in the main navigation.',
+        sportHub: 'Story-led hero on a Nov 19 women\'s basketball loss at Fort Valley State; streaming is the in-house Golden Tiger Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Tuskegee\'s black Tickets pill in the gold header and its six-card @mytuathletics Instagram section.',
+  },
+  // Bloomsburg Huskies — id 582 (homepage capture only, Nov 20, 2026)
+  582: {
+    schoolId: 582,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No dedicated video section on the homepage; only a Fan Zone menu link to video and live-video links in Events.',
+        photos: 'Galleries are present, one item: FBALL VS WCU - DECKER (football vs West Chester, Oct 31).',
+        social: 'A Social Media heading is present but the feed is empty — no posts rendered.',
+      },
+    pillars: {
+        tickets: 'Header Buy Tickets link, plus Ticket Information in menus and per-event buy-tickets links.',
+        sportHub: 'Story-led hero on a Nov 20 women\'s swimming opening-day win; streaming via the PSAC Sports Digital Network (BUSN).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Bloomsburg\'s header Buy Tickets button — one of only three in the PSAC.',
+  },
+  // Lock Haven Bald Eagles — id 583 (homepage capture only, Nov 20, 2026)
+  583: {
+    schoolId: 583,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No dedicated video section on the homepage; the hero story carries a Play Video button.',
+        photos: 'Galleries are present, one item, undated: MEN\'S WRESTLING VS BUCKNELL.',
+        social: 'Populated Social Media feed with All, Instagram and Facebook filters and 8 posts mirroring the Nov 20 stories.',
+      },
+    pillars: {
+        tickets: 'Header Buy Tickets link, plus Fan Zone Purchase Tickets, a TICKETS slideshow tile, and per-event buy-tickets links.',
+        sportHub: 'Story-led hero on a Nov 20 women\'s wrestling win over Lackawanna; streaming via the PSAC Sports Digital Network (HavenVision).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Lock Haven\'s populated social feed mirroring the Nov 20 stories — 8 posts, 4 Instagram and 4 Facebook.',
+  },
+  // Mansfield Mountaineers — id 584 (homepage capture only, Nov 20, 2026)
+  584: {
+    schoolId: 584,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No dedicated video section on the homepage; the word Video does not appear in homepage text.',
+        photos: 'Galleries are present and fresh, one item: MBB VS BRYANT & STRATTON (ALBANY), from the Nov 18 home opener.',
+        social: 'Populated Social Media feed with All, Instagram and Facebook filters and 7+ posts, including Athletes of the Week.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only — Fan Zone lists an Athletic Season Pass and Ticketsmarter resale; no header button and no per-event buy-tickets links.',
+        sportHub: 'Story-led hero is an alumni feature, Once a Mountie: Katie Fitzpatrick \'16; streaming via the PSAC Sports Digital Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus; an Influxer ad (Shop Student Athlete Gear) appears without the word NIL.',
+      },
+    steal: 'Mansfield\'s Once a Mountie alumni-feature lead — a story hero that is not a game recap.',
+  },
+  // East Stroudsburg Warriors — id 585 (homepage capture only, Nov 20, 2026)
+  585: {
+    schoolId: 585,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No named video section on the homepage.',
+        photos: 'Galleries are present and fresh — lead gallery is ESU Women\'s Basketball vs Jefferson, plus men\'s basketball, football and Hall of Fame galleries.',
+        social: 'Homepage links only, no feed section — Facebook, Instagram, Twitter and YouTube in the Fan Zone menu.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only plus schedule-only — Ticket Information under Fan Zone and buy-tickets links on cross-country scoreboard entries; no header button.',
+        sportHub: 'Story-led hero on a Nov 18 women\'s basketball home-opener win; only a generic Watch link and per-event live-video links, no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'East Stroudsburg\'s click-through splash for the 2026 NCAA Football and Field Hockey First Rounds, with ticket links on it.',
+  },
+  // Gannon Golden Knights — id 586 (homepage capture only, Nov 20, 2026)
+  586: {
+    schoolId: 586,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present and fresh — a Videos section with four 2026 season previews.',
+        photos: 'Galleries are present but stale — newest is the 15th Annual Golden Knight Awards, Apr 22, 2024.',
+        social: 'A Social Media heading sits on the homepage with no posts, icons or links under it; links exist only in the Connect menu.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only — Season Ticket Request and Ticketing Information under Connect > Fans; no header button.',
+        sportHub: 'Story-led hero on a Nov 20 men\'s soccer NCAA Sweet 16 loss at Charleston; only a generic Watch Live link, no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only — a GANNON NIL POLICY item under Inside Athletics > Student-Athletes.',
+      },
+    steal: 'Gannon\'s four 2026 season-preview videos in a dedicated Videos section.',
+  },
+  // Indiana PA Crimson Hawks — id 587 (homepage capture only, Nov 20, 2026)
+  587: {
+    schoolId: 587,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No named video section on the homepage; a video icon sits in the sticky footer and video items appear inside the #TALONSUP stream.',
+        photos: 'No dedicated gallery section — Galleries is only a filter inside the #TALONSUP stream.',
+        social: 'Populated #TALONSUP social feed with All, Twitter, Instagram, Facebook, Galleries and YouTube filters, plus social icons in the sticky footer.',
+      },
+    pillars: {
+        tickets: 'Tickets appear only as a ticket icon in the fixed bottom sticky footer; the Fans menu has no ticket link and there is no header button.',
+        sportHub: 'Story-led hero on IUP swimming setting four records at the GUInvitational; only generic live-video links in the scoreboard, no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Indiana PA\'s sticky-footer ticket icon — the PSAC\'s only ticket presence that lives in a fixed bottom bar.',
+  },
+  // Kutztown Golden Bears — id 588 (homepage capture only, Nov 20, 2026)
+  588: {
+    schoolId: 588,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present but stale — a Videos tab with 2022–2024 content and no 2026 video.',
+        photos: 'Galleries are present, freshest Sept 2026 — women\'s soccer, field hockey, cross country, softball and bowling galleries.',
+        social: 'Header icons and links only — Instagram, X, Facebook and YouTube; the Golden Bear Media Instagram tab shows no embedded posts.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS link, plus schedule BUY TICKETS links.',
+        sportHub: 'Story-led hero, all Nov 20, on women\'s bowling at the Jersey Jamboree; streaming is the in-house Golden Bear Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Kutztown\'s header TICKETS with schedule BUY TICKETS links, on an all-Nov-20 story rotator.',
+  },
+  // Millersville Marauders — id 589 (homepage capture only, Nov 20, 2026)
+  589: {
+    schoolId: 589,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present and fresh — Featured Videos, including On Deck with Eli Nabholz (Nov 19/20) and a Nov 17 postgame interview; the On Deck Podcast is also fresh.',
+        photos: 'Galleries are present and fresh — women\'s and men\'s basketball, men\'s soccer NCAA opening round and wrestling galleries from Nov 13–14.',
+        social: 'Populated Instagram feed on the homepage (@villemarauders) with posts from Nov 16–20; no Facebook, X or YouTube icons in the header.',
+      },
+    pillars: {
+        tickets: 'Tickets are schedule-only — a buy-tickets link for women\'s basketball vs Georgian Court on Nov 21; no header button.',
+        sportHub: 'Story-led hero on a Nov 18 men\'s basketball first-ever win at Jefferson; streaming via the PSAC Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Millersville\'s fresh Featured Videos (Nov 19/20) and fresh galleries (Nov 13–14) paired with a populated Instagram feed.',
+  },
+  // PennWest California Vulcans — id 590 (homepage capture only, Nov 20, 2026)
+  590: {
+    schoolId: 590,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present and fresh — Featured Videos, including a Nov 20 cross country NCAA regional preview.',
+        photos: 'Galleries are present and fresh — football vs Bloomsburg (65 photos, 6 days ago) and basketball galleries.',
+        social: 'Header icons plus a populated Content Stream / Social Media feed with Facebook posts, including the football playoff preview.',
+      },
+    pillars: {
+        tickets: 'Tickets are absent on the homepage — no header button and no ticket links in the schedule ticker or elsewhere in homepage text.',
+        sportHub: 'Gameday-graphic story lead, Game Notes for the football playoff trip to Virginia Union; streaming via the PSAC Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'PennWest California\'s fresh Featured Videos (Nov 20 preview) and fresh galleries (65 football photos).',
+  },
+  // PennWest Clarion Golden Eagles — id 591 (homepage capture only, Nov 20, 2026)
+  591: {
+    schoolId: 591,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No video section on the homepage; video and photo galleries are menu-only under Fans > Media.',
+        photos: 'No gallery section on the homepage; Photo Galleries is menu-only.',
+        social: 'Populated Golden Eagles Social feed, 7 tiles, with Twitter, Instagram and Facebook filters and fresh Nov 20 volleyball posts.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only — Fans > Game Day > Get Tickets; no header button.',
+        sportHub: 'Story-led hero on a Nov 20 women\'s swimming and diving win, under a centennial brand banner; streaming via the PSAC Sports Digital Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Clarion\'s centennial brand banner — 1926 ★ CLARION 100 YEARS ★ 2026 OF INTERCOLLEGIATE ATHLETICS — above the story grid.',
+  },
+  // PennWest Edinboro Fighting Scots — id 592 (homepage capture only, Nov 20, 2026)
+  592: {
+    schoolId: 592,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is absent on the homepage — no Video anywhere on the page.',
+        photos: 'No gallery section on the homepage; galleries are menu-only under Fans.',
+        social: 'Icons and links only — per-sport Facebook, X and Instagram links and Fans-menu social links; no social feed section.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only — Fans > Ticketing; header buttons are Shop, Give and Camps, with no Tickets button.',
+        sportHub: 'Story-led hero on a Nov 19 women\'s wrestling home-opener win; no live-video or Watch link and no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Edinboro is the PSAC\'s quietest streaming page — no live-video or Watch link at all, only story recaps and box scores.',
+  },
+  // Seton Hill Griffins — id 593 (homepage capture only, Nov 20, 2026)
+  593: {
+    schoolId: 593,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No video section on the homepage; Live Video is menu-only.',
+        photos: 'No gallery section on the homepage; Photo and Gallery do not appear on the homepage at all.',
+        social: 'Populated Social Media feed, partly broken — a 3-post carousel, one tile blank white and another showing a grand theft auto graphic.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only — Fans / Fan Central > Tickets and Parking Information; no header button.',
+        sportHub: 'Story-led hero (Top Stories rotator, no dates on any slide) on a women\'s basketball loss to Findlay; streaming via the PSAC Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only — an NIL Policy item under Inside Athletics.',
+      },
+    steal: 'Seton Hill\'s click-through splash for the new indoor athletic facility, with a persistent construction-watch alert banner on the homepage.',
+  },
+  // Shepherd Rams — id 594 (homepage capture only, Nov 20, 2026)
+  594: {
+    schoolId: 594,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Audio is present via radio — Fan Zone lists WRNR TV 10 Streaming and 95.9 WICL | The Big Dawg radio.',
+        video: 'No dedicated video section on the homepage; From Ram to Pro and Why Choose Shepherd are text and photo rotators.',
+        photos: 'No dedicated photo gallery section on the homepage.',
+        social: 'Homepage icons and links only, no embedded feed — Facebook, Instagram, X and YouTube in the header.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only — Purchase Tickets under Fan Zone, plus a footer Tickets icon and per-event Tickets links in the scoreboard; no header button.',
+        sportHub: 'Story-led hero in a Top Stories grid on a Nov 18 men\'s basketball win over Davis & Elkins; Fan Zone lists Live Streaming generically, no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Shepherd\'s Fan Zone radio presence — 95.9 WICL | The Big Dawg — alongside its generic Live Streaming link.',
+  },
+  // Shippensburg Raiders — id 595 (homepage capture only, Nov 20, 2026)
+  595: {
+    schoolId: 595,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Audio is noted only as a spinner element on the loading splash — no audio content on the homepage.',
+        video: 'Video is present and fresh — latest Nov 19, 26/27 Women\'s Basketball vs Cheyney.',
+        photos: 'Galleries and photos are present and fresh — latest Nov 19, 2026-27 WBB vs Cheyney.',
+        social: 'Populated embedded Social Wall (@SHIPURAIDERS), latest Nov 19, plus header icons for Facebook, Instagram and YouTube.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only — present in the collapsed menu text, with no header button and no Tickets links in the schedule.',
+        sportHub: 'Story-led hero is a Nov 19 field hockey NCAA Quarterfinal preview; streaming via the PSAC Sports Digital Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Shippensburg\'s fresh galleries and videos, both latest Nov 19, with a populated Social Wall.',
+  },
+  // Slippery Rock The Rock — id 596 (homepage capture only, Nov 20, 2026)
+  596: {
+    schoolId: 596,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present and fresh — ROCK VISION, latest Nov 20, 2026 SRU Women\'s Basketball Highlights vs West Virginia State.',
+        photos: 'Galleries are present but stale — Photo Galleries latest Oct 21, Women\'s Soccer vs Gannon.',
+        social: 'Populated embedded Social Center with Instagram (rockathletics) and Facebook, latest Nov 20, plus header social icons.',
+      },
+    pillars: {
+        tickets: 'Tickets are effectively absent for general admission — no header button and no schedule Tickets links; the only Tickets occurrence is 2026 Banquet Tickets under Hall of Fame.',
+        sportHub: 'Story-led hero on cross country set for the Atlantic Region Championships; streaming is the in-house Video Network, with ESPN+ named in a social post about the football playoffs.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Slippery Rock\'s ROCK VISION fresh video (Nov 20) and populated Social Center.',
+  },
+  // Pitt-Johnstown Mountain Cats — id 597 (homepage capture only, Nov 20, 2026)
+  597: {
+    schoolId: 597,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'A video section is present but empty — Pitt-Johnstown Videos reads There are currently no videos.',
+        photos: 'No gallery section on the homepage; the photo gallery is a promo rotator tile linking out to an external SmugMug site.',
+        social: 'Populated Mountain Cats Social feed (Facebook, Twitter and Instagram tabs) with fresh posts, plus header social icons.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only plus schedule-only — Ticket Information under Inside Athletics and Fan Zone, and per-event buy-tickets links in the Calendar; no header button.',
+        sportHub: 'Story-led hero on Coach Grubbs and men\'s basketball\'s home debut vs Davis & Elkins; home live video goes to the PSAC Sports Digital Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Pitt-Johnstown\'s populated Mountain Cats Social feed carrying the coach-debut story itself.',
+  },
+  // West Chester Golden Rams — id 598 (homepage capture only, Nov 20, 2026)
+  598: {
+    schoolId: 598,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'Video is present but stale — a Video Zone with 5 videos, the two dated titles both from 2024.',
+        photos: 'No photo-gallery section on the homepage; the header Galleries icon links to /galleries, and the Slideshow section is a brand slide, not a gallery.',
+        social: 'Populated Social Media Wall (#RamsUp) with fresh @WCUAthletics Facebook posts, plus header social icons.',
+      },
+    pillars: {
+        tickets: 'Tickets are menu-only plus schedule-only — Tickets under Fan Zone > Fan Information and per-event Tickets links in the scoreboard; no header button.',
+        sportHub: 'Story-led hero on a Nov 20 women\'s cross country NCAA Regional Championships preview; live video goes to the PSAC Sports Digital Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only — Name, Image, and Likeness under Rams Resources > NCAA Compliance.',
+      },
+    steal: 'West Chester\'s populated Social Media Wall (#RamsUp) with fresh meet-day posts.',
+  },
+  // Concord Mountain Lions — id 599 (homepage capture only, Nov 20, 2026)
+  599: {
+    schoolId: 599,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'No dedicated video section; one Facebook item carries a coach-preview video.',
+        photos: 'Photo galleries present and fresh: FB vs Wheeling (11/18/26) and Wrestling vs Bethany (11/17/26).',
+        social: 'Facebook only in the Fan Zone, two populated posts from Concord Mountain Lions Athletics; no IG, X or YouTube icons.',
+      },
+    pillars: {
+        tickets: 'No ticket presence anywhere on the homepage; the word ticket does not appear.',
+        sportHub: 'Story hero on the Nov 20 women\'s basketball road preview; MEC Digital Network named only in the Inside Athletics menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Fresh photo galleries (FB vs Wheeling, 11/18/26) and a Facebook-only Fan Zone.',
+  },
+  // Davis & Elkins Senators — id 600 (homepage capture only, Nov 20, 2026)
+  600: {
+    schoolId: 600,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'No video section; a Slideshow region is present (item: Character).',
+        photos: 'Galleries present but stale, newest Women\'s Lacrosse vs Frostburg (3.22.26); no fall 2026 galleries.',
+        social: 'IG, Twitter and Facebook sections, all @senatornation; IG is populated (men\'s soccer Elite Eight), Twitter and Facebook show only the handle with no posts rendered.',
+      },
+    pillars: {
+        tickets: 'Schedule-only tickets: Buy tickets links inside scoreboard entries; no header or menu Tickets link.',
+        sportHub: 'Stale story hero, all five top headlines dated Nov 14; scoreboard Live Video links carry no platform branding.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link (NIL Policy under Inside the Nation).',
+      },
+    steal: 'A populated Instagram feed led by the men\'s soccer Elite Eight post (Senators win 7-6 on PKs).',
+  },
+  // Fairmont State Falcons — id 601 (homepage capture only, Nov 20, 2026)
+  601: {
+    schoolId: 601,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Radio promo in the social section: Listen to the Falcons live on Sky 106.5.',
+        video: 'No dedicated video section; only scoreboard Live Video links and a Live Video item in the Fan Zone menu.',
+        photos: 'No gallery section on the homepage; Photo Galleries is menu-only under Inside Athletics.',
+        social: 'Header icons for Facebook, Instagram and X; the Falcon Social section shows no posts, only a radio promo and sponsor logos.',
+      },
+    pillars: {
+        tickets: 'Tickets in the main header nav, plus Buy tickets links in scoreboard entries.',
+        sportHub: 'Story hero on the Nov 20 volleyball NCAA Atlantic Regional loss; Watch Live promo links to Mountain East TV.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A Watch Live promo linking straight to Mountain East TV.',
+  },
+  // Frostburg State Bobcats — id 602 (homepage capture only, Nov 20, 2026)
+  602: {
+    schoolId: 602,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: YouTube section with Coffee with Crowder: Weekend Review Ep. 11 (Nov 17, 2026) and basketball season previews (Nov 12-13).',
+        photos: 'Galleries present but stale and duplicated: only MBB at WLU and WBB at WLU (Jan 2026), the MBB tile repeated three times.',
+        social: 'Populated feed: header icons for Facebook, X, Instagram and YouTube, plus a Bobcat Social Media stream with All/IG/Twitter/FB filters.',
+      },
+    pillars: {
+        tickets: 'Ticket-icon Tickets link in the header, plus Fan Central Tickets for football and men\'s and women\'s basketball.',
+        sportHub: 'Story hero on the Nov 18 field hockey honors; a Live header link and a Bobcat Sports Network YouTube section, no platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The Coffee with Crowder: Weekend Review YouTube series (newest Nov 17) with a populated Bobcat Social Media stream.',
+  },
+  // Glenville State Pioneers — id 603 (homepage capture only, Nov 20, 2026)
+  603: {
+    schoolId: 603,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: Videos section with the GoMart Pioneer Coaches Show, Fall Sports Update Ep. 12 (Nov 10, 2026).',
+        photos: 'Galleries absent; no galleries section or gallery word on the homepage.',
+        social: 'Populated feed: no header social icons, but a Pioneers Social content stream (@GlenvilleStatePioneers) with All/FB/Twitter/IG filters.',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: Buy Tickets under Support the Pioneers; no header tickets button.',
+        sportHub: 'Story hero on the Nov 20 men\'s basketball Kids Day win, under a brand banner (Official Athletics Site of the Glenville State Pioneers); Mountain East Network under Pioneer Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a top-level header nav link (NIL Opendorse).',
+      },
+    steal: 'The GoMart Pioneer Coaches Show (Fall Sports Update, newest Nov 10) and a top-level header NIL Opendorse link.',
+  },
+  // Point Park Pioneers — id 604 (homepage capture only, Nov 20, 2026)
+  604: {
+    schoolId: 604,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'No standalone video section; video inside Pioneers Updates via the YouTube filter, latest shown Homecoming! (Sep 24, stale).',
+        photos: 'No standalone gallery section; photos inside Pioneers Updates via the Galleries/Photos filter, freshest Womens soccer At Wheeling (Nov 16).',
+        social: 'Populated feed: header icons for IG, Facebook, X and YouTube, plus a Pioneers Updates stream with All/Galleries/YouTube/Headlines/IG filters (@pointparksports).',
+      },
+    pillars: {
+        tickets: 'Menu- and schedule-only tickets: Fan Zone Tickets/TicketSmarter and per-event Tickets links; no header tickets button.',
+        sportHub: 'Story hero on the Nov 20 women\'s basketball preview; Mountain East Digital Network under Fan Zone Live Coverage, plus a Watch Live / MEC TV slideshow.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link (Name, Image & Likeness under Inside Athletics).',
+      },
+    steal: 'The Pioneers Updates stream with Galleries/YouTube/Headlines/IG filters.',
+  },
+  // Charleston Golden Eagles — id 605 (homepage capture only, Nov 20, 2026)
+  605: {
+    schoolId: 605,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video heading only: Golden Eagles On Demand with no playable videos visible.',
+        photos: 'Galleries absent; no gallery section found.',
+        social: 'Golden Eagles Social Media heading with a blank white content area; an empty feed with no posts or icons visible.',
+      },
+    pillars: {
+        tickets: 'Hometown Ticketing in the main nav.',
+        sportHub: 'Story hero on the Nov 19 men\'s basketball weekend sweep; only the in-house label Golden Eagles On Demand, no streaming platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link (NIL Policies under Athletics).',
+      },
+    steal: 'The Hometown Ticketing header button.',
+  },
+  // West Liberty Hilltoppers — id 606 (homepage capture only, Nov 20, 2026)
+  606: {
+    schoolId: 606,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: Videos section with postgame men\'s basketball and men\'s wrestling clips.',
+        photos: 'Galleries present: a Slideshow region (rotating Hall of Fame image) plus WLU Photo Galleries in Fan Zone; no date shown.',
+        social: 'Social stream region is heading only, an empty feed; per-team X/IG links exist in the Teams menus and Follow Us on Social Media is a Fan Zone menu link.',
+      },
+    pillars: {
+        tickets: 'Tickets absent; no tickets header button or menu item found on the homepage.',
+        sportHub: 'Story hero on the Nov 20 wrestling loss to Lake Erie; MEC Digital Network and Live Event Coverage under Fan Zone.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A fresh postgame Videos section (men\'s basketball and men\'s wrestling).',
+  },
+  // West Virginia State Yellow Jackets — id 607 (homepage capture only, Nov 20, 2026)
+  607: {
+    schoolId: 607,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'No dedicated videos section; only live Watch links.',
+        photos: 'No gallery section on the homepage; Photo Gallery is menu-only under Quick Links.',
+        social: 'Header icons/links for Facebook, X and Instagram; the homepage Social Media section is heading only, an empty feed with no posts visible.',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: Ticket Information under Fan Zone, listing 2026-27 All Sports Pass, 2026 FB Season Pass, 2026 VB Season Pass and 2026-27 WBB and MBB Season Pass; no header button.',
+        sportHub: 'Story hero on the Nov 18 women\'s basketball road loss; Mountain East Digital Network under the Watch menu, with per-event Watch live-video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A season-pass ticket menu (2026-27 All Sports Pass, plus football, volleyball and basketball season passes).',
+  },
+  // West Virginia Wesleyan Bobcats — id 608 (homepage capture only, Nov 20, 2026)
+  608: {
+    schoolId: 608,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video absent: no Videos heading or section (social cards include coach-show posts, but no dedicated video section).',
+        photos: 'Galleries present: Latest Galleries with Women\'s Basketball MEC Quarterfinal and 2025-26 men\'s and women\'s basketball galleries; no dates shown.',
+        social: 'Populated feed: Social Media section with All/IG/FB filters (@wesleyanbobcats, @WVWesleyanBobcats) and a Load More button.',
+      },
+    pillars: {
+        tickets: 'Tickets in the top navigation, alongside Calendar, Watch, Give, Shop and HOF Nominations.',
+        sportHub: 'Story hero on the Nov 15 football win over Glenville State; a Watch header link and Watch Archived Broadcasts in the menu, no platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A populated Social Media feed with All/IG/FB filters.',
+  },
+  // Wheeling Cardinals — id 609 (homepage capture only, Nov 20, 2026)
+  609: {
+    schoolId: 609,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: Videos section with Cardinal Highlights (women\'s wrestling vs Fairmont St., 11/18/26) and weekly coach shows, plus a YouTube-channel link.',
+        photos: 'Galleries present as a link/tile, not a dated listing: a Photo Galleries promo tile, plus Photo Galleries links under Fan Central; no gallery titles or dates shown.',
+        social: 'Icons/links only, no embedded feed: Follow Us with three @wucardinals links (X, IG, FB); per-sport X/IG/FB icons also appear in the Sports menus.',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: Get Tickets! under the Fan Central menu; no Tickets button in the header.',
+        sportHub: 'Story hero on the Nov 20 men\'s swimming day two at the Malone Midseason Invitational; MEC_TV named in the sponsor/promo rotator, with a Live Video promo tile.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A fresh Videos section of Cardinal Highlights and weekly coach shows (newest Nov 18), plus a MEC_TV promo tile.',
+  },
+  // Anderson Trojans — id 610 (homepage capture only, Nov 20, 2026)
+  610: {
+    schoolId: 610,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: Latest Moments WePlayed playlists, videos dated 2026/11/11.',
+        photos: 'No labelled gallery; only a brand Slideshow (Anderson University Athletics).',
+        social: 'Icons (IG, FB, X in header and footer) plus a populated embedded feed #TrojanArmy (FB/IG posts, Load More Social Posts).',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: Fans > Buy Tickets, plus per-event Buy tickets in the schedule.',
+        sportHub: 'Story hero on the Nov 20 women\'s volleyball win over Carson-Newman; FloCollege named via a header FloCollege link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The populated #TrojanArmy feed and fresh Latest Moments WePlayed playlists (2026/11/11).',
+  },
+  // Carson–Newman Eagles — id 611 (homepage capture only, Nov 20, 2026)
+  611: {
+    schoolId: 611,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: a silent YouTube hero video (aerial campus footage) and latest C-N Volleyball Highlights vs Anderson University (11-19-26); the Eagles Media Videos tab rendered empty.',
+        photos: 'Galleries present and fresh: Eagles Media Photos Galleries, latest CNFB @ Tusculum 11-14-26.',
+        social: 'Icons/links only: Facebook, Twitter/X, Instagram and YouTube in header and footer; no embedded feed.',
+      },
+    pillars: {
+        tickets: 'Tickets in the dark-blue top bar, with Shop and Eagle Club.',
+        sportHub: 'Commercial hero: a rotating ad banner above the Nov 20 women\'s volleyball story headlines; FloSports named only as a footer logo.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from homepage body copy; menu status is unverified because the Inside Athletics and Fan Zone dropdowns could not be opened.',
+      },
+    steal: 'Fresh Eagles Media photo galleries (latest CNFB @ Tusculum 11-14-26).',
+  },
+  // Catawba Indians — id 612 (homepage capture only, Nov 20, 2026)
+  612: {
+    schoolId: 612,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: Featured Videos, latest Highlights: Men\'s Basketball vs UNC Pembroke (11/18/2026), with further items Nov 19 and Nov 18.',
+        photos: 'Galleries present: Fletcher Harris Memorial Game (26 photos), Women\'s Soccer Ring Ceremony 2026 (129) and 2026 Catawba Baseball First Pitch Dinner (575); no dates shown.',
+        social: 'Icons (FB, X, IG, YouTube in header) plus a populated embedded feed Social Media (@CatawbaIndians, FB posts, Load More button).',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: Fan Zone > Tickets and Quick Links > Buy Tickets; the header has a Donate button, not Tickets.',
+        sportHub: 'Story hero on the Nov 20 women\'s swimming record-setting Friday at Fall Frenzy, with a scoreboard strip above it; FloSports named in the Recruits menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link (Name, Image, Likeness under Student-Athletes).',
+      },
+    steal: 'Featured Videos (latest Nov 20) and a populated @CatawbaIndians feed.',
+  },
+  // Coker Cobras — id 613 (homepage capture only, Nov 20, 2026)
+  613: {
+    schoolId: 613,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Videos tab present but empty; no video items listed.',
+        photos: 'Photos tab present but empty: No gallery items are available at the moment.',
+        social: 'Icons/links only: X/Twitter, IG and FB in header and footer, plus large Follow Us On Twitter / Instagram / Facebook boxes; no populated feed.',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: Fanzone menu lists Tickets; no header button.',
+        sportHub: 'Story hero on the Nov 14 women\'s basketball win over UNC Pembroke; FloCollege named via a header link, plus a Cobra Sports Network banner tile.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A Cobra Sports Network banner tile alongside the FloCollege header link.',
+  },
+  // Emory & Henry Wasps — id 614 (homepage capture only, Nov 20, 2026)
+  614: {
+    schoolId: 614,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video Center present but empty (Video Center / All Videos, no videos listed).',
+        photos: 'No photo-gallery section.',
+        social: 'Icons/links only: Twitter, Facebook and Instagram in the header, plus a Fan Zone Social Media Directory (FB/IG/YouTube); no feed.',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: Fan Zone lists Ticket Information (purchase via TicketSauce) and Emory & Henry Football Tailgating Tickets; no header button.',
+        sportHub: 'Broken hero: the Top Stories / hero carousel rendered empty on first load and again after reload; only a Live Events nav label, no streaming platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'None to steal from the homepage itself; the dated calendar result (Emory & Henry 64, Mount Olive 68, Nov 20) is the only dated result on the page.',
+  },
+  // Lenoir–Rhyne Bears — id 615 (homepage capture only, Nov 20, 2026)
+  615: {
+    schoolId: 615,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: YouTube Videozone with game highlights for volleyball, women\'s soccer and football.',
+        photos: 'No homepage gallery section; only a menu link (Inside Athletics > Photo Gallery).',
+        social: 'Empty feed: a Content Stream with Filter By Social / Instagram / Facebook / Twitter and Load More, but no social posts rendered.',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: Fan Zone lists Tickets and Group Tickets; no header button.',
+        sportHub: 'Story hero on the 91-89 win over USC Beaufort; Bears Sports Network (FloSports) in Fan Zone, plus a Watch header link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as menu links (NIL and Bears Champions Collective under Inside Athletics).',
+      },
+    steal: 'A fresh YouTube Videozone with five game-highlight videos.',
+  },
+  // Lincoln Memorial Railsplitters — id 616 (homepage capture only, Nov 20, 2026)
+  616: {
+    schoolId: 616,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: Railsplitters TV, latest Lincoln Memorial\'s Above the Net - Georgia Dobson (Nov 3, 2026), plus Railsplitters Moments WePlayed playlist items dated 2026/11/20.',
+        photos: 'No gallery section; Photo Galleries is menu-only under Multimedia.',
+        social: 'A Railsplitters Social section with All/YouTube/IG/Twitter/FB filters and Load More, but no posts rendered in the feed area during capture.',
+      },
+    pillars: {
+        tickets: 'Tickets absent; no ticket in homepage body or menus, the only SAC school with no ticket presence at all.',
+        sportHub: 'Story-led hero with gameday-hub elements: Nov 20 women\'s basketball win, with a scoreboard above the hero; Watch Live on FloCollege in the Multimedia menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Railsplitters TV (latest Nov 3) plus a Railsplitters Moments playlist dated 2026/11/20.',
+  },
+  // Mars Hill Lions — id 617 (homepage capture only, Nov 20, 2026)
+  617: {
+    schoolId: 617,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Headings only, no content rendered: the Videos region appears in the page structure but contains no items, titles or dates.',
+        photos: 'Headings only, no content rendered: the Photo Gallery region appears in the page structure but contains no items, titles or dates.',
+        social: 'Icons/links only: Facebook, Twitter and Instagram in the header, the #MHULions Social Icons region and the footer; no populated social feed section.',
+      },
+    pillars: {
+        tickets: 'Tickets in the main gold nav, plus Tickets links on basketball hero/schedule items.',
+        sportHub: 'Story hero on the Nov 19 All-SAC football teams; FloCollege named only as a footer logo/button, with event Video links as short links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'A header Tickets link in the main gold nav, paired with Tickets links on basketball schedule items.',
+  },
+  // Newberry Wolves — id 618 (homepage capture only, Nov 20, 2026)
+  618: {
+    schoolId: 618,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Listen on WKDK is listed in Fan Zone (in-house/radio).',
+        video: 'Video absent: no video section and no video text on the homepage.',
+        photos: 'Galleries absent: no gallery section or gallery text.',
+        social: 'Icons/links only: Social Media links under Fan Zone (FB, Twitter, Newberry Gameday Twitter, IG, Pinterest, YouTube), plus per-team X/IG links; no social feed section.',
+      },
+    pillars: {
+        tickets: 'Tickets in the main red nav (dropdown menu), with submenu Ticketing / Buy Tickets Now, linking to tickets.newberrywolves.com.',
+        sportHub: 'Story hero on the Nov 20 football preview vs Benedict in the NCAA Division II Championship first round; FloCollege named via a homepage link to flocollege.com.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named in a homepage promos-rotator slide (NIL 2 / Wolves NIL).',
+      },
+    steal: 'The promos-rotator NIL 2 / Wolves NIL slide, the conference\'s only body-level NIL placement.',
+  },
+  // Tusculum Pioneers — id 619 (homepage capture only, Nov 20, 2026)
+  619: {
+    schoolId: 619,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'No dedicated video section; only Video links per game in the schedule.',
+        photos: 'Galleries present and fresh: Photo Gallery, latest Photos: Men\'s Basketball vs Alice Lloyd (Nov. 2, 2026).',
+        social: 'A #PioneerUp social-stream section with Twitter, Youtube and FB tabs, but the feed is empty/not loading (blank columns, no posts visible); header icons for IG, X/Twitter, FB and YouTube.',
+      },
+    pillars: {
+        tickets: 'Top-level Tickets in main navigation, plus Tickets icons on home games in the schedule.',
+        sportHub: 'Gameday-promo hero: Basketball hosts Canned Food Drive at home opener Tuesday, with a Canned Food Drive graphic for Nov 24; Pioneer Sports Network and FloSports in the Fan Zone menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only via the Influxer platform under the Student-Athletes menu, never spelled out as NIL.',
+      },
+    steal: 'A fresh Photo Gallery (latest Nov 2) and a gameday-promo hero graphic (Canned Food Drive, Nov 24).',
+  },
+  // UVA Wise Cavaliers — id 620 (homepage capture only, Nov 20, 2026)
+  620: {
+    schoolId: 620,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present but split: Cavalier Videos is stale (newest Dec. 5, 2025), while the Cavs #Moments WePlayed section is fresh (football clips dated 2026/11/07).',
+        photos: 'No dedicated photo-gallery section.',
+        social: 'Populated feed: #GoCavsGo content stream with All/IG/Twitter/FB filters, posts dated Nov. 19, Nov. 18 and Nov. 17, mostly Facebook posts.',
+      },
+    pillars: {
+        tickets: 'Top-level Tickets in the main header navigation.',
+        sportHub: 'Story hero on the Nov 19 All-SAC football honors; Cavalier Sports Network (FloCollege) in the Fan Zone menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus, with no NIL, Influxer or Opendorse anywhere.',
+      },
+    steal: 'The populated #GoCavsGo stream (Nov 17-19 posts) and fresh Cavs #Moments WePlayed clips.',
+  },
+  // Wingate Bulldogs — id 621 (homepage capture only, Nov 20, 2026)
+  621: {
+    schoolId: 621,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: Videos - Wingate All-Access, newest SAC Cross Country Awards Ceremony (Nov. 7), then Champions Campaign 2026 (Oct. 31).',
+        photos: 'No dedicated gallery section on the homepage body; galleries surface in the content stream via the Photos filter and via Photo Galleries / SmugMug in the Multimedia menu.',
+        social: 'Populated feed: header icons for FB, X and IG, plus a Contentstream with All/News/IG/FB/Photos filters, Nov. 20 headlines and Nov. 19 items mixed with photo galleries.',
+      },
+    pillars: {
+        tickets: 'Tickets dropdown button in the main header navigation (Ticket Information, Buy Now, Football, Volleyball, Men\'s/Women\'s Basketball, Student Tickets), plus a ticket icon in the header icon row.',
+        sportHub: 'Story hero on the Nov 19 All-SAC football honors; Wingate Live Video (Flo Sports) under Multimedia > Live Coverage.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as menu links (NIL in the For Athletes menu and Name, Image & Likeness in the Current Athletes submenu).',
+      },
+    steal: 'The header Tickets dropdown (Ticket Information, Buy Now, per-sport, Student Tickets) and a content stream mixing Nov 20 headlines with photo galleries.',
+  },
+  // Augusta Jaguars — id 622 (homepage capture only, Nov 20, 2026)
+  622: {
+    schoolId: 622,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: Videos / Video Zone, latest 11.18 WBB: AU vs EU, plus 11.21 MBB and 11.6 VB items.',
+        photos: 'No dedicated gallery section; only a Photos/Galleries filter in the Content Stream and a Photos link in the Inside Athletics menu.',
+        social: 'No header/footer social icon links found; only Twitter/IG filter buttons in the Jaguar Media Content Stream, and no social posts displayed (headlines/photos only).',
+      },
+    pillars: {
+        tickets: 'Tickets in the main nav, plus Ticketsmarter (Official Ticket Resale Marketplace) in Inside Athletics.',
+        sportHub: 'Story hero on the Nov 18 women\'s basketball home-opener win over Emmanuel; only generic Live video links in the scoreboard, no platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus, including the full expanded Inside Athletics menu.',
+      },
+    steal: 'A Videos / Video Zone with dated game-video items (latest Nov 18).',
+  },
+  // Clayton State — id 623 (homepage capture only, Nov 20, 2026)
+  623: {
+    schoolId: 623,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'No dedicated video section; only a Videos/YouTube filter in the Media Wall, with no video items among the captured wall items.',
+        photos: 'Galleries present and fresh: Media Wall photo galleries (XC @ Clark Atlanta, XC @ Georgia Tech, MSOC @ Flagler 26), plus a Photo Galleries menu link.',
+        social: 'Header icon links (FB, Twitter, IG, YouTube, RSS, Galleries) and Media Wall filters, but no social posts displayed in the captured wall items (headlines and photo galleries only).',
+      },
+    pillars: {
+        tickets: 'Tickets in the main nav, plus TicketSmarter Clayton State and Ticket Information in Fan Zone; the Oct 1 HomeTown Ticketing partnership is the lead Media Wall item.',
+        sportHub: 'Story hero on the Nov 19 men\'s basketball thriller win; PBC Sports Network named menu-only (Fan Zone > Multimedia), with no Live video links in the schedule.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus (body, Inside Athletics and Fan Zone all checked).',
+      },
+    steal: 'Fresh Media Wall photo galleries.',
+  },
+  // Columbus State Cougars — id 624 (homepage capture only, Nov 20, 2026)
+  624: {
+    schoolId: 624,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video absent: no Videos/Video Zone section and no videos on the homepage.',
+        photos: 'Galleries absent as a section; only a Photos link in the Fan Zone menu.',
+        social: 'Links present, feed empty: a Social Media section heading with no posts or content rendered; social links exist in the Fan Zone menu and per-sport menus, plus a Follow CSU Athletics promo.',
+      },
+    pillars: {
+        tickets: 'A Tickets button at the top right above the nav (with a Full Schedule button beside it); Tickets also appears per sport in the Sports menu and in Fan Zone.',
+        sportHub: 'Story hero on the Nov 20 men\'s basketball win over Barton, behind an NCAA Southeast Regional splash (We\'re Still Hosting!); in-house Cougar Sports Network, menu-only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus (body, Inside Athletics and Fan Zone all checked).',
+      },
+    steal: 'A top-right Tickets button beside Full Schedule, and an all-Nov-19-20 Top Stories grid.',
+  },
+  // Flagler Saints — id 625 (homepage capture only, Nov 20, 2026)
+  625: {
+    schoolId: 625,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present but stale: three videos dated May 26 and one May 24 in the Latest Media section (men\'s tennis national-title videos).',
+        photos: 'Galleries present and mixed: Team Impact (Baseball) Nov 12 (5 photos), Pollard Tennis Center dedication Oct 23 (173 photos).',
+        social: 'Populated feed: the Latest Media section has FB/IG/YouTube filters and populated FB posts from @Flagler.Saints, with a Load More Social Posts button; no social icons in the header.',
+      },
+    pillars: {
+        tickets: 'Yellow Tickets button in the header.',
+        sportHub: 'Story hero on the Nov 19 women\'s volleyball regional semifinal win; no streaming platform named, only generic Live video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named in yellow header buttons (NIL and Influxer), the only Peach Belt school with NIL in the header.',
+      },
+    steal: 'Yellow header NIL and Influxer buttons and a populated Latest Media feed with FB/IG/YouTube filters.',
+  },
+  // Georgia College Bobcats — id 626 (homepage capture only, Nov 20, 2026)
+  626: {
+    schoolId: 626,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present via YouTube post-game interviews in the Social Media section (no dates shown); no standalone video section.',
+        photos: 'Galleries present in the Social Media section, but subjects are preseason (GCSU opens fall preseason practice, move-in day); no dates shown.',
+        social: 'Populated feed: header icons for X, FB, YouTube and IG, plus a Social Media section populated with galleries and YouTube only (filters All/Galleries/YouTube; no FB/IG filter).',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: Purchase Game Tickets appears in the homepage menu/DOM (Fan Zone area); no header button.',
+        sportHub: 'Commercial hero: a sponsor promo slider (Zaxby\'s, Garbutt Construction, Dyer Construction) above the Nov 18 women\'s basketball story carousel; no streaming platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus; no NIL text found.',
+      },
+    steal: 'A Social Media section carrying YouTube post-game interviews.',
+  },
+  // Georgia Southwestern Hurricanes — id 627 (homepage capture only, Nov 20, 2026)
+  627: {
+    schoolId: 627,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present, undated: Latest Videos with four items (men\'s basketball vs Shorter, women\'s basketball vs Trevecca Nazarene and vs Valdosta State, men\'s soccer vs USCA).',
+        photos: 'Galleries present, undated: three items with photo counts (Fall BSB World Series, 27; Presidents Classic Golf Tournament, 49; Softball Fall Exhibition, 23).',
+        social: 'Populated feed: header icons for FB, X, IG and YouTube, plus a Social section with IG/FB posts from @gswhurricanes / @GSWHurricanes and All/IG/FB filters.',
+      },
+    pillars: {
+        tickets: 'Schedule-only tickets: only a Buy tickets link for men\'s basketball at Florida Tech on Nov 23 in the Schedule; no header or menu ticket button.',
+        sportHub: 'Story hero on the men\'s basketball win over Francis Marion (88-86), reached only after two sequential gameday takeovers (MBB at Montevallo, then WBB vs Valdosta State); no platform named, the takeover stream labelled only PPV Video ($) Stream.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus; no NIL text found.',
+      },
+    steal: 'A populated IG/FB social section with All/IG/FB filters, behind two gameday takeovers.',
+  },
+  // Lander Bearcats — id 628 (homepage capture only, Nov 20, 2026)
+  628: {
+    schoolId: 628,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present and fresh: Videos section led by Lander Men\'s Basketball vs Erskine and vs UNC Pembroke.',
+        photos: 'Galleries present but stale: rotator led by FH vs Shippensburg 9/5/26.',
+        social: 'Populated feed: header icons FB, Twiter, IG and Youtube, plus a Bearcats Social feed with FB/IG posts.',
+      },
+    pillars: {
+        tickets: 'Schedule- and menu-only tickets: Buy tickets in the schedule strip (Touchnet) and Ticket Prices under Fan Zone; no header Tickets button.',
+        sportHub: 'Story hero on the Nov 19 men\'s basketball rout on Championship Ring Night; PBC Sports Network live-video link for Nov 21 women\'s basketball.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link (Team/Player (NIL) Store under Fan Zone).',
+      },
+    steal: 'A Bearcats Social feed and a fresh Videos section.',
+  },
+  // North Georgia Nighthawks — id 629 (homepage capture only, Nov 20, 2026)
+  629: {
+    schoolId: 629,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'No standalone Videos section; video is present and fresh inside Contentstream via a YouTube filter (WBB v. Catawba, Nov. 20, 2026).',
+        photos: 'No standalone Galleries section; only a Galleries filter in Contentstream, with no gallery item visible on first load.',
+        social: 'Populated feed: header icons FB, Twitter and IG, plus a Contentstream with IG posts from @ung_nighthawks.',
+      },
+    pillars: {
+        tickets: 'Tickets in the main nav, plus a ticket icon in the top bar and Buy tickets in the schedule strip.',
+        sportHub: 'Story hero on the Nov 20 women\'s soccer NCAA Southeast Regional title; PBC Sports Network live-video link for Nov 21 women\'s basketball.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus (Fan Central, Tickets and Donate menus checked).',
+      },
+    steal: 'Header Tickets plus a top-bar ticket icon, and an IG-populated Contentstream.',
+  },
+  // USC Aiken Pacers — id 630 (homepage capture only, Nov 20, 2026)
+  630: {
+    schoolId: 630,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present, mixed freshness: Featured Videos led by USCA Women\'s Basketball vs Claflin (11/11/26), then Nov 13, Sep 15 and Aug 31 items.',
+        photos: 'Galleries present and fresh: led by USCA vs #9 Lenoir-Rhyne, 6 days ago (108 photos), plus Spirit Squad - Catawba, 7 days ago.',
+        social: 'Empty feed: header and footer icons IG, FB, X and Youtube, but the Content Stream region is heading only with no posts loaded.',
+      },
+    pillars: {
+        tickets: 'Menu-only tickets: main-nav Giving/Tickets menu with 2026-27 Ticket Information; no standalone header Tickets button.',
+        sportHub: 'Story hero on the Nov 20 volleyball NCAA Tournament loss to Flagler; PBC Sports Network named in Quick Links, and Video Streaming under Fan Zone.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as menu links (NIL Information and NIL Disclosure Form under Inside Athletics).',
+      },
+    steal: 'Fresh Galleries (108 photos, 6 days ago) and a Featured Videos section.',
+  },
+  // USC Beaufort Sand Sharks — id 631 (homepage capture only, Nov 20, 2026)
+  631: {
+    schoolId: 631,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio or listen presence noted on the homepage.',
+        video: 'Video present but stale: USCB Video Zone led by LowcoSports Lowdown (May 13, 2026), followed by Feb 20 and Feb 13, 2026 items.',
+        photos: 'No standalone Galleries section; Photo Galleries is menu-only under Multimedia, and gallery items appear only inside the Social Networks feed (MBB vs GCSU, WBB vs GCSU, MBB vs Clayton State).',
+        social: 'Populated feed: header icons FB, Twitter, IG and Youtube, plus a Social Networks feed with IG/FB posts from @uscbsandsharks / @USCBSandSharks.',
+      },
+    pillars: {
+        tickets: 'A Tickets icon in the top bar (to universitytickets.com), Tickets under Fan Central, Buy tickets in the calendar, and a Sand Shark Basketball Tickets on Sale Now! promo tile.',
+        sportHub: 'Story hero on the Nov 19 men\'s basketball loss to No. 17 Lenoir-Rhyne; Watch Live link in the calendar points to FloCollege, and Sand Shark Gameday Network is named under Multimedia.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a menu link (NIL Information under Inside Athletics).',
+      },
+    steal: 'A Sand Shark Basketball Tickets on Sale Now! promo tile and a populated Social Networks feed.',
+  },
+  // Augustana Vikings — id 632 (homepage capture only, Nov 20, 2026)
+  632: {
+    schoolId: 632,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Live Audio link in the menu.',
+        video: 'Videos section, fresh — latest Nov 18, 2026, a hockey coach media availability; all four videos show duration 00:00.',
+        photos: 'No gallery section; Photo Galleries is a menu link only.',
+        social: 'Footer icons for Twitter, Instagram, Facebook and YouTube, plus a Social Media Directory link; no feed on the homepage.',
+      },
+    pillars: {
+        tickets: 'Top-nav TICKETS button and a Buy Tickets menu link.',
+        sportHub: 'Story hero (WBB loss to Black Hills State, 68-66); streaming: no platform named, only generic Live Video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (Name, Image and Likeness policy and opportunities pages).',
+      },
+    steal: 'Fresh dated video row — a Nov 18 coach media availability leading the Videos section.',
+  },
+  // Bemidji State Beavers — id 633 (homepage capture only, Nov 20, 2026)
+  633: {
+    schoolId: 633,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'YouTube / Video Zone, fresh — latest Nov 20, 2026, men\'s hockey game highlights.',
+        photos: 'Photo Galleries section, fresh — latest Nov 14, men\'s and women\'s hockey.',
+        social: 'Populated #BEAVERTERRITORY feed (@bsubeavers) plus a Social Media Directory.',
+      },
+    pillars: {
+        tickets: 'Top-nav TICKETS button (Ticket Central).',
+        sportHub: 'Story hero (men\'s hockey 4-4 tie at Lake Superior State, Nov 20); streaming: no platform named, only Watch links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (Name, Image and Likeness Policies/Resources).',
+      },
+    steal: 'Populated #BEAVERTERRITORY feed with fresh Nov 20 video and fresh Nov 14 galleries on one page.',
+  },
+  // Concordia–St. Paul Golden Bears — id 634 (homepage capture only, Nov 20, 2026)
+  634: {
+    schoolId: 634,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Videos section, fresh — Nov 20, 2026, volleyball NCAA Region QF press conference.',
+        photos: 'No gallery section; Photo Galleries is a menu link only.',
+        social: 'Header icons for Facebook, X, Instagram, plus a Social Media menu list; no feed.',
+      },
+    pillars: {
+        tickets: 'Top-nav TICKETS button.',
+        sportHub: 'Story hero (swimming, WildBear Invite day two, Nov 20); streaming: no platform named, only Live Video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (Name, Image and Likeness Policy and Reporting Form).',
+      },
+    steal: 'Dated press-conference video leading the Videos section the same day (Nov 20 volleyball).',
+  },
+  // Northern State Wolves — id 635 (homepage capture only, Nov 20, 2026)
+  635: {
+    schoolId: 635,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Featured Videos, stale — latest Oct 22, 2026, Wolves soccer vs. Minot State.',
+        photos: 'Galleries section, fresh — Football vs. Jamestown, 7 days ago (16 photos).',
+        social: 'Populated Social Media / Content Stream with Facebook posts and All/IG/FB filters.',
+      },
+    pillars: {
+        tickets: 'White Tickets button in the header, plus Tickets links under individual sports.',
+        sportHub: 'Story hero (WBB loss to Black Hills State, Nov 20); streaming: NSIC Network in the main navigation.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Fresh dated galleries — Football vs. Jamestown, 7 days ago, 16 photos.',
+  },
+  // Southwest Minnesota State Mustangs — id 636 (homepage capture only, Nov 20, 2026)
+  636: {
+    schoolId: 636,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'No standalone video section; videos appear only inside the #LETSRIDE social stream and are stale (Dec 2025–Apr 2026).',
+        photos: 'No galleries — zero Gallery occurrences on the homepage.',
+        social: 'Populated #LETSRIDE content stream with All Media/IG/FB/Videos filters.',
+      },
+    pillars: {
+        tickets: 'Gold TICKETS button in the header and a Buy Tickets link in the scoreboard bar.',
+        sportHub: 'Story hero (wrestling dual wins, Nov 18); streaming: Midco Sports Plus sign-up information only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (NIL Marketplace).',
+      },
+    steal: '#LETSRIDE content stream with All Media/IG/FB/Videos filters in one place.',
+  },
+  // St. Cloud State Huskies — id 637 (homepage capture only, Nov 20, 2026)
+  637: {
+    schoolId: 637,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Latest Videos, latest dated Oct 30–31, 2026 — about 20 days old.',
+        photos: 'No gallery section; Galleries appears only as a filter on the Social Media Wall.',
+        social: 'Populated Social Media Wall with All/FB/IG/Galleries filters and Load More.',
+      },
+    pillars: {
+        tickets: 'Buy Tickets in the utility bar, Tickets in the main navigation and in Quick Links.',
+        sportHub: 'Story hero behind a THIS WEEK / HOME EVENTS ONLY splash gate (women\'s hockey vs. Ohio State, Nov 20); streaming: NSIC Network and NCHC.tv in Quick Links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only as a nav button in the menu.',
+      },
+    steal: 'THIS WEEK / HOME EVENTS ONLY weekly schedule takeover as a gameday hub.',
+  },
+  // MSU Moorhead Dragons — id 638 (homepage capture only, Nov 20, 2026)
+  638: {
+    schoolId: 638,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Listen link in the generic Watch | Listen menu.',
+        video: 'Video tiles present but undated — Jack Strand story, women\'s athlete of the year, all-sport highlight tape.',
+        photos: 'Galleries shown — 2026 Hall of Fame Banquet, Volleyball vs. UMary, and four more, no dates.',
+        social: 'Populated Content Stream / Social Media with Facebook and Instagram filters, plus seven footer social icons.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the main nav, plus a Tickets link under each sport.',
+        sportHub: 'Commercial hero: Dragon Giving Day, Nov 18, still leading the homepage Nov 20; streaming: no platform named, only generic Live video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (NIL Policy and NIL Reporting Form).',
+      },
+    steal: 'Seven-platform footer social icons (Facebook, Instagram, Twitter, YouTube, Snapchat, Giphy, TikTok).',
+  },
+  // Minnesota State Mankato Mavericks — id 639 (homepage capture only, Nov 20, 2026)
+  639: {
+    schoolId: 639,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Video section, fresh and dated — postgame press conference Nov 20, 2026, and interviews Nov 17.',
+        photos: 'No Photos, Photo Galleries or Gallery text anywhere on the homepage.',
+        social: 'Populated content stream / Social with Instagram and Facebook filters (@maverickathletics).',
+      },
+    pillars: {
+        tickets: 'Tickets in the main nav, with season and single-game purchase links.',
+        sportHub: 'Story hero (WBB win over Quincy, 96-72, Nov 20); streaming: no platform named and no Watch link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Dated postgame press-conference video row (11/20/26, 11.17.26).',
+  },
+  // Minot State Beavers — id 640 (homepage capture only, Nov 20, 2026)
+  640: {
+    schoolId: 640,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Video section, fresh and dated — Nov 19 football profile and Nov 19/18 basketball postgames.',
+        photos: 'Galleries present but stale — latest May 2, about six months old.',
+        social: 'Populated Social section (@msubeavers) plus header icons for Facebook, X, Instagram and YouTube.',
+      },
+    pillars: {
+        tickets: 'Menu-only Tickets under Gameday, plus a $100/TICKET season-ticket-special banner.',
+        sportHub: 'Story hero behind a WIN A BIG SCREEN TV splash (men\'s hockey win over Purdue, Nov 20); streaming: Midco Sports Plus, menu-only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu, by the full phrase Name, Image, Likeness Policy — the acronym NIL never appears.',
+      },
+    steal: '$100/TICKET season-ticket-special banner for every MSU basketball game.',
+  },
+  // Jamestown Jimmies — id 641 (homepage capture only, Nov 20, 2026)
+  641: {
+    schoolId: 641,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Jimmies Videos, fresh — Nov 20, 16 and 15 hockey videos.',
+        photos: 'No gallery section on the homepage.',
+        social: 'Icons/links only — Facebook/X/Instagram links inside each sport menu; no feed.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS button.',
+        sportHub: 'Story hero (men\'s basketball game preview vs. WSU, Nov 20); streaming: no platform named, only Watch Live in the menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Fresh JIMMIES VIDEOS hockey row (Nov 20, 16, 15).',
+  },
+  // Mary Marauders — id 642 (homepage capture only, Nov 20, 2026)
+  642: {
+    schoolId: 642,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'No standalone video section; videos appear only inside the social feed (YouTube filter), e.g. Marauders Monthly Coaches Show.',
+        photos: 'No standalone gallery section; a PHOTOS filter in the social feed and a header Gallery icon link.',
+        social: 'Populated Social Media #FORTHESHIP section with All/IG/Photos/FB/YouTube filters.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS button with ticket icon, plus Buy tickets links on events.',
+        sportHub: 'Story hero (hockey 6-4 win over Hope, Nov 20); streaming: no platform named, only Live Video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (Name, Image & Likeness (NIL)).',
+      },
+    steal: 'Social feed leading with a VICTORY post that mirrors the hero win.',
+  },
+  // Minnesota Crookston Golden Eagles — id 643 (homepage capture only, Nov 20, 2026)
+  643: {
+    schoolId: 643,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Golden Eagle Video, fresh — hockey vs. Saint John\'s and Nov 13 club hockey, Oct 31 equestrian.',
+        photos: 'Galleries section with seven galleries (volleyball, equestrian, hockey, soccer), no dates shown.',
+        social: 'Populated Social section with All/IG/FB filters, leading with the hockey win.',
+      },
+    pillars: {
+        tickets: 'Menu-only Tickets under Fans; no header Tickets button.',
+        sportHub: 'Story hero (hockey goal-scoring clinic in Grand Forks, Nov 20); streaming: no platform named, only Live Video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (Name, Image, & Likeness).',
+      },
+    steal: 'Seven-gallery Galleries section covering five sports on one page.',
+  },
+  // Minnesota Duluth Bulldogs — id 644 (homepage capture only, Nov 20, 2026)
+  644: {
+    schoolId: 644,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Featured Videos, fresh — Nov 19, 2026, women\'s basketball highlights and Nov 18–19 press conferences.',
+        photos: 'Galleries present but stale — all 9 months ago, including a Frozen Four championship gallery.',
+        social: 'Content Stream / Social Media with Facebook/Instagram posts, plus header and footer icons.',
+      },
+    pillars: {
+        tickets: 'Tickets button top-right, Tickets in the main nav, plus a Buy Tickets quick link.',
+        sportHub: 'Story hero (women\'s hockey 3-1 win at Minnesota State, Nov 20); streaming: NCHC.TV for men\'s hockey and BTN+ for women\'s hockey.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (UMD Bulldogs Exchange (NIL), 218 Champions Collective, and NIL gear links).',
+      },
+    steal: 'UMD Bulldogs Exchange (NIL) plus 218 Champions Collective menu set, with a Nov 19 highlight video.',
+  },
+  // Sioux Falls Cougars — id 645 (homepage capture only, Nov 20, 2026)
+  645: {
+    schoolId: 645,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'No dedicated video section; only Watch Live video scoreboard links.',
+        photos: 'No gallery section; only a Photo Galleries link in the footer menu.',
+        social: 'Icons/links in the footer plus a Social Media Directory — but the COUGARS SOCIAL feed renders empty.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the main nav.',
+        sportHub: 'Story hero (WBB 70-57 win over South Dakota Mines, Nov 20); streaming: no platform named, only generic Watch Live video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (NIL AT USF, plus Athlete\'s Thread and Influxer gear links).',
+      },
+    steal: 'Fourth-quarter-surge WBB hero leading straight from a 70-57 final in the scoreboard.',
+  },
+  // Wayne State Wildcats — id 646 (homepage capture only, Nov 20, 2026)
+  646: {
+    schoolId: 646,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'No dedicated video section (only a live-stream promo graphic).',
+        photos: 'No gallery/photo section on the homepage.',
+        social: 'Twitter and Facebook icon links in the header; the SOCIAL ZONE / Content Stream renders with no posts.',
+      },
+    pillars: {
+        tickets: 'Menu-only Purchase Tickets Online under Fan Zone; no header Tickets button.',
+        sportHub: 'Story hero behind a Central Region VB Semi splash (volleyball NCAA first-round sweep of Harding, Nov 19); streaming: NSIC Network on Midco Sports Plus.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (NIL policy, request form and state policy document).',
+      },
+    steal: 'Live Stream Graphic promo in the Fan Zone menu pointing to the NSIC Network on Midco Sports Plus.',
+  },
+  // Winona State Warriors — id 647 (homepage capture only, Nov 20, 2026)
+  647: {
+    schoolId: 647,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'No dedicated video section; video posts appear only inside the social stream.',
+        photos: 'No photo-gallery section on the homepage.',
+        social: 'Populated WINONA STATE SOCIAL feed with All/IG/FB/YouTube filters.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the main nav, plus a Tickets Quick Link.',
+        sportHub: 'Story hero (WBB loss to Maryville, Nov 20); streaming: Midco Sports Plus in Quick Links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only via MOGL Connect in Quick Links — the word NIL does not appear in homepage text.',
+      },
+    steal: 'Populated WINONA STATE SOCIAL feed with All/IG/FB/YouTube filters.',
+  },
+  // Adams State Grizzlies — id 648 (homepage capture only, Nov 20, 2026)
+  648: {
+    schoolId: 648,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'VIDEOS heading with a More+ link to YouTube, but no video thumbnails render.',
+        photos: 'No galleries.',
+        social: 'Facebook, X and Instagram icons in the sticky bar/footer; the GRIZZLIES SOCIAL feed area renders blank/empty.',
+      },
+    pillars: {
+        tickets: 'Menu-only Tickets under Fan Zone; no header Tickets button.',
+        sportHub: 'Story hero (women\'s wrestling sweep of Texas Duals, Nov 20); streaming: RMAC Network live-video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'RMAC Network live-video links carried in the scoreboard for individual events.',
+  },
+  // Black Hills State Yellow Jackets — id 649 (homepage capture only, Nov 20, 2026)
+  649: {
+    schoolId: 649,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Live Audio - KDSJ 980 AM/103.5 FM.',
+        video: 'Featured Videos, fresh — Nov 20 full highlights vs. Northern State, plus Nov 19 clips.',
+        photos: 'Galleries, fresh — 2026 RMAC Women\'s and Men\'s XC Championships, 13 days ago.',
+        social: 'Populated Content Stream / Social Media (@bhsumbb) plus header and footer icons.',
+      },
+    pillars: {
+        tickets: 'White Tickets header button, plus a season-tickets and All-Sport Passes promo.',
+        sportHub: 'Story hero (WBB historic win over Northern State, 64-49, Nov 20); streaming: no platform named, only a Where to Watch menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is not named as a word; only an Influxer merchandise link appears.',
+      },
+    steal: 'Fresh Nov 20 full highlights and fresh XC galleries inside a populated social feed.',
+  },
+  // Chadron State Eagles — id 650 (homepage capture only, Nov 20, 2026)
+  650: {
+    schoolId: 650,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Videos section, stale — only 2024 / 2024–25 hype videos.',
+        photos: 'No galleries.',
+        social: 'Content Stream / Social heading with no posts rendered; Eagles on Facebook/Twitter/YouTube links only.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the main header nav, plus an Online Ticketing ad.',
+        sportHub: 'Story hero (women\'s wrestling at Beaver Bash Duals, Nov 20); streaming: no single platform — per-event FloWrestling, Midco Sports Plus and NCAA Champs Pass.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Per-event streaming links (FloWrestling, Midco Sports Plus, NCAA Champs Pass) labelled right on the event rows.',
+  },
+  // Colorado Christian Cougars — id 651 (homepage capture only, Nov 20, 2026)
+  651: {
+    schoolId: 651,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'YouTube section, stale — all 2021 season previews, each 0 Views.',
+        photos: 'No galleries.',
+        social: 'Social/Videos tabs for Twitter, Instagram and Facebook, plus footer icons; no post copy on the homepage.',
+      },
+    pillars: {
+        tickets: 'Menu-only Tickets — per-sport Tickets links and Ticket Information under Fans; no header button.',
+        sportHub: 'Story hero (MBB first win of the season, Nov 20); streaming: RMAC Network Watch Live links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (NCAA Name, Image, Likeness (NIL)).',
+      },
+    steal: 'Watch Live links to the RMAC Network carried on the event rows.',
+  },
+  // Colorado Mesa Mavericks — id 652 (homepage capture only, Nov 20, 2026)
+  652: {
+    schoolId: 652,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Maverick Videos, fresh — Nov 20 feature, Nov 19 football recap, Nov 16 player-of-the-week.',
+        photos: 'No galleries — MAVERICK #MOMENTS is a WePlayed video-playlist section, not a photo gallery.',
+        social: 'Contentstream / #RUMBLEMAVS and Mavericks Social section plus menu links; no post text on the homepage.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the top nav, plus Ticket Information under Game Day.',
+        sportHub: 'All-RMAC Team hero (12 Mavericks, Nov 20); streaming: no single platform — FloWrestling, NCAA Champs Pass and in-house TV by event.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu, as Opendorse — the word NIL does not appear in homepage body.',
+      },
+    steal: 'Fresh MAVERICK VIDEOS section led by a Nov 20 feature.',
+  },
+  // Colorado Mines Orediggers — id 653 (homepage capture only, Nov 20, 2026)
+  653: {
+    schoolId: 653,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Multimedia menu lists Podcasts; no radio/listen link named.',
+        video: 'No video section on the homepage (only a Live Video menu link).',
+        photos: 'No galleries.',
+        social: 'Header icons for Twitter, YouTube, Facebook and Instagram, plus a Facebook section heading; no post text on the homepage.',
+      },
+    pillars: {
+        tickets: 'Menu-only Tickets under TICKETS & FANZONE; no standalone header button.',
+        sportHub: 'Story hero (MBB 75-56 win over UT Tyler, Nov 20); streaming: RMAC Network Live Video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Live Video links to the RMAC Network carried in the schedule.',
+  },
+  // CSU Pueblo ThunderWolves — id 654 (homepage capture only, Nov 20, 2026)
+  654: {
+    schoolId: 654,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Video via the #BACKTHEPACK YouTube stream, fresh — press conference ahead of Western Colorado.',
+        photos: 'No dedicated gallery/photo section on the homepage.',
+        social: 'Populated #BACKTHEPACK feed of YouTube videos from @GoThunderwolves, with Load More Posts.',
+      },
+    pillars: {
+        tickets: 'Red TICKETS button in the top bar, plus Buy tickets links in the schedule.',
+        sportHub: 'Story hero (WBB 69-44 win over Western New Mexico, Nov 20); streaming: BlueFrame, named only by a footer logo.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (Athletic Solutions NIL Merchandise and Influxer ThunderWolves Merchandise).',
+      },
+    steal: '#BACKTHEPACK YouTube stream with Load More Posts, plus a red top-bar TICKETS button.',
+  },
+  // Fort Lewis Skyhawks — id 655 (homepage capture only, Nov 20, 2026)
+  655: {
+    schoolId: 655,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Skyhawks Social YouTube highlights, fresh — NCAA men\'s soccer highlights and Nov 7 RMAC championship highlights.',
+        photos: 'No gallery section; only a Photo Galleries link in the Fan Zone menu.',
+        social: 'Populated SKYHAWKS SOCIAL content stream with Twitter/Facebook/Instagram/YouTube filters.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the blue top bar, plus Game Day Tickets in Fan Zone.',
+        sportHub: 'Story hero (WBB fourth-quarter rally falls short vs. Angelo State, Nov 20); streaming: RMAC Network, named only in the Fan Zone menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (NIL Reporting).',
+      },
+    steal: 'SKYHAWKS SOCIAL YouTube highlights feed with sport filters.',
+  },
+  // MSU Denver Roadrunners — id 656 (homepage capture only, Nov 20, 2026)
+  656: {
+    schoolId: 656,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Dedicated YouTube section, Roadrunners All-Access, fresh — Nov 20 post-game interview, Nov 18 RMAC Tournament champions post-game.',
+        photos: 'No galleries.',
+        social: 'Populated #GetRowdy Content Stream, but stale/misordered — Aug 29 and Aug 6 posts above Nov 20 posts.',
+      },
+    pillars: {
+        tickets: 'TICKETS button (dropdown) in the main header navigation.',
+        sportHub: 'Story hero (MBB rally falls short at UT Dallas, 79-72, Nov 20); streaming: no platform named, only generic Watch Live links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only as a direct NIL link in the main header navigation.',
+      },
+    steal: 'Dedicated Roadrunners All-Access YouTube section with a Nov 20 post-game interview.',
+  },
+  // New Mexico Highlands Cowboys — id 657 (homepage capture only, Nov 20, 2026)
+  657: {
+    schoolId: 657,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'No video on the homepage.',
+        photos: 'No Video/Gallery/Photos heading on the homepage.',
+        social: 'Per-sport X/Instagram links and a Social Media Links quick link; the Content Stream heading has no items under it.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the top nav, plus a TICKETS menu section and a Quick Links Tickets link.',
+        sportHub: 'Story hero behind a Join The H-Club splash (Cowboys fall on the road, Nov 20); streaming: RMAC Network in Quick Links, with the MBB live-video link routing via FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'NMHU Channel RMAC Network quick link, plus a Join The H-Club splash that doubles as a giving prompt.',
+  },
+  // Regis Rangers — id 658 (homepage capture only, Nov 20, 2026)
+  658: {
+    schoolId: 658,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Video inside the social feed only — YouTube cards (Hall of Fame slideshow, volleyball postgame interviews); no standalone Video heading.',
+        photos: 'Galleries, fresh — Father Shelton Golf Tournament 2026, WBB at Colorado Mesa, MBB games.',
+        social: 'Populated Social / Rangers Fan Zone with All/Twitter/IG/FB/YouTube filters and Load More.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the top nav, with Buy Tickets and a TicketSmarter resale link in its menu.',
+        sportHub: 'Story hero (men\'s soccer tournament run ends in LA, Nov 20); streaming: RMAC Network Live Video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Rangers Fan Zone populated feed with YouTube cards and fresh galleries.',
+  },
+  // South Dakota Mines Hardrockers — id 659 (homepage capture only, Nov 20, 2026)
+  659: {
+    schoolId: 659,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'No Video/Videos section; only a Live & On-Demand Events menu link and a stream tile.',
+        photos: 'No Galleries/Photos section.',
+        social: 'Icons/links only — per-team Facebook/X/Instagram links and Fan Zone links; no feed section.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the top nav, linking to tickets.gorockers.com.',
+        sportHub: 'Story hero (volleyball first-round preview vs. Angelo State, Nov 18); streaming: RMAC Network via live-video links and a Live Stream Blue tile.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (NIL Merch Shop (Influxer)).',
+      },
+    steal: 'Live Stream Blue tile and a dedicated tickets.gorockers.com header link.',
+  },
+  // UCCS Mountain Lions — id 660 (homepage capture only, Nov 20, 2026)
+  660: {
+    schoolId: 660,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Videos section, mixed freshness — latest dated Sept 26, 2026, with fresher #moments playlists dated Nov 10.',
+        photos: 'Mountain Lions Galleries, fresh — latest Volleyball vs. Western Colorado, Oct 30.',
+        social: 'Populated ContentStream / Mountain Lions Social Media (@gomountainlions) with All/IG/FB/Headlines filters.',
+      },
+    pillars: {
+        tickets: 'Menu-only Tickets under Fan Zone > Game Day, plus Buy Tickets links on home-game schedule entries.',
+        sportHub: 'Story hero (men\'s soccer NCAA run ends at Midwestern State, Nov 15); streaming: RMAC Network in the Fan Zone menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Mountain Lions Galleries (latest Oct 30) with a populated social stream on the same page.',
+  },
+  // Western Colorado Mountaineers — id 661 (homepage capture only, Nov 20, 2026)
+  661: {
+    schoolId: 661,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'Videos section, fresh — post-game after the Nov 20 win over Justice, plus D2 playoff-selection reaction.',
+        photos: 'No gallery section; Photo Galleries appears only as a Fan Zone menu link.',
+        social: 'Populated Fan Zone feed of Facebook posts, plus Instagram/Facebook/Twitter links.',
+      },
+    pillars: {
+        tickets: 'Menu-only Tickets in the Fan Zone menu and under Inside Athletics; no header button.',
+        sportHub: 'Story hero (MBB win over Justice University, 70-62, Nov 20); streaming: RMAC Network — Watch Mountaineer Athletics Live & On Demand.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Fresh Nov 20 post-game video leading the Videos section.',
+  },
+  // Westminster Griffins — id 662 (homepage capture only, Nov 20, 2026)
+  662: {
+    schoolId: 662,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No listen/audio link named on the homepage.',
+        video: 'No Videos section or video items on the homepage.',
+        photos: 'No gallery section; only a Photo Store shop tile.',
+        social: 'Populated Content Stream with All/IG/Headlines filters, IG/headline posts Nov 14–19; header has an Instagram icon only.',
+      },
+    pillars: {
+        tickets: 'Menu-only Tickets under Game Day, plus a Tickets tile in the lower promo row; no header button.',
+        sportHub: 'Story hero (WBB opener loss to St. Edward\'s, 72-64, Nov 19); streaming: RMAC Network — Watch On The RMAC Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named only in a menu (Name, Image & Likeness (NIL) Policy).',
+      },
+    steal: 'WE ARE WESTMINSTER: HOME / SALT LAKE CITY brand slideshow lower on the page.',
+  },
+  // Central Washington Wildcats — id 663 (homepage capture only, Nov 20, 2026)
+  663: {
+    schoolId: 663,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video-led Content Stream, fresh — postgame interviews and Central Washington Athletics Hall of Fame 2026 interviews.',
+        photos: 'No gallery section on the homepage; PHOTO GALLERY is menu-only under Fan Zone.',
+        social: 'Populated Content Stream / SOCIAL with a YouTube filter, e.g. Coach Power postgame interview against Western New Mexico on Senior Day.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS in the main nav, BUY TICKETS per schedule event, plus a SEASON TICKETS ON SALE NOW! basketball ad.',
+        sportHub: 'Story hero (volleyball NCAA West Regional semifinal win) with generic LIVE VIDEO schedule links; no streaming platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'Video-led Content Stream with postgame interviews and Hall of Fame 2026 interviews, plus the SEASON TICKETS ON SALE NOW! basketball ad.',
+  },
+  // MSU Billings Yellowjackets — id 664 (homepage capture only, Nov 20, 2026)
+  664: {
+    schoolId: 664,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'YELLOWJACKET VIDEOS (YouTube) present but stale — newest Feb 21, 2026, plus a 2025 Buzzies Awards video and a 2023 annual report.',
+        photos: 'No gallery section or Photo Gallery text on the homepage.',
+        social: 'Populated YELLOWJACKET SOCIAL Content Stream with All / FB / Twitter / IG filters and FB/IG icons in the section header.',
+      },
+    pillars: {
+        tickets: 'Menu/schedule-only — Tickets in the Quick Links rotator and Buy tickets links on scoreboard games; no header Tickets button.',
+        sportHub: 'Story hero (volleyball leadership change) with a Watch Live GNAC Network promo in the Featured Stories rotator; scoreboard links are generic Live video.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: NIL Hub / Influxer Information in the site menu, not in homepage body copy.',
+      },
+    steal: 'The Watch Live GNAC Network promo inside the Featured Stories rotator, and the YELLOWJACKET SOCIAL Content Stream with FB/Twitter/IG filters.',
+  },
+  // Northwest Nazarene Nighthawks — id 665 (homepage capture only, Nov 20, 2026)
+  665: {
+    schoolId: 665,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section on the homepage; only a Fan Zone menu link, What Does it Mean to Be a Nighthawk Video.',
+        photos: 'No gallery section on the homepage; only a Fan Zone menu link, Photo Galleries.',
+        social: 'Content Stream / FAN ZONE is empty — only the NNU logo and FANZONE heading; X/IG links appear only inside per-sport menus.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS pill button, plus NNU Home Game Tickets in the Fan Zone menu.',
+        sportHub: 'Story hero (women\'s basketball loss to Vanguard) with Live Streams (GNAC Network) in the Fan Zone menu and a header WATCH pill button.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The header WATCH pill button for GNAC Network live streams, paired with the header TICKETS pill button.',
+  },
+  // Saint Martin's Saints — id 666 (homepage capture only, Nov 20, 2026)
+  666: {
+    schoolId: 666,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'SMU VIDEOS, 7 slides, undated — e.g. Saint of the Week Show and Saints Coach\'s Show; freshness could not be verified.',
+        photos: 'No gallery section on the homepage; Photo Galleries and Photo Galleries (Flickr) are menu-only under FAN ZONE.',
+        social: 'No social presence on the homepage body or footer — only a Social Media Directory link under FAN ZONE.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS in the main nav, plus a rotating Tickets Ad linking to smusaintstickets.universitytickets.com.',
+        sportHub: 'Story hero (cross country at NCAA West Regionals) with no home streaming platform named; away-game live-video links point to the RMAC Network and FloCollege.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The rotating Tickets Ad linking straight to the ticketing platform.',
+  },
+  // Seattle Pacific Falcons — id 667 (homepage capture only, Nov 20, 2026)
+  667: {
+    schoolId: 667,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'FALCON FILMS, fresh — e.g. Falcons\' Comeback Bid Falls Short against Regis in NCAA Tournament and the 2026 NCAA Tournament post-match press conference.',
+        photos: 'No gallery section on the homepage; Photo Gallery is menu-only as a side-rail icon/link.',
+        social: 'Twitter, IG, YouTube and FB icons in the right rail and a #GOSPU Social Media section, but the feed panel rendered as a blank white box with no posts.',
+      },
+    pillars: {
+        tickets: 'Menu-only — Tickets under FAN ZONE plus a Tickets icon in the right-hand rail; no TICKETS header button.',
+        sportHub: 'Story hero (All-GNAC volleyball selections) with a Live Video side-rail link to SPU\'s YouTube channel; no streaming platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The FALCON FILMS section with fresh NCAA Tournament video, including the post-match press conference.',
+  },
+  // Simon Fraser Red Leafs — id 668 (homepage capture only, Nov 20, 2026)
+  668: {
+    schoolId: 668,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section on the homepage; the Top Slideshow and Contentstream regions were empty.',
+        photos: 'Photo Galleries present but stale — latest named year 2025, one 2024 — and gallery thumbnails did not load.',
+        social: 'Icons-only — FB, IG and YouTube icons in the footer; no social feed section, and the Contentstream region was empty.',
+      },
+    pillars: {
+        tickets: 'Menu-only — TICKETS under FANS, plus an on-page Shop selector defaulting to Tickets; no TICKETS header button.',
+        sportHub: 'Story hero (volleyball NCAA tournament opener vs. CSUSB) with WATCH GAMES / LIVE STREAMS / LIVE COVERAGE only under the FANS menu; no platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The on-page Shop selector defaulting to Tickets, with SFU Spirit Shop as the other option.',
+  },
+  // Alaska Anchorage Seawolves — id 669 (homepage capture only, Nov 20, 2026)
+  669: {
+    schoolId: 669,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section on the homepage; only a generic Live video scoreboard link.',
+        photos: 'No gallery section on the homepage.',
+        social: 'No social presence on the homepage — no icons/links in header or footer; FB/X appear only inside the SPORTS dropdown per sport.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS dropdown (Buy Online, Ticketing Information, Parking, Box Office, My Account, Mobile Tickets).',
+        sportHub: 'Story hero (skiers sweep podium in Canada) with only a generic Live video scoreboard link; no streaming platform named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only in a header NIL dropdown: Student-Athlete Merchandise and Seawolf Exchange.',
+      },
+    steal: 'The header NIL dropdown (Student-Athlete Merchandise, Seawolf Exchange) — one of only three NIL mentions in the GNAC.',
+  },
+  // Alaska Fairbanks Nanooks — id 670 (homepage capture only, Nov 20, 2026)
+  670: {
+    schoolId: 670,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section on the homepage.',
+        photos: 'No gallery section on the homepage.',
+        social: 'Header icons (FB, X, IG, YouTube) plus a Social section, but the LATEST TWITTER and INSTAGRAM feeds rendered with no posts.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS button (Season Tickets, Buy Tickets, Student Central, 2027 Gold Rush).',
+        sportHub: 'Story hero (Nanooks race at NCAA DII West Regional) with GNAC Network named menu-only under FAN CENTRAL; no platform named in the body.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only under SUPPORT, five items including Alaska NIL Guidelines and NIL Marketplace (Influencer).',
+      },
+    steal: 'The five-item NIL menu under SUPPORT — the fullest NIL menu in the GNAC, including Alaska NIL Guidelines and NIL Marketplace (Influencer).',
+  },
+  // Western Oregon Wolves — id 671 (homepage capture only, Nov 20, 2026)
+  671: {
+    schoolId: 671,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video-led #WOUWOLVES Content Stream with YouTube cards, fresh — though every card reads 0 Views.',
+        photos: 'No dedicated gallery section on the homepage.',
+        social: 'Populated #WOUWOLVES Content Stream with ALL / IG / YOUTUBE / FB / TWITTER filters and YouTube video cards, plus header icons.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS (red/white header button), plus per-sport Tickets links in the SPORTS menu.',
+        sportHub: 'Story hero (Lone Star Defensive Lineman of the Year) with GNAC Network named menu-only under FANS > BROADCASTS, plus a generic Wolves Live Video link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The #WOUWOLVES Content Stream with YouTube video cards and five social filters.',
+  },
+  // Western Washington Vikings — id 672 (homepage capture only, Nov 20, 2026)
+  672: {
+    schoolId: 672,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No standalone video section; video appears only inside #GoViks as a postgame-interview card.',
+        photos: 'VIKING GALLERIES, fresh and dated Nov 9-18 — MBB, women\'s soccer and WBB galleries.',
+        social: 'Populated #GoViks content stream (FB/YouTube/IG filters) with fresh posts, e.g. the West Region Champions post and a WWU postgame interview video card.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS dropdown.',
+        sportHub: 'Story hero (women\'s soccer West Region title win) with a body-level GNAC Network promo tile between Top Stories and #GoViks.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The fresh VIKING GALLERIES (dated Nov 9-18) and the body-level GNAC Network promo tile.',
+  },
+  // Biola Eagles — id 673 (homepage capture only, Nov 20, 2026)
+  673: {
+    schoolId: 673,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section on the homepage; only WATCH / Live Stats/Video links.',
+        photos: 'Galleries present and fresh — 11/17 MBB vs. Stanton, 11/16 WBB vs. CSUDH, 11/13 VB vs. CUI (PacWest Semifinals).',
+        social: 'SOCIAL MEDIA heading with an empty feed (no posts rendered), plus Fan Zone Follow on Facebook / Instagram / X links.',
+      },
+    pillars: {
+        tickets: 'Menu-only — Fan Zone Ticket Information; no header ticket button (header has DONATE and WATCH).',
+        sportHub: 'Story hero (men\'s water polo second-overtime win over McKendree) with only a header WATCH button and Fan Zone Live Stats/Video; no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The fresh dated galleries (11/17 MBB, 11/16 WBB, 11/13 VB PacWest Semifinals).',
+  },
+  // Chaminade Silverswords — id 674 (homepage capture only, Nov 20, 2026)
+  674: {
+    schoolId: 674,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section on the homepage; only Live Video (PacWest Network).',
+        photos: 'No gallery section on the homepage; only a Fan Zone Photo Gallery menu link.',
+        social: 'Social Media Wall / SOCIAL MEDIA heading with an empty feed (blank blue palm-tree area, no posts), plus Fan Zone FB/Twitter/IG/YouTube links.',
+      },
+    pillars: {
+        tickets: 'Menu-only — Fan Zone Tickets (McCabe Gym Sports only) and 2026 Southwest Maui Invitational Ticket Information; no header ticket button.',
+        sportHub: 'Story hero (men\'s basketball win over Grace) with Fan Zone Live Video (PacWest Network).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: Influxer NIL Apparel under the Student-Athletes menu, not in body copy.',
+      },
+    steal: 'The Fan Zone Live Video (PacWest Network) link — one of only two PacWest Network mentions in the conference.',
+  },
+  // Concordia Irvine Golden Eagles — id 675 (homepage capture only, Nov 20, 2026)
+  675: {
+    schoolId: 675,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'GOLDEN EAGLES VIDEOS, fresh — NCAA Tourney Postgame with CUI WVB Seniors and Coach Leja-Martin, plus CUI WSOC interviews after the 3-2 NCAA Regional win over Biola.',
+        photos: 'No gallery section or menu item on the homepage.',
+        social: 'Header/right-rail IG, Twitter/X and FB icons and a Golden Eagles Fan Zone / Instagram / Follow + section with no posts rendered.',
+      },
+    pillars: {
+        tickets: 'Menu- and schedule-only — Fan Zone BUY TICKETS plus per-event Tickets links; no header ticket button (header has Donate only).',
+        sportHub: 'Story hero (women\'s soccer closes season in NCAA Round of 16) with Fan Zone LIVE VIDEO STREAM and per-event Video/Watch links; no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The GOLDEN EAGLES VIDEOS section with fresh NCAA tournament postgame video.',
+  },
+  // Dominican Penguins — id 676 (homepage capture only, Nov 20, 2026)
+  676: {
+    schoolId: 676,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'Penguin Radio is named on the homepage.',
+        video: 'No video section on the homepage; only live VIDEO links in the schedule.',
+        photos: 'No dated gallery grid on the homepage; Photo Gallery appears only as a link/promo tile in Game Day.',
+        social: 'Populated Social content stream with All / FB / Twitter / Photos / IG filters and Load More; visible post: Not the outcome we wanted. On to the next.',
+      },
+    pillars: {
+        tickets: 'Menu-only — Tickets under the Game Day menu; no header button. TicketSmarter resale marketplace is also listed there.',
+        sportHub: 'Story rotator / gameday hub hero (women\'s basketball, Norwood\'s career-high 21) with schedule/results directly below and generic Live Stream / VIDEO links; no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The populated Social content stream with filters and Load More, paired with schedule/results sitting directly below the story rotator.',
+  },
+  // Hawai'i Pacific Sharks — id 677 (homepage capture only, Nov 20, 2026)
+  677: {
+    schoolId: 677,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Videos / VIDEO ZONE present but stale — led by HPU Baseball Senior Day 2025, with HPU Sharks Weekly items from Feb.-Mar. 2025.',
+        photos: 'No gallery section on the homepage; Photo Galleries is menu-only under Athletics and Fan Zone.',
+        social: 'Icons/links only — header Twitter/X, FB and IG links; a Content Stream heading and an Awards region appear but with no posts/items visible.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS in the main navigation.',
+        sportHub: 'Story hero (men\'s tennis ITA standout run) with no streaming provider named on the homepage.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The brand strip above the stories: 7 National Championships / 37 PacWest Conference Championships.',
+  },
+  // Jessup Warriors — id 678 (homepage capture only, Nov 20, 2026)
+  678: {
+    schoolId: 678,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Latest Videos present but stale — newest is Jessup Softball\'s Top Plays from the 2025 NCCAA World Series, June 4, 2025.',
+        photos: 'Photo Galleries present and fresh — Women\'s Volleyball Senior Day, Nov 7, 74 photos; Warrior Madness 2026, Oct 15, 74 photos; Women\'s Volleyball 9.11.26, Sep 11, 73 photos.',
+        social: 'Icons/links only — Quick Links to IG, X, FB and YouTube, and a Social Media section with IG / FB / X links; no populated feed visible.',
+      },
+    pillars: {
+        tickets: 'Header Tickets pill in the top-right header, also under Fan Zone.',
+        sportHub: 'Story hero (women\'s basketball Holtz Classic opener vs. UC Merced) with only Watch Live / Watch the Warriors links; no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The fresh photo galleries (three, Nov 7 latest, 74 photos each) and the header Tickets pill.',
+  },
+  // Point Loma Sea Lions — id 679 (homepage capture only, Nov 20, 2026)
+  679: {
+    schoolId: 679,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'SEA LIONS MEDIA videos fresh — Nov 19, 18, 14 and 13, 2026.',
+        photos: 'No gallery section on the homepage; Photo Galleries appears only in the Inside Athletics / Additional Links menus.',
+        social: 'Populated embedded feed, SEA LIONS MEDIA, with IG/YouTube filters (latest Nov 19, 2026), plus header icons (X, IG, FB, YouTube, Podcast).',
+      },
+    pillars: {
+        tickets: 'Tickets in the main nav, plus Buy tickets links on each scoreboard event.',
+        sportHub: 'Story hero (women\'s volleyball storms back to advance to the regional second round) with only a generic Watch Live link and Live Video Streaming in the menu; no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The populated SEA LIONS MEDIA feed with fresh video (Nov 13-19) and per-event Buy tickets links.',
+  },
+  // Hawai'i Hilo Vulcans — id 680 (homepage capture only, Nov 20, 2026)
+  680: {
+    schoolId: 680,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'VULCAN VIDEOS present but stale — latest Oct 6, 2026, then Sep 26, Sep 20, Sep 12, Sep 9, Sep 6, Aug 29 and July 23, 2026; nothing from November.',
+        photos: 'Galleries present but stale — 2025-26 VESPYs Awards, 2025 Men\'s Soccer Keiki Camps, 2025 Coach Jimmy Yagi Basketball Camp, 2024-25 End of Year; no fall-2026 gallery.',
+        social: 'Icons/links only — vertical rail with FB, IG, Twitter/X, TikTok and YouTube; no embedded/populated feed section.',
+      },
+    pillars: {
+        tickets: 'Header TICKETS in the main nav, plus per-event Buy tickets links.',
+        sportHub: 'Story hero (Big Island Invitational brings basketball to Hilo) with a PacWest Network slideshow tile, Video Livestream in the Fan Zone menu and per-event Live video links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: NIL Exchange in the Student-Athletes menu area, not named in the homepage body.',
+      },
+    steal: 'The PacWest Network slideshow tile and the five-platform social rail (FB, IG, Twitter/X, TikTok, YouTube).',
+  },
+  // Vanguard Lions — id 681 (homepage capture only, Nov 20, 2026)
+  681: {
+    schoolId: 681,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Videos embedded inside Lions Social, undated in view — 2026 Vanguard Cross Country Regional Preview and 2026-27 Women\'s Wrestling Season Preview; no separate dated Videos section.',
+        photos: 'No Photo Galleries / gallery heading or menu item found on the homepage.',
+        social: 'Populated embedded feed, Lions Social, with All/IG/YouTube/Twitter/FB filters and posts from @vulions, @VanguardLions and VanguardAthletics.',
+      },
+    pillars: {
+        tickets: 'Menu-only (Fan Zone > Buy Tickets), plus schedule-only Tickets links on each event card; no header Tickets button.',
+        sportHub: 'Story rotator hero (men\'s basketball, Kelly earns high praise; rotator also carries a 2026 Giving Day fundraising slide) with only Watch Live in the Fan Zone menu and per-event Live video links; no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The Lions Social embedded feed with five filters.',
+  },
+  // Westmont Warriors — id 682 (homepage capture only, Nov 20, 2026)
+  682: {
+    schoolId: 682,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No dedicated video section on the homepage — WSN Video Broadcasts is menu-only; the hero itself is a top video over a campus/mountains image.',
+        photos: 'Galleries present and fresh — latest Women\'s Swimming, Oct 31, vs Fresno Pacific, then Oct 28 men\'s and women\'s soccer vs Concordia and Oct 3 vs Jessup.',
+        social: '@westmontathletics on IG section shows only a Follow Us link; no posts rendered (empty black band); no other social icons/links section was seen.',
+      },
+    pillars: {
+        tickets: 'Menu-only (Fans/Alumni > Visitor Info > Tickets), plus schedule-only Buy tickets links on event cards; no header Tickets button.',
+        sportHub: 'Brand / gameday hub hero (THE OFFICIAL WEBSITE OF WESTMONT COLLEGE ATHLETICS over a campus/mountains video) with the live Events and Results scoreboard directly below and per-event Watch links to the in-house Westmont Sports Network.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The in-house WSN Video Broadcasts menu and the live Events and Results scoreboard sitting under a brand hero.',
+  },
+  // Adelphi Panthers — id 683 (homepage capture only, Nov 20, 2026)
+  683: {
+    schoolId: 683,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'VIDEO ZONE fresh — Adelphi Wins 2026 NE10 Men\'s Golf Championship, 2026 NE10 Women\'s Lacrosse Champions, and the NCAA Division II Men\'s Lacrosse National Championship Postgame (5/24/26).',
+        photos: 'Photo Galleries present and fresh — 2026 Volleyball Senior Day, 2026 NE10 Cross Country Championship, 2026 Panther Madness.',
+        social: 'Header and footer icons (FB, X/Twitter, IG, YouTube); the Content Stream has Twitter/Instagram filters but the default View All shows photo galleries only and no tweet text was visible.',
+      },
+    pillars: {
+        tickets: 'Menu-only — Ticket Information under FAN ZONE; no header button; schedule events show Video/Stats only.',
+        sportHub: 'Story hero (women\'s basketball cruises past Molloy, 75-44) with NE10Now on FloSports in the WATCH menu, plus AUPanthers on YouTube.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: Name, Image and Likeness Policy under INSIDE ATHLETICS.',
+      },
+    steal: 'The fresh VIDEO ZONE and fresh Photo Galleries (2026 Volleyball Senior Day, 2026 Panther Madness).',
+  },
+  // American International Yellow Jackets — id 684 (homepage capture only, Nov 20, 2026)
+  684: {
+    schoolId: 684,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No Videos region on the homepage (only the FloCollege promo ad and Instagram).',
+        photos: 'Photo Galleries is menu-only under Multimedia; no homepage gallery section.',
+        social: 'Header icons IG, FB, TikTok; IG section populated — 4 @aicathletics posts, first caption: One Hive, One Family has always meant bonds that don\'t break.',
+      },
+    pillars: {
+        tickets: 'Header Tickets link in the main navigation, with a Tickets submenu (Football, Ice Hockey, Men\'s/Women\'s Basketball, Playoff Games) — the only header ticket link in the NE10.',
+        sportHub: 'Story hero (women\'s volleyball to host NCAA East Regional Nov 20-22) with a FloCollege promo slider: Watch AIC Athletics Live and On Demand on FloCollege!',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The header Tickets link with its per-sport Tickets submenu and the populated @aicathletics Instagram feed.',
+  },
+  // Assumption Greyhounds — id 685 (homepage capture only, Nov 20, 2026)
+  685: {
+    schoolId: 685,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Videos present and fresh — Women\'s Soccer highlights from the 3-0 win against Saint Anselm (Oct 14, 2026) and the 1-1 tie vs. No. 13 Franklin Pierce (Oct 9, 2026), plus two undated tennis-court videos.',
+        photos: 'PHOTOS tab present but empty: There are currently no photos.',
+        social: 'Header icons IG, Twitter, FB, YouTube; #HOUNDNATION content stream populated with IG and FB posts, e.g. Rest up. Tomorrow we unleash the Hounds.',
+      },
+    pillars: {
+        tickets: 'Menu-only — Tickets under both INSIDE ATHLETICS and FAN ZONE > GAME DAY; no header button; also a schedule-only Buy tickets link for one away game.',
+        sportHub: 'Story hero (men\'s ice hockey ties Post, 2-2) with NE10 NOW in Quick Links, FloCollege Information in Fan Zone and a FloSports footer sponsor logo.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The populated #HOUNDNATION content stream and the fresh October soccer highlight videos.',
+  },
+  // Bentley Falcons — id 686 (homepage capture only, Nov 20, 2026)
+  686: {
+    schoolId: 686,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'VIDEOS present and fresh — latest Men\'s Basketball vs. Caldwell (11/15/2026), also 11/14, 11/7 and 11/6 items.',
+        photos: 'No homepage gallery section; PHOTO GALLERY is menu-only under Multimedia.',
+        social: 'Header icons FB, IG, Twitter, YouTube; the homepage SOCIAL MEDIA section is present but empty — no posts rendered, a blank black area.',
+      },
+    pillars: {
+        tickets: 'Menu-only — FOOTBALL TICKETS, HOCKEY TICKETS and BASKETBALL TICKETS under Fan Zone; no header tickets button.',
+        sportHub: 'Story hero (volleyball sweeps Adelphi in the NCAA East Regional first round) with NE10 NOW ON FLO COLLEGE in the menu plus FloHockey (header FloHockey logo).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: NAME IMAGE LIKENESS (NIL) under Inside Athletics.',
+      },
+    steal: 'The FloHockey header logo and the fresh VIDEOS section (latest 11/15/2026).',
+  },
+  // Franklin Pierce Ravens — id 687 (homepage capture only, Nov 20, 2026)
+  687: {
+    schoolId: 687,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No Videos/Video section on the homepage.',
+        photos: 'Photo Galleries present — latest 2026 Hall of Fame Night, Oct 21, 133 photos, then Rocky Classic 2026, Jul 15, 186 photos.',
+        social: 'Populated homepage Social Media section, FB filter @FranklinPierceRavens, six posts visible with Load More Posts; lead post: EAST REGION CHAMPIONS!!!',
+      },
+    pillars: {
+        tickets: 'Absent from header and menus — tickets were linked only from the championship splash gate and from a social post.',
+        sportHub: 'Story hero (women\'s soccer crowned East Region champions) with NE10 Now on FloCollege in the Fan Zone menu and a FloSports footer logo; the splash gate itself links Tickets, Team Info, Field Location and Live Stream.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The championship splash gate that doubles as a ticket link (Click here for Tickets | Team Info | Field Location | Live Stream).',
+  },
+  // Pace Setters — id 688 (homepage capture only, Nov 20, 2026)
+  688: {
+    schoolId: 688,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Videos / SETTERVIDEO present but undated/stale — 2026 Pace Athletics Hispanic Heritage Month, 2025-26 Highlight Reel, 2026 Senior Banquet, Pace 1906 Giving Challenge; no November 2026 game video.',
+        photos: 'No homepage gallery section; only a header Photos link (opens in a new window).',
+        social: 'Header icons FB, Twitter, IG, YouTube; the homepage Social — #SETTERNATION section is heading-only with no posts.',
+      },
+    pillars: {
+        tickets: 'Menu-only — TICKET INFORMATION under Blue and Gold Zone, plus TICKETSMARTER resale marketplace; no header tickets button (header has SETTERS CLUB and WATCH).',
+        sportHub: 'Story hero (Setters Spotlight: Saif Saleh\'s basketball journey) with NE10 NOW ON FLOSPORTS in the Blue and Gold Zone menu, a header WATCH button and a Watch Pace Live tile.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: NIL GUIDELINES under Inside Athletics.',
+      },
+    steal: 'The header WATCH button and the Watch Pace Live tile.',
+  },
+  // Saint Anselm Hawks — id 689 (homepage capture only, Nov 20, 2026)
+  689: {
+    schoolId: 689,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Hawks Moments / WePlayed video present and fresh — e.g. Women\'s Ice Hockey vs. Franklin Pierce, 11/14/26.',
+        photos: 'No dedicated homepage gallery section; only a Photo Store (external) in the Fan Zone menu.',
+        social: 'Populated homepage stream, Social — #HAWKSSOARHIGHER, FB and IG posts, latest Nov 19, 2026 (field hockey NCAA berth), Nov 18 and Nov 15; header icons FB, IG, X, YouTube.',
+      },
+    pillars: {
+        tickets: 'Menu-only — Fan Zone > Tickets, plus Buy tickets links in the Upcoming Events schedule; no header Tickets button.',
+        sportHub: 'Story hero (McNemar named ECC Bowler of the Week) with Saint Anselm Hawks On FloCollege in the Fan Zone menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The populated Social — #HAWKSSOARHIGHER stream (latest Nov 19) and the Hawks Moments video section.',
+  },
+  // Saint Michael's Purple Knights — id 690 (homepage capture only, Nov 20, 2026)
+  690: {
+    schoolId: 690,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No standalone video section; video clips are embedded in Purple Knights Media, fresh Nov 18, 2026.',
+        photos: 'No standalone gallery section; a Galleries filter in Purple Knights Media and a JIM LASKARZEWSKI \'86 PHOTOGRAPHY menu item.',
+        social: 'Populated homepage stream, Purple Knights Media, with All/Facebook/YouTube/Instagram/Galleries filters; posts include a hockey win over Southern New Hampshire and Women\'s Basketball (11/18/26).',
+      },
+    pillars: {
+        tickets: 'Menu-only — TICKET PRICES in the menu; no header Tickets button.',
+        sportHub: 'Story hero (Baskin and Edwards named to the Top 75 Most Impactful Assistant Coaches List) with NE10 NOW ON FLOCOLLEGE in the menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The Purple Knights Media stream with All/Facebook/YouTube/Instagram/Galleries filters.',
+  },
+  // Southern Connecticut State Owls — id 691 (homepage capture only, Nov 20, 2026)
+  691: {
+    schoolId: 691,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Videos section fresh — lead NCAA First Round Highlights: SCSU Volleyball Vs. Jefferson (Nov 20), plus basketball, volleyball NE10 championship and football highlights vs. AIC.',
+        photos: 'Photos section present but stale — all three visible galleries are men\'s track and field from July (Jul 19, Jul 18, Jul 18).',
+        social: 'A Social heading/region exists between Videos and Photos, but it renders no posts, icons or links (only a Skip Content Stream link).',
+      },
+    pillars: {
+        tickets: 'Menu-only — Purchase Tickets Online in the Fan Central menu; no header Tickets button.',
+        sportHub: 'Story hero with a video play button (volleyball outlasts Jefferson in five sets) with NE10Now On FloSports named in the left sidebar/header link.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The video-led hero (story with a play button) and the Nov 20 NCAA First Round Highlights video.',
+  },
+  // Southern New Hampshire Penmen — id 692 (homepage capture only, Nov 20, 2026)
+  692: {
+    schoolId: 692,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Latest Videos present but stale — newest is SNHU Women\'s Tennis vs St. Anselm College, Sep 19, 2026, then Fall 2026 Preseason: Week 1, Aug 17, and two May 20 videos; nothing from November.',
+        photos: 'Latest Photos present and fresh — MSOC vs. AIC NE10 Final (11/07/2026), Nov 7; MSOC vs. Franklin Pierce, Nov 4; VB vs. Southern Connecticut, Oct 29; XC at Penmen Mini Meet, Oct 22.',
+        social: 'Populated homepage Social Media stream, Instagram (default) and Facebook filters, posts about men\'s soccer\'s NCAA run, hockey and basketball; header icons X, IG, FB, YouTube.',
+      },
+    pillars: {
+        tickets: 'Tickets are absent — zero hits in homepage text/menus; no header Tickets button and no ticket link in the Fans or Inside SNHU menus.',
+        sportHub: 'Commercial hero (Penmen Days of Giving fundraising banner above Latest News) with NE10 NOW on FloCollege in Quick Links and a NE10 NOW link in Latest Videos; lead news is men\'s soccer\'s NCAA Third Round loss.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The fresh Latest Photos gallery section (latest Nov 7) and the Penmen Days of Giving fundraising banner.',
+  },
+  // Barry Buccaneers — id 693 (homepage capture only, Nov 20, 2026)
+  693: {
+    schoolId: 693,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Videos present — Give Miami Day Video 2026 (Nov 13, 2026, fresh), plus a Women\'s Basketball Preseason Interview 2025-26 and a 2025 championship video.',
+        photos: 'Barry media has Photo Galleries and Videos tabs; galleries shown undated (10th Annual Bucky\'s, Women\'s Soccer vs. Webber Int\'l, WT vs. Midwestern State).',
+        social: 'Footer icons (Facebook, Twitter, Instagram, Youtube, Rss, Email, Camera, Trophy) plus a populated @GOBARRYBUCS Content Stream with All/Facebook/Instagram filters and Load More Posts.',
+      },
+    pillars: {
+        tickets: 'Tickets are absent — zero ticket hits in homepage text or menus; no header button.',
+        sportHub: 'Story hero (swimming completes Spartan Invitational) with only a generic Watch Live link; no streaming provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: NIL (Name, Image, Likeness) under Resources, with Influxer Barry Store and Athlete\'s Thread Store.',
+      },
+    steal: 'The Barry media tabbed galleries/videos and the populated @GOBARRYBUCS content stream.',
+  },
+  // Eckerd Tritons — id 694 (homepage capture only, Nov 20, 2026)
+  694: {
+    schoolId: 694,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No video section and no gallery carousel on the homepage; Photo Galleries and Live Video exist only as Fan Zone menu links.',
+        photos: 'No gallery section on the homepage; Photo Galleries is menu-only.',
+        social: 'Header icons (Twitter, Instagram, Youtube) plus a populated #CATCH THE WAVE content stream — @ECKERDTRITONS, All/Instagram/YouTube tabs, 10 Instagram posts and LOAD MORE.',
+      },
+    pillars: {
+        tickets: 'A Tickets icon link in the top social row, plus Ticket Information under Fan Zone.',
+        sportHub: 'Brand hero (aerial campus image, FEATURED TRITONS, no story headline) with only generic Live Video / Live Stats in the Fan Zone menu; no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The #CATCH THE WAVE Instagram stream (10 posts, LOAD MORE) and the Triton Facts strip (27 CONFERENCE CHAMPIONSHIPS).',
+  },
+  // Embry-Riddle Eagles — id 695 (homepage capture only, Nov 20, 2026)
+  695: {
+    schoolId: 695,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No dedicated video section on the homepage; Live Video is only a Fan Zone menu link.',
+        photos: 'TRENDING photo-gallery carousel present — Men\'s Soccer at Saint Leo 10/22, Men\'s Soccer at Eckerd, MGOLF Jay Jennison Cup 2025 Gallery, plus older 2025 items.',
+        social: 'Populated Eagles Instagram / GET SOCIAL section — 8 posts from @erauathletics, e.g. SENIOR NIGHT. TONIGHT. ICI Center @7PM — plus Follow Us / Like Us links.',
+      },
+    pillars: {
+        tickets: 'TICKETS dropdown in the main header (Season Tickets, Single-Game Tickets, Group Outings), plus per-sport Tickets links.',
+        sportHub: 'Story hero (volleyball concludes 2026 season at NCAA South Regional) with the in-house Embry-Riddle Gameday Network named in Quick Links and per-game Watch Live / Live Stats links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The in-house Embry-Riddle Gameday Network Quick Link and the TICKETS dropdown with Season Tickets, Single-Game Tickets and Group Outings.',
+  },
+  // Florida Tech Panthers — id 696 (homepage capture only, Nov 20, 2026)
+  696: {
+    schoolId: 696,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'TECH PRODUCTIONS present and fresh — newest is the NCAA Women\'s Soccer South Regional at Montevallo post-game interview, Nov 14; older items May 10 and May 1.',
+        photos: 'No gallery section and no gallery text on the homepage.',
+        social: 'Icons/links only — FB, X, IG, YouTube in header/footer; no embedded feed.',
+      },
+    pillars: {
+        tickets: 'TICKETS in the main nav.',
+        sportHub: 'Story hero (Panthers triumphant in the 200 free relay, two school records) with Live Broadcasts linking to Sunshine State Conference TV.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: Name, Image and Likeness (NIL) under Scholar-Athletes, not in body copy.',
+      },
+    steal: 'The TECH PRODUCTIONS video section (newest Nov 14) and the SSC TV Live Broadcasts link.',
+  },
+  // Florida Southern Moccasins — id 697 (homepage capture only, Nov 20, 2026)
+  697: {
+    schoolId: 697,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Featured Videos present and fresh — newest NEW Digital Ticketing, Nov 18, then Nov 12, Nov 5, Oct 27.',
+        photos: 'Galleries present and fresh — newest 11.14 vs FVSU, MBBALL, 242 photos, labelled Nov 21.',
+        social: 'Populated Social Media section with IG and FB filters, 4 posts visible, e.g. Coming to tonight\'s game or any future home Mocs games? Get your online tickets now…',
+      },
+    pillars: {
+        tickets: 'Blue Tickets button in the header (to fsc.universitytickets.com), plus a NEW Digital Ticketing video, Nov 18.',
+        sportHub: 'Story hero (Mocs fall to UAH in NCAA First Round, volleyball) with no streaming provider named; Gameday is an internal page and the only SSC link is in the footer.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The blue header Tickets button plus fresh Featured Videos (Nov 18) and fresh galleries (Nov 14, 242 photos).',
+  },
+  // Lynn Fighting Knights — id 698 (homepage capture only, Nov 20, 2026)
+  698: {
+    schoolId: 698,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No dedicated video section on the homepage — only per-event Live video schedule links.',
+        photos: 'No gallery section on the homepage — menu-only Athletic Photos (Galleries) plus PHOTO GALLERY buttons on featured stories.',
+        social: 'Populated Content Stream, Instagram only, @lynn_knights, 6 posts visible with LOAD MORE +.',
+      },
+    pillars: {
+        tickets: 'Tickets are absent — no Tickets header button, menu item, or schedule ticket link on the homepage.',
+        sportHub: 'Story hero (swimming records at House of Champions) with Lynn Sports Network (Fan Central) linking to Sunshine State Conference TV and schedule Live video links to sunshinestateconference.tv.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The Instagram-only @lynn_knights content stream.',
+  },
+  // Nova Southeastern Sharks — id 699 (homepage capture only, Nov 20, 2026)
+  699: {
+    schoolId: 699,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'Video present but stale — Content Stream videos are all 2019-2020, e.g. The 2019-20 Nova Southeastern Sharks and the 2020 Sharky\'s Award Show.',
+        photos: 'No gallery section (0 hits for gallery/photos); only a facilities/national-champions photo slideshow.',
+        social: 'Footer FB, IG, Twitter, YouTube, LinkedIn plus a populated Content Stream #HUNGRYFORMORE with All/Instagram/YouTube/Facebook filters and repeated @nsusharks posts.',
+      },
+    pillars: {
+        tickets: 'Tickets in the top navigation (also in Additional Links / Fans menus).',
+        sportHub: 'Brand hero (rotating School Promo ad carousel — 62 SUNSHINE STATE CONFERENCE CHAMPIONSHIPS) with stories below in SHARKFEED; no streaming provider named, only Multimedia Watch / Live Stats in the menu.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The championship-count promo carousel (62 SUNSHINE STATE CONFERENCE CHAMPIONSHIPS).',
+  },
+  // Palm Beach Atlantic Sailfish — id 700 (homepage capture only, Nov 20, 2026)
+  700: {
+    schoolId: 700,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'VIDEOS section present, date not shown — lead iAttended is Coming to PBA Athletics.',
+        photos: 'SAILFISH GALLERIES present and fresh — Volleyball Senior Day, Nov 14, and Volleyball vs Eckerd, Nov 12.',
+        social: 'Header/footer IG, Twitter, FB (plus YouTube/RSS in menu) and a populated SAILFISH MEDIA Contentstream, e.g. Ready for regionals and First conference game, First conference win #FEARtheFISH.',
+      },
+    pillars: {
+        tickets: 'Tickets are absent — 0 hits for tickets/ticket anywhere on the homepage, including menus.',
+        sportHub: 'Story hero (men\'s basketball falls in SSC opener) with only Sailfish Sports Network in the Fish Fans menu and Quick Links; no ESPN+, FloCollege or SSC network named. A Hyatt Place partner banner sits above the hero.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: NIL Policy under Sailfish Resources (1 hit, in menu only).',
+      },
+    steal: 'The fresh SAILFISH GALLERIES (Nov 14, Nov 12) and the populated SAILFISH MEDIA stream.',
+  },
+  // Rollins Tars — id 701 (homepage capture only, Nov 20, 2026)
+  701: {
+    schoolId: 701,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'VIDEO CENTER present but stale — lead Rollins Hall of Fame 2025, March 28, then 2024 Tars Cup Challenge and Rollins Report from Feb 3 and Jan 19, 2023; no 2026 video shown.',
+        photos: 'No gallery section — 0 hits for gallery/photo.',
+        social: 'Header/footer FB, Twitter, IG, YouTube and a populated SOCIAL MEDIA Contentstream, e.g. 5-0 AND STILL ROLLING! The Tars stay undefeated with a 66-43 win over Florida Memorial!',
+      },
+    pillars: {
+        tickets: 'Tickets are absent — 0 hits for tickets/ticket anywhere on the homepage, including menus.',
+        sportHub: 'Story hero (Tars eclipse century mark over Blazers, men\'s basketball) with a header Watch Live link and schedule entries saying only Live video for …; no provider named.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent from the homepage and menus.',
+      },
+    steal: 'The populated SOCIAL MEDIA Contentstream.',
+  },
+  // Saint Leo Lions — id 702 (homepage capture only, Nov 20, 2026)
+  702: {
+    schoolId: 702,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No standalone video section; video is present only via the Contentstream YouTube filter and play buttons (2026 Softball National Championship Post Game Press Conference, 2025 Lions Legacy, 2024 Lions Legacy).',
+        photos: 'No photo gallery section on the homepage.',
+        social: 'Icons/links plus a populated LionsSocial Contentstream with IG / Videos / FB / Twitter filters and @saintleolions posts, including Welcome to Leo Land, with a Load More button; no dates shown on the posts.',
+      },
+    pillars: {
+        tickets: 'Menu-only — Tickets under Fan Central (also under Women\'s Acrobatics & Tumbling in the Sports menu); no header Tickets button.',
+        sportHub: 'Story-led hero (men\'s basketball falls in SSC opener at Eckerd; one slide in the 7-slide rotation is commercial: REGISTER NOW; LPAC Welcomes New Members) with Watch Live - SSC Digital Network in the Fan Central menu and Live video schedule links.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is menu-only: Name, Image, Likeness (NIL) Policy under Inside Athletics, not named in homepage body copy.',
+      },
+    steal: 'The LionsSocial Contentstream with IG / Videos / FB / Twitter filters.',
+  },
+  // Tampa Spartans — id 703 (homepage capture only, Nov 20, 2026)
+  703: {
+    schoolId: 703,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio/listen presence noted on the homepage.',
+        video: 'No dedicated video section; video is present as the full-screen silent hero background video, a header Video icon, and the YouTube post in the feed.',
+        photos: 'No photo gallery section; Photographs is Fan Zone menu-only.',
+        social: 'Header icons FB, IG, X, Video, YouTube and Composite Schedule, plus a populated feed (Powered by Curator.io) with 12 posts and a Load more button — 10 RSS Athletics News posts, 1 Twitter post and 1 YouTube post; every post shows 0 LIKES.',
+      },
+    pillars: {
+        tickets: 'Menu-only — TICKETS under Fan Zone; no header Tickets button.',
+        sportHub: 'Brand hero (full-screen silent background video, no headline, copy, date or CTA) with the story content below in the Athletics News carousel (lead: volleyball advances with win over Spring Hill); no streaming provider named, Watch Games is Fan Zone menu-only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is named prominently in the body: THE UNIVERSITY OF TAMPA SPARTAN EXCHANGE / YOUR NIL CONNECTION WITH STUDENT-ATHLETES / POWERED BY INFLUICER banner with a QR code above the main nav.',
+      },
+    steal: 'The Spartan Exchange NIL banner with a QR code above the main nav — the only prominent NIL placement in the Sunshine State.',
+  },
+  // Arkansas–Fort Smith Lions — id 704 (homepage capture only, Nov 20, 2026)
+  704: {
+    schoolId: 704,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No dedicated video section; the hero is a video-led coaches show ("Lion\'s Den Basketball Coaches Show - 11/17") with a Play Video button, plus scoreboard "Live video" links.',
+        photos: 'An unlabeled photo rotator (described as "photo galleries") sits between Stories and the social feeds; no title or date shown.',
+        social: 'Footer icons for Facebook, Twitter, Instagram and YouTube; populated "INSTAGRAM POSTS" and "FACEBOOK FEED" with Nov 20 posts ("#RunToTheRoar"); "LATEST TWEETS" heading with no posts visible.',
+      },
+    pillars: {
+        tickets: 'Tickets only via the Fan Zone menu ("TICKETS / UAFS Box Office") and a schedule link for WBB vs Midwestern State, Nov 21, 2 P.M.; no header Tickets button.',
+        sportHub: 'No streaming provider named — only generic "Live Webcast" and "Live video" links; the scoreboard opponent is truncated ("at Midwestern State Universit…") and labelled "Midwestern State University Texas".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL appears only as a "Name, Image and Likeness Policy" link under Recruits, not in homepage body copy.',
+      },
+    steal: 'The video-led coaches-show hero ("Lion\'s Den Basketball Coaches Show - 11/17") and the populated Instagram/Facebook feeds with Nov 20 posts and "#RunToTheRoar".',
+  },
+  // Northeastern State RiverHawks — id 705 (homepage capture only, Nov 20, 2026)
+  705: {
+    schoolId: 705,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'NSU Radio and Lakes Country 102.1 FM listed in the LIVE menu.',
+        video: 'No video section — the word "video" does not appear in homepage text.',
+        photos: 'Counted "Photo Galleries" — e.g. Men\'s Basketball vs Arkansas Tech (46), Football vs West Alabama (112), Women\'s Basketball vs Okla Baptist (29); no dates printed.',
+        social: 'No social feed and no social icons in the body or footer; Facebook/X/Instagram links appear only inside the TEAMS dropdown, per sport.',
+      },
+    pillars: {
+        tickets: 'Header "Tickets" button in the top bar (also in Quick Links), beside Calendar and Donate; the hero itself is a bowl-ticket promo ("Tickets Now on Sale for the 2026 First Americans Bowl").',
+        sportHub: '"The MIAA Network" named in the Quick Links bar, LIVE menu, and a "Watch The RiverHawks (Basketball)" banner.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is in the body — a Slideshow A panel for Influxer/Athletes Thread co-branded NIL gear ("Support Northeastern State Student-Athletes with co-branded NIL gear", "Support Now") plus INFLUXER and ATHLETE\'S THREAD NIL STORE shop links.',
+      },
+    steal: 'The Slideshow A NIL-gear panel with Influxer/Athletes Thread shop links, and "The MIAA Network" banner ("Watch The RiverHawks (Basketball)") with a LIVE menu including NSU Radio.',
+  },
+  // Salem Tigers — id 706 (homepage capture only, Nov 20, 2026)
+  706: {
+    schoolId: 706,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No audio noted on the homepage.',
+        video: 'No dedicated video section.',
+        photos: 'No galleries — only Top Stories images.',
+        social: 'Populated "Tigers Social" content stream with Facebook/Instagram/Twitter filters and "Load More"; four Facebook cards visible, including Nov 20 finals; menu also lists Facebook, Twitter, Instagram, YouTube.',
+      },
+    pillars: {
+        tickets: 'Tickets absent — no ticket button, menu item, or schedule ticket link; Fan Zone offers Shop, facilities, and lodging only.',
+        sportHub: 'Streaming named in Fan Zone > Multimedia — USCAA Network, MEC TV, WWPA TV; no ESPN+ or FloCollege. A "Salem Tigers Gameday" countdown to Men\'s Water Polo vs McKendree, Nov 21, 10 AM, sits below the hero.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent — no "NIL" anywhere on the homepage text or menus.',
+      },
+    steal: 'The "Salem Tigers Gameday" countdown to the next event (Men\'s Water Polo vs McKendree, Nov 21, 10 AM) and the populated "Tigers Social" stream with FB/IG/Twitter filters.',
+  },
+  // UPR Bayamón — id 707 (homepage capture only, Nov 20, 2026)
+  707: {
+    schoolId: 707,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No athletics homepage — a static Spanish-language department page; no audio, schedule, news, results, or scores.',
+        video: 'No dedicated video section; a single undated YouTube embed titled "Departamento Atlético" is the only video.',
+        photos: 'No galleries.',
+        social: 'No social icons, links, or feed — only the YouTube embed ("Watch on YouTube").',
+      },
+    pillars: {
+        tickets: 'No athletics homepage and no ticketing — no boletos/entradas for events.',
+        sportHub: 'No athletics homepage — no schedule, news, results, scores, streaming, or galleries; a static department page with accordion links (Información General, Propósitos, Deportes, Manuales).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent — a text search for "nil" hit only the street name "Minillas" in the address.',
+      },
+    steal: 'The lead YouTube embed titled "Departamento Atlético" introducing the department in its own words.',
+  },
+  // UPR Mayagüez — id 708 (homepage capture only, Nov 20, 2026)
+  708: {
+    schoolId: 708,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No athletics homepage — a Spanish-language department page; no audio, schedule, news, or results beyond a weekly-calendar image.',
+        video: 'No dedicated video section.',
+        photos: 'Galleries present but stale — "Conferencia Prensa Festival Deportivo" photos with filenames dated 2024-04-12.',
+        social: 'Icons/links only, no feed — header icons for Facebook, X, and YouTube, plus Contact-section links to Instagram (instagram.com/actividadesatleticasuprm) and Facebook (facebook.com/gocolegio).',
+      },
+    pillars: {
+        tickets: 'No athletics homepage and no event ticketing — no boletos/entradas (the wider-site "Boletos de Alimentos" meal tickets are not on this page and are not event ticketing).',
+        sportHub: 'No athletics homepage — no schedule, news, results, or streaming; fresh items are a "Calendario Semanal 16 AL 20 DE NOVIEMBRE" calendar image and the "Intramural Carrera del Pavo 2026" event listing.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent.',
+      },
+    steal: 'The current-week "Calendario Semanal 16 AL 20 DE NOVIEMBRE" calendar and the "Intramural Carrera del Pavo 2026" listing with date, time, and prize ("Pavos para los ganadores de cada categoría").',
+  },
+  // UPR Río Piedras — id 709 (homepage capture only, Nov 20, 2026)
+  709: {
+    schoolId: 709,
+    audited: CAPTURE_ONLY_DATE,
+    media: {
+        audio: 'No athletics homepage — a Spanish-language department page; no audio, schedule, news, or results.',
+        video: 'No dedicated video section.',
+        photos: 'No galleries — only the shared Decanato rotating slider images.',
+        social: 'No Facebook/Instagram/YouTube/Twitter links or feed on the athletics page.',
+      },
+    pillars: {
+        tickets: 'No athletics homepage and no ticketing.',
+        sportHub: 'No athletics homepage — no schedule, news, results, or streaming; a static official-sports list and icon tiles (Documentos y Formularios, Tryouts, Directorio, Servicios, Recursos NCAA para Estudiantes Atletas, Recursos LAI).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent.',
+      },
+    steal: 'The athletics page is reachable only via the misspelled "desarollo-estudiantil" slug while the correctly spelled URL 404s — the clearest single fix in the group.',
+  },
 }
 
 export function getLiveNotes(schoolId) {
