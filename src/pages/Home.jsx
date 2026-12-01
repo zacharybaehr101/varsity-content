@@ -1,10 +1,22 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { schools } from '../data/schools'
+import { leagues } from '../data/leagues'
 import SchoolCard from '../components/SchoolCard'
+import LeagueCard from '../components/LeagueCard'
 import styles from './Home.module.css'
 
 const FEATURED = schools.slice(0, 3)
+
+// Featured captured leagues — strong, distinct steals across the four
+// groups: the NFL (gameday-live), Premier League (fan vote),
+// PPA Tour (countdown + tickets), Big Ten (conference model).
+const FEATURED_LEAGUE_NAMES = ['NFL', 'Premier League', 'PPA Tour', 'Big Ten']
+const FEATURED_LEAGUES = FEATURED_LEAGUE_NAMES.map(
+  (name) => leagues.find((l) => l.name === name)
+).filter(Boolean)
+
+const LEAGUE_CAPTURED_COUNT = leagues.filter((l) => l.status === 'captured').length
 
 // Fully audited schools only — capture-only records (ASUN proof) are listed
 // in the index but are not audits yet, so they don't count here.
@@ -119,6 +131,28 @@ export default function Home() {
           </div>
           <div className={styles.moreCta}>
             <Link to="/index" className={styles.moreBtn}>Browse All Schools</Link>
+          </div>
+        </section>
+
+        {/* LEAGUES & CONFERENCES */}
+        <section className={styles.section}>
+          <div className={styles.sectionHead}>
+            <div className={styles.eyebrow}>Leagues &amp; Conferences</div>
+            <h2 className={styles.h2}>From the Leagues</h2>
+            <Link to="/leagues" className={styles.sectionLink}>See all {leagues.length} leagues →</Link>
+          </div>
+          <p className={styles.leaguesIntro}>
+            The same audit method, applied to the homepages of pro leagues, international
+            bodies, emerging sports, and college conferences — {LEAGUE_CAPTURED_COUNT} captured
+            so far, every finding a stealable idea.
+          </p>
+          <div className={styles.leagueList}>
+            {FEATURED_LEAGUES.map((league) => (
+              <LeagueCard key={league.id} league={league} compact />
+            ))}
+          </div>
+          <div className={styles.moreCta}>
+            <Link to="/leagues" className={styles.moreBtn}>Browse All Leagues</Link>
           </div>
         </section>
 

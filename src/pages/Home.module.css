@@ -275,6 +275,22 @@
   align-items: stretch;
 }
 
+/* LEAGUE LIST — featured leagues: 4 across, not stacked */
+.leagueList {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  align-items: stretch;
+}
+
+.leaguesIntro {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #444;
+  max-width: 860px;
+  margin: -12px 0 24px;
+}
+
 .moreCta {
   display: flex;
   justify-content: center;
@@ -368,6 +384,7 @@
   .heroTitle { font-size: 56px; }
   .aboutGrid { grid-template-columns: 1fr; }
   .cardList { grid-template-columns: 1fr; }
+  .leagueList { grid-template-columns: 1fr; }
   .stat { padding: 14px 20px; }
   .statsBar { flex-wrap: wrap; }
 }
