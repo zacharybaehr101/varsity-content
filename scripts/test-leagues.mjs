@@ -4,11 +4,13 @@
 // (175 leagues: US pro 19, International & individual 26, Emerging 8,
 // College 122 — associations 2, D-I 32, D-II 24, D-III 44, NAIA 20).
 // Captured-league evidence: varsity-leagues-wave1/2/3/4-sweep-2026-11-30.md
-// (39 captured + USL Championship blocked, captures dated 2026-11-30).
+// and varsity-leagues-wave5/6/7-sweep-2026-12-01.md
+// (39 captured + USL Championship blocked, captures dated 2026-11-30;
+// 30 more captured in waves 5–7, captures dated 2026-12-01).
 //
 // Rules enforced here:
 // - 175 records, ids 1–175 contiguous, groups/subgroups sum to 175.
-// - Captured 39 + blocked 1 + coming 135.
+// - Captured 69 + blocked 1 + coming 105.
 // - No duplicate (name, subgroup) pairs. ("Independent" is legitimately
 //   the index's literal name for both the D-II and the D-III independent
 //   entries, so uniqueness is on the pair, not the bare name.)
@@ -58,9 +60,9 @@ check('College NAIA', bySubgroup('NAIA'), 20)
 
 // --- Statuses ---------------------------------------------------------------
 const byStatus = (s) => leagues.filter((l) => l.status === s).length
-check('captured leagues', byStatus('captured'), 39)
+check('captured leagues', byStatus('captured'), 69)
 check('blocked leagues', byStatus('blocked'), 1)
-check('coming leagues', byStatus('coming'), 135)
+check('coming leagues', byStatus('coming'), 105)
 
 // --- Uniqueness -------------------------------------------------------------
 const pairs = leagues.map((l) => `${l.name}::${l.subgroup || ''}`)
@@ -80,14 +82,19 @@ check(
   true,
 )
 check(
-  'every captured record has captureDate 2026-11-30 and a wave 1–4',
-  captured.every((l) => l.captureDate === '2026-11-30' && l.wave >= 1 && l.wave <= 4),
+  'every captured record has captureDate 2026-11-30 (waves 1–4) or 2026-12-01 (waves 5–7) and a wave 1–7',
+  captured.every(
+    (l) =>
+      (l.wave <= 4 ? l.captureDate === '2026-11-30' : l.captureDate === '2026-12-01') &&
+      l.wave >= 1 &&
+      l.wave <= 7,
+  ),
   true,
 )
 check(
-  'captured waves are 10 / 10 / 10 / 9',
-  JSON.stringify([1, 2, 3, 4].map((w) => captured.filter((l) => l.wave === w).length)),
-  JSON.stringify([10, 10, 10, 9]),
+  'captured waves are 10 / 10 / 10 / 9 / 10 / 10 / 10',
+  JSON.stringify([1, 2, 3, 4, 5, 6, 7].map((w) => captured.filter((l) => l.wave === w).length)),
+  JSON.stringify([10, 10, 10, 9, 10, 10, 10]),
 )
 check(
   'every captured record has 3–5 steals, all with allowed tags',
