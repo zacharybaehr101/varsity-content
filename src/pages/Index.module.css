@@ -48,6 +48,24 @@
   box-shadow: 0 4px 24px rgba(0,0,0,0.06);
 }
 
+/* LEAGUES CROSS-LINK */
+.leagueLink {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 16px;
+  color: var(--muted);
+  padding: 4px 0 16px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.leagueLink a {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--brand);
+}
+
+.leagueLink a:hover { text-decoration: underline; }
+
 /* TOOLBAR */
 .toolbar {
   padding: 20px 0;
