@@ -2,8 +2,9 @@
 // Source of truth for names/grouping: varsity-league-index-2026-11-30.md.
 // Captured-league evidence: varsity-leagues-wave1/2/3/4-sweep-2026-11-30.md
 // and varsity-leagues-wave5/6/7-sweep-2026-12-01.md (captures dated
-// 2026-11-30 and 2026-12-01). 69 captured, 1 blocked (USL Championship),
-// 105 capture-coming. Coming leagues carry name + group/subgroup ONLY —
+// 2026-11-30 and 2026-12-01), plus varsity-leagues-wave8/9/10-sweep-
+// 2026-12-01.md (captures dated 2026-12-01). 99 captured, 1 blocked
+// (USL Championship), 75 capture-coming. Coming leagues carry name + group/subgroup ONLY —
 // no domain, hero or findings are invented for an uncaptured league.
 // Steals are { tag, text } where tag is one of story / promotion / video /
 // social / feature / commercial, as tagged in the sweep files.
@@ -2117,14 +2118,74 @@ export const leagues = [
     "name": "ASUN",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 8,
+    "domain": "asunsports.org",
+    "heroVerdict": "story-led",
+    "tickets": "weak — no nav item, no hero, no pricing; only a small \"Buy tickets\" inside each upcoming game's \"...\" menu",
+    "streaming": "header logos Unisun Sports + ESPN+; live video per game via the schedule widget \"...\" menu",
+    "shop": "absent — no shop anywhere",
+    "fantasy": "absent",
+    "social": "embedded mid-page \"ASUN SOCIAL @asunsports\" wall (Instagram/Facebook/X, Nov. 26–30); no header/footer icon row",
+    "heroCopy": "Dolphins, Eagles Sweep Weekly Basketball Awards",
+    "cms": "SIDEARM",
+    "breakage": "Videos stale (May 2025 baseball); social feed duplicates one post; Facebook handle renders as raw URL; guessed standalone URLs 404 to sorry.ashx",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Run a weekly-awards franchise as the hero engine — three of six hero slides are \"Players/Awards of the Week\" stories, so the homepage always has fresh, repeatable, school-agnostic lead content."
+      },
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a multi-sport rotating story carousel with prev/next arrows and a \"MORE HEADLINES\" escape to the full archive."
+      },
+      {
+        "tag": "story",
+        "text": "Pair each hero story with a thumbnail rail of the next two stories so the hero never shows a single story."
+      },
+      {
+        "tag": "promotion",
+        "text": "Put the next-games widget directly under the hero with an Upcoming/Results toggle and a sport filter, so \"what's next\" and \"what just happened\" share one block."
+      }
+    ]
   },
   {
     "id": 57,
     "name": "America East",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 8,
+    "domain": "americaeast.com",
+    "heroVerdict": "story-led",
+    "tickets": "absent — zero ticket CTA anywhere",
+    "streaming": "ESPN+ header lockup (America East catalog) + AmericaEast.TV",
+    "shop": "\"Official Store (Coming Soon)\" links back to the homepage itself",
+    "fantasy": "absent",
+    "social": "header icons + full-bleed \"SOCIAL MEDIA\" photo carousel with no post content or links",
+    "heroCopy": "Men's #AEHoops Week 4: Five Teams Earn Wins",
+    "cms": "SIDEARM",
+    "breakage": "Feb. 28, 2027 track meet listed as \"Final\"; score-strip heading reads \"Scoreoard\"; schedule shows a 12:09 a.m. track time",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a weekly awards story over a big player photo instead of a marketing banner."
+      },
+      {
+        "tag": "story",
+        "text": "Run parallel men's/women's weekly award stories (\"Week 4\") as a repeatable content franchise."
+      },
+      {
+        "tag": "story",
+        "text": "Syndicate member-school stories in an \"Around the League\" right rail with school logos and dates."
+      },
+      {
+        "tag": "story",
+        "text": "Publish a \"This Week in"
+      }
+    ]
   },
   {
     "id": 58,
@@ -2336,14 +2397,74 @@ export const leagues = [
     "name": "Big Sky",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 8,
+    "domain": "bigskyconf.com",
+    "heroVerdict": "story-led",
+    "tickets": "light — small \"Buy tickets\" links on 3 of 11 upcoming games + Boise Tickets Ticketmaster tile",
+    "streaming": "ESPN+ per game (\"TV: ESPN+\" on schedule rows; \"Watch\" pill to plus.espn.com)",
+    "shop": "absent — closest is the INFLCR NIL promo and a StarchMadness tile",
+    "fantasy": "absent",
+    "social": "floating right-edge rail + mid-page \"FOLLOW US ON SOCIAL MEDIA\" block, no feed",
+    "heroCopy": "Men's Basketball Weekly Preview | Big Sky Play Begins - Dec. 1",
+    "cms": "SIDEARM",
+    "breakage": "Hero carousel desyncs (3rd-dot click leaves slide 2 showing); full calendar has zero ticket links while the homepage widget has three",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a 5-slide auto-rotating carousel of same-day stories, each dated on the tile (Dec. 1 stories led on Dec. 1)."
+      },
+      {
+        "tag": "story",
+        "text": "Put the same three \"Weekly Preview | Play Begins\" stories across men's basketball, women's basketball, and football on the same day so every sport gets a season-start moment."
+      },
+      {
+        "tag": "story",
+        "text": "Run a \"Top Stories\" rail of 4 dated stories with a single \"MORE STORIES\" link to a filterable archive instead of a long headline list."
+      },
+      {
+        "tag": "promotion",
+        "text": "Give standings the prime right-rail slot beside the hero, above the fold, with a \"SEE FULL STANDINGS\" escape hatch."
+      }
+    ]
   },
   {
     "id": 64,
     "name": "Big South",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 8,
+    "domain": "bigsouthsports.com",
+    "heroVerdict": "story-led",
+    "tickets": "absent — no ticket CTA, price or promo; only Soldout.com/Vivenu sponsor presence",
+    "streaming": "nav \"WATCH\" is a direct external link to espn.com/watch; on-site brand \"Big South Network\"",
+    "shop": "absent — only 2008/2010 store-launch stories in search",
+    "fantasy": "absent",
+    "social": "floating right-edge rail on every page + footer icons; \"Instagram\" and \"Facebook\" headings with no content under either",
+    "heroCopy": "Longwood's Brando Bedolla Named Top Drawer Soccer National Player of the Year Finalist",
+    "cms": "SIDEARM",
+    "breakage": "\"Members Feed\" entirely empty (all 9 tiles \"There is currently no headline available.\"); /scoreboard body blank; standings default to a finished season",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the hero with a named star + a national honour (\"Longwood's Brando Bedolla Named Top Drawer Soccer National Player of the Year Finalist\") — star-first hero copy."
+      },
+      {
+        "tag": "story",
+        "text": "Run an 8-slide auto-rotating \"Top Stories\" hero mixing championships and weekly awards, with Pause/prev/next controls."
+      },
+      {
+        "tag": "story",
+        "text": "Make weekly awards a hero device (\"Big South Women's Basketball Players of the Week - Nov. 30\")."
+      },
+      {
+        "tag": "story",
+        "text": "Brand a long-running student-athlete feature series (\"FACES of the Big South\") with the line \"spotlights … student-athletes who make a difference in their campus communities, hometowns, and beyond.\""
+      }
+    ]
   },
   {
     "id": 65,
@@ -2387,14 +2508,74 @@ export const leagues = [
     "name": "Big West",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 8,
+    "domain": "bigwest.org",
+    "heroVerdict": "story-led",
+    "tickets": "nav-only — TICKETS nav item → Championship Tickets grid; no pricing or promo",
+    "streaming": "\"BIG WEST ON ESPN+\" permanent lockup in the top nav",
+    "shop": "external Shopify store bigwestshop.org (champion tees $40, event tees $35, hats $30, pullover $45)",
+    "fantasy": "absent",
+    "social": "\"FOLLOW THE BIG WEST\" icon row (Facebook, X, Instagram, YouTube, LinkedIn, TikTok) + WePlayed #MOMENTS clip feed",
+    "heroCopy": "GRACIE GALLEGOS OF UC IRVINE SNAGS FIRST CAREER BIG WEST WOMEN'S BASKETBALL PLAYER OF THE WEEK AWARD",
+    "cms": "SIDEARM",
+    "breakage": "Standings widget defaults to 2026 baseball; Championship Tickets page still lists 2026 events as \"ON SALE NOW\" after their dates; slow first paint on a black logo loader",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a rotating Player of the Week hero — name the athlete, school, and award in the headline itself (\"GRACIE GALLEGOS OF UC IRVINE SNAGS FIRST CAREER BIG WEST WOMEN'S BASKETBALL PLAYER OF THE WEEK AWARD\")."
+      },
+      {
+        "tag": "story",
+        "text": "Give the commissioner a named weekly column franchise (\"The Bold Type, with Commissioner Dan Butterly\") and put it in the hero rotation."
+      },
+      {
+        "tag": "story",
+        "text": "Run an \"Around the League\" strip with exactly one headline per member school, so every school gets homepage real estate every day."
+      },
+      {
+        "tag": "story",
+        "text": "Publish a weekly awards franchise with a \"See Past Recipients\" archive, and repeat the same award story in the hero and in a dedicated awards block."
+      }
+    ]
   },
   {
     "id": 67,
     "name": "Coastal Athletic Association",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 8,
+    "domain": "caasports.com",
+    "heroVerdict": "score-led",
+    "tickets": "absent — none anywhere, including the Championships page",
+    "streaming": "header-right \"WATCH ON FLOCOLLEGE\" lockup; \"Watch\" appears nowhere else",
+    "shop": "dead — only route is caa.event1teamstore.com (DNS failure)",
+    "fantasy": "absent",
+    "social": "no X/Instagram/Facebook icons or feeds; Social section is 3 embedded YouTube videos + a Social Media Directory link",
+    "heroCopy": "#CAAHoops MBB Notebook – Dec. 1, 2026",
+    "cms": "SIDEARM",
+    "breakage": "No hero at all; schedule carousel shows an empty white card slot; strip cards show no date/time; social feed surfaced Nov. 22, 2025 videos on one load",
+    "steals": [
+      {
+        "tag": "feature",
+        "text": "Lead the homepage with a live score/schedule strip instead of a hero — results first, no brand banner needed."
+      },
+      {
+        "tag": "feature",
+        "text": "Make each score card expandable (\"+\" toggle) to reveal boxscore/media links without leaving the page."
+      },
+      {
+        "tag": "feature",
+        "text": "Put school + sport filters directly on the homepage score strip (All Schools / All Sports dropdowns)."
+      },
+      {
+        "tag": "feature",
+        "text": "Pair News (2/3 width) with a live standings table (1/3) in the same viewport so scores and stories share attention."
+      }
+    ]
   },
   {
     "id": 68,
@@ -2517,10 +2698,40 @@ export const leagues = [
   },
   {
     "id": 71,
-    "name": "MAAC",
+    "name": "Metro Conference",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 8,
+    "domain": "themetro.org",
+    "heroVerdict": "story-led",
+    "tickets": "nav-only — header \"Tickets\" text link → \"Championship Tickets\" article reading \"ON SALE SOON\"",
+    "streaming": "named only as \"Watch\" in the header, linking to the ESPN watch catalog (still carrying the \"maac\" category slug)",
+    "shop": "external Merchmake store themetromerch.merchmake.com (championship merch $24.99–$54.99)",
+    "fantasy": "absent",
+    "social": "Instagram section, 2 tiles + \"Load More\"",
+    "heroCopy": "Metro Conference announces men's and women's basketball weekly awards - Nov. 30",
+    "cms": "SIDEARM",
+    "breakage": "MAAC has rebranded as the Metro Conference — maacsports.com redirects to themetro.org, no MAAC name/logo left; ESPN catalog still uses category=maac; footer typo \"niagra\", partner alt \"NCCA\"; \"Promo A\" slider is an empty white band",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a 3-card Latest News block instead of a hero carousel — fresh, dated stories do the hero's job."
+      },
+      {
+        "tag": "story",
+        "text": "Put the league's identity line as a full-width red bar — \"OFFICIAL HOME OF THE METRO CONFERENCE\" — above the news, not inside a logo lockup."
+      },
+      {
+        "tag": "promotion",
+        "text": "Run a \"Quick Links\" bar as a second nav (Live Scoreboard, Live Stats, Composite Schedule, Broadcast Schedule, Social Media, Championship Tickets) so utility journeys never depend on the main menu."
+      },
+      {
+        "tag": "feature",
+        "text": "Build one Events & Results widget with Upcoming / Results tabs and per-game Watch Live / Live Stats / Box Score links, instead of separate schedule and score pages."
+      }
+    ]
   },
   {
     "id": 72,
@@ -2568,7 +2779,37 @@ export const leagues = [
     "name": "MEAC",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 8,
+    "domain": "meacsports.com",
+    "heroVerdict": "commercial",
+    "tickets": "absent on homepage — only per-game \"Tickets\" links on the scoreboard",
+    "streaming": "\"MEAC NETWORK\" in nav → watch.meacsports.com (external subdomain)",
+    "shop": "absent — only incidental \"shop\" search matches (\"Barbershop\", \"workshop\")",
+    "fantasy": "absent",
+    "social": "no header/footer icons; \"MEAC SOCIAL\" section is a heading + \"All\" filter with an empty white feed body",
+    "heroCopy": "SUPPORT THE FUTURE. / GIVE TODAY. / #GIVINGTUESDAY / SUPPORT THE MEAC FOUNDATION.",
+    "cms": "SIDEARM",
+    "breakage": "MEAC SOCIAL feed empty; Championships block is a heading + link with no cards; ATHLETE AWARDS 7 months stale; newest video Aug. 7; Foundation hero video unplayable (\"Unable to play media.\")",
+    "steals": [
+      {
+        "tag": "commercial",
+        "text": "Lead the homepage hero with a dated giving moment (\"GIVE TODAY. / #GIVINGTUESDAY\") instead of a game — donation as the first story."
+      },
+      {
+        "tag": "story",
+        "text": "Run a 4-slide hero carousel mixing one commercial slide with weekly-honors, ranking and women's-basketball stories."
+      },
+      {
+        "tag": "feature",
+        "text": "Put an 8-school logo strip at the very top, each logo opening that school's athletics site, school site and Instagram/Facebook/Twitter."
+      },
+      {
+        "tag": "feature",
+        "text": "Put a live score strip above the hero, not below it, with finals and tonight's tip-offs side by side."
+      }
+    ]
   },
   {
     "id": 74,
@@ -2657,14 +2898,74 @@ export const leagues = [
     "name": "Northeast",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 8,
+    "domain": "necsports.com",
+    "heroVerdict": "story-led",
+    "tickets": "absent — zero ticket CTA, pricing, promo or \"Tickets\" nav item anywhere on the site",
+    "streaming": "no \"Watch\" label; nav \"NEC FRONT ROW DIGITAL NETWORK\" → necfrontrow.com",
+    "shop": "broken — header cart icon → shopnortheastconference.com, whose certificate fails (\"Your connection is not private\")",
+    "fantasy": "absent",
+    "social": "five icon links in the header top bar (Facebook, X, Instagram, YouTube, Flickr), repeated on every pillar page; no embedded feed",
+    "heroCopy": "NEC Men's Basketball Weekly Release (11/30)",
+    "cms": "SIDEARM",
+    "breakage": "\"Athlete Quote\" section is a heading with nothing under it; Weekly Awards duplicates Jill Dingler in two categories with the same photo; shop certificate failure; SCHEDULES mega-menu stayed expanded after reload",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a dated weekly-awards rotator (\"NEC Men's Basketball Weekly Release (11/30)\") instead of a brand hero — freshness is the hero."
+      },
+      {
+        "tag": "story",
+        "text": "Run a second homepage tab for awards (\"WEEKLY AWARDS\" beside \"TOP STORIES\") so honors get their own front-door slot without a new page."
+      },
+      {
+        "tag": "story",
+        "text": "Name weekly awards after a sponsor (\"NEC WEEKLY AWARDS PRESENTED BY INFLUXER\") — sell the franchise, not a banner."
+      },
+      {
+        "tag": "story",
+        "text": "Keep a plain, filterable Story Archives table (Posted / Headline / Category, seasons back to 1997) as the news pillar — cheap, deep, and search-friendly."
+      }
+    ]
   },
   {
     "id": 77,
     "name": "Ohio Valley",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 8,
+    "domain": "ovcsports.com",
+    "heroVerdict": "score-led",
+    "tickets": "light — per-game \"Tickets\" links to the school's tickets site + a rotating FCS championship ad",
+    "streaming": "named only \"ESPN+\" — white \"ESPN+\" button in the header + \"The OVC on ESPN+\" in Quick Links",
+    "shop": "absent — searches for \"Shop\", \"Fantasy\", \"Membership\" return nothing",
+    "fantasy": "absent",
+    "social": "4 icons in the maroon nav + \"Follow Us:\" footer; no social wall",
+    "heroCopy": "OVC Women's Basketball Report - December 1",
+    "cms": "SIDEARM",
+    "breakage": "Site search returns 0 results for \"Championships\"; score-strip labels garbled (\"Houston Christian Men's Basketball versus Houston Christian\"); Newsletter and Countdown regions render as headings only",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Put the live score strip above the nav, not below the hero, so scores are the first thing a returning fan sees."
+      },
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a full-bleed, image-first news triptych whose headline sits below the image — let the photo do the selling."
+      },
+      {
+        "tag": "story",
+        "text": "Publish same-day \"Report — [date]\" roundups plus dated \"Recap — [date]\" stories, timestamped in relative time (\"an hour ago\", \"6 hours ago\")."
+      },
+      {
+        "tag": "story",
+        "text": "Run a \"Players of the Week\" story in every sport on the same day, with a shared triptych image, to manufacture a weekly star moment."
+      }
+    ]
   },
   {
     "id": 78,
@@ -2708,7 +3009,37 @@ export const leagues = [
     "name": "Patriot League",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 9,
+    "domain": "patriotleague.org",
+    "heroVerdict": "story-led",
+    "tickets": "absent — none anywhere; championships sell tickets per event",
+    "streaming": "ESPN+ (rotating \"WATCH PATRIOT LEAGUE ON ESPN+\" banner + TV column)",
+    "shop": "blocked — BSN Sideline shop behind a Cloudflare Turnstile loop that never clears",
+    "fantasy": "absent",
+    "social": "mid-page Instagram/Twitter/Facebook section — headings and follow tiles load, feed area renders blank",
+    "heroCopy": "PATRIOT LEAGUE WOMEN'S BASKETBALL PLAYERS OF THE WEEK ANNOUNCED (11.30.26)",
+    "cms": "SIDEARM",
+    "breakage": "BSN Sideline shop Cloudflare-blocked; social feed area blank; nav dropdown stays open and covers the hero tabs",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the hero with a weekly awards franchise — Players of the Week as the hero story, not a generic game photo."
+      },
+      {
+        "tag": "story",
+        "text": "Make the hero a three-tab panel (Headlines / Schedules-Results / Standings) so one hero slot serves news, scores and tables."
+      },
+      {
+        "tag": "story",
+        "text": "Run a dated weekly franchise headline format — \"PLAYERS OF THE WEEK ANNOUNCED (11.30.26)\" — refreshed every Monday."
+      },
+      {
+        "tag": "promotion",
+        "text": "Lead the schedule tab with Recent Results first, then Upcoming Events, so returning fans see outcomes before fixtures."
+      }
+    ]
   },
   {
     "id": 80,
@@ -2752,28 +3083,148 @@ export const leagues = [
     "name": "Southern",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 9,
+    "domain": "soconsports.com",
+    "heroVerdict": "star-led",
+    "tickets": "light — header Tickets pill → Vivenu event tiles with no prices as text",
+    "streaming": "named per game, almost always ESPN+; no Watch hub",
+    "shop": "external First Team Sports store soconstore.itemorder.com (champion tees flat $25, range $20–$42)",
+    "fantasy": "absent",
+    "social": "left-column \"SOCIAL ZONE\" embedded Instagram feed — the only homepage social anywhere",
+    "heroCopy": "SOCON WOMEN'S BASKETBALL PLAYER OF THE WEEK ANNOUNCED",
+    "cms": "SIDEARM",
+    "breakage": "Score-strip data errors (\"Charleston Southern Men's Basketball versus Charleston Southern\"); RECENT CHAMPIONS carousel still shows only spring 2026 champions; hero images render as blank blue/grey rectangles on first load",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a weekly player-of-the-week hero, not a score — a star's face, a \"PLAYER OF THE WEEK\" graphic, and a one-line award citation."
+      },
+      {
+        "tag": "promotion",
+        "text": "Sell the weekly award to a sponsor and put the sponsor's name inside the hero graphic and headline (\"presented by Ingles\") — the award becomes inventory, not just content."
+      },
+      {
+        "tag": "story",
+        "text": "Run an \"On This Date\" history card in the social column (e.g. \"NOVEMBER 29, 1980 — Ronnie Carr made the first three-pointer in college basketball history\") to fill dead days with evergreen heritage."
+      },
+      {
+        "tag": "social",
+        "text": "Give Instagram a named, left-rail \"Social Zone\" with a \"Load More\" button instead of footer icons — social becomes a content column, not a link farm."
+      }
+    ]
   },
   {
     "id": 82,
     "name": "Southland",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 9,
+    "domain": "southland.org",
+    "heroVerdict": "story-led",
+    "tickets": "absent — none anywhere; Vivenu only as a promo ad",
+    "streaming": "ESPN+ / YouTube / International Broadcasts per game",
+    "shop": "absent — none anywhere",
+    "fantasy": "absent",
+    "social": "right-rail \"Social Media\" module, 5 icons, no feed",
+    "heroCopy": "Southland Announces 2026 Football All-Conference and Superlative Awards",
+    "cms": "SIDEARM",
+    "breakage": "Lead story 7 days stale while the Dec. 1 Player of the Week story sits unfeatured in the archives; archives Sports filter contains a bogus \"Android\" option; scoreboard media-expand buttons inconsistent",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead with an awards story as the hero — \"Southland Announces 2026 Football All-Conference and Superlative Awards\" as a full-width photo-collage hero, not a press-release link."
+      },
+      {
+        "tag": "story",
+        "text": "Run a weekly-awards headline franchise (\"…Named SLC Men's Basketball Player of the Week\", \"Season's Final Weekly Football Awards\") to manufacture a fresh star story every week."
+      },
+      {
+        "tag": "story",
+        "text": "Use a \"Three Selections in FCS Playoffs For Second Straight Season\" style proof-point headline to turn a selection announcement into a brand story."
+      },
+      {
+        "tag": "promotion",
+        "text": "Put the scoreboard in a persistent left rail with Events/Results tabs and school + sport filters, so the next game is always one glance away."
+      }
+    ]
   },
   {
     "id": 83,
     "name": "SWAC",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 9,
+    "domain": "swac.org",
+    "heroVerdict": "story-led",
+    "tickets": "light — one per-event \"Buy tickets\" link + a Hall of Fame ticket story",
+    "streaming": "SWAC TV + ESPN + HBCU GO + SWAC Digital Network",
+    "shop": "outsourced entirely to Academy Sports HBCU category (318 items)",
+    "fantasy": "absent",
+    "social": "none on the homepage — no icons, links or feed anywhere; social lives only in the Fan Zone menu",
+    "heroCopy": "SWAC ANNOUNCES FOOTBALL POSTSEASON INDIVIDUAL AWARDS",
+    "cms": "SIDEARM",
+    "breakage": "First visit lands on a full-screen championship splash gate; composite schedule lists \"Nov 29 Alabama A&M vs Alabama A&M 41-109\"; empty \"Countdown\" heading with no countdown",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Run the homepage as a 5-slide story carousel with previous/next/Pause and a same-day lead story (Dec 1 awards) — fresh news as the hero."
+      },
+      {
+        "tag": "story",
+        "text": "Keep an older brand story (Sep 17 SWAC TV FAST launch) in the hero rotation to keep a strategic announcement visible for ~10 weeks."
+      },
+      {
+        "tag": "story",
+        "text": "Use award announcements as same-day hero content (All-SWAC 11.30, Individual Awards 12.01, back-to-back)."
+      },
+      {
+        "tag": "promotion",
+        "text": "Gate the whole site once with a championship splash (date, time, TV, venue, matchup, \"Continue to Home\") — every visit becomes a championship ad."
+      }
+    ]
   },
   {
     "id": 84,
     "name": "Summit League",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 9,
+    "domain": "thesummitleague.org",
+    "heroVerdict": "score-led",
+    "tickets": "priced — the wave's only priced tickets landing page, all-session from $134+ (top offer is the already-over 2026 Volleyball Championship)",
+    "streaming": "branded \"Summit League Network\", powered by Midco Sports Plus",
+    "shop": "absent — shop is a single 2022 merchandise story page",
+    "fantasy": "absent — Fan Rewards app (FanMaker, points for check-ins/trivia) is the closest offer",
+    "social": "header icons + a Social block that renders as an empty white rectangle",
+    "heroCopy": "Kansas City's Smith named #SummitMBB Peak Performer for week four",
+    "cms": "SIDEARM",
+    "breakage": "No hero at all — the page opens on a Schedule | Headlines | Standings dashboard; tickets page lives at a reused Jan. 24, 2023 swimming URL and calls the over event \"2027\"; typo \"LIke Us\"",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead with a three-column live dashboard (Schedule | Headlines | Standings) instead of a hero story — the score is the homepage."
+      },
+      {
+        "tag": "story",
+        "text": "Date-tabbed schedule widget (Nov 29–Dec 5) with Final / upcoming in one column, so yesterday and tomorrow sit together."
+      },
+      {
+        "tag": "story",
+        "text": "Weekly-notebook franchise naming: \"#SummitMBB Weekly Notes: Week 4 Edition\" / \"#SummitMSOC Weekly Notebook: NCAA Tournament R3 Edition\" — a repeatable, numbered weekly note per sport."
+      },
+      {
+        "tag": "story",
+        "text": "\"Peak Performer\" weekly award headline format (\"Kansas City's Smith named #SummitMBB Peak Performer for week four\") as the daily star vehicle."
+      }
+    ]
   },
   {
     "id": 85,
@@ -2821,7 +3272,37 @@ export const leagues = [
     "name": "United Athletic",
     "group": "college",
     "subgroup": "D-I",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 9,
+    "domain": "uacsports.com",
+    "heroVerdict": "no single hero",
+    "tickets": "absent — none anywhere; Vivenu only as a footer sponsor",
+    "streaming": "ESPN+ + Unisun Sports header logos (ESPN+ logo is a dead \"#\" link)",
+    "shop": "external Shopify-style store uacchampgear.com (championship tees $35, hoodies $45–$55, hat $30)",
+    "fantasy": "absent",
+    "social": "header-only X + Instagram icons beside the broadcast logos; no feed, follow count or share prompt",
+    "heroCopy": "UNITED ATHLETIC CONFERENCE ANNOUNCES 2027 FOOTBALL SCHEDULE",
+    "cms": "SIDEARM",
+    "breakage": "No hero at all — the \"Promo\" region under the header is empty; ESPN+ header logo links to \"#\"; stale WAC branding lingers (\"2026 #WACVegas WBB Championship\"); wacsports.com redirects to uacsports.com",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a dated, news-first lead story and a 4-story rail — fresh daily news (two items dated today) does the work a hero would do."
+      },
+      {
+        "tag": "story",
+        "text": "Publish a forward-looking schedule announcement as the lead story (\"2027 Football Schedule\" announced Dec 1) to make routine admin news feel like an event."
+      },
+      {
+        "tag": "story",
+        "text": "Run short weekly cadence franchises: weekly awards (Nov 30 basketball awards naming four schools) and dated MBB/WBB previews (\"NOV. 27 - DEC. 2\")."
+      },
+      {
+        "tag": "story",
+        "text": "Turn a playoff upset into the #3 homepage story (\"AUSTIN PEAY TAKES DOWN #13 ILLINOIS STATE IN 2026 FCS PLAYOFFS FIRST ROUND\") — ranking + upset in one headline."
+      }
+    ]
   },
   {
     "id": 87,
@@ -2865,98 +3346,518 @@ export const leagues = [
     "name": "California Collegiate (CCAA)",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 9,
+    "domain": "goccaa.org",
+    "heroVerdict": "story-led",
+    "tickets": "light — Fan Zone Ticketing → Vivenu championships shop with only two already-over events",
+    "streaming": "\"CCAA SPORTS STREAM HERE\" — FloCollege network, 1,200+ games, SIGN UP-heavy, no price on the landing",
+    "shop": "external Athletic Solutions store (tees $26.99, crewnecks $52.99–$58.99, premium $96.99)",
+    "fantasy": "absent",
+    "social": "header black-pill icon set (Facebook, X, Instagram, YouTube); no feed, follow counts or social section",
+    "heroCopy": "CAL POLY HUMBOLDT'S CHASE HENDERSON NAMED FLOCOLLEGE/CCAA PLAYER OF THE WEEK",
+    "cms": "SIDEARM",
+    "breakage": "Story date labels read \"Dec 1, 2025\" on stories the archives date 2026; Vivenu championships shop lists only two already-over events; first paint is a solid-blue splash with a blank white hero",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Rotating hero carousel that leads with a Player of the Week award story, not a score — hero as weekly honours vehicle."
+      },
+      {
+        "tag": "story",
+        "text": "Same-day awards cadence — 4 stories dated Dec 1, 2026 (Player of the Week, All-Region, Academic All-District) published the same day."
+      },
+      {
+        "tag": "story",
+        "text": "\"Athletes of the Week\" as a permanent homepage section with two cards (one men's, one women's sport)."
+      },
+      {
+        "tag": "story",
+        "text": "Story Archives with a \"What are you Looking for?\" search + Filter and 20-stories-per-page pagination."
+      }
+    ]
   },
   {
     "id": 89,
     "name": "Central Atlantic (CACC)",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 9,
+    "domain": "caccathletics.org",
+    "heroVerdict": "story-led",
+    "tickets": "absent — no ticket CTA, page, pricing or promo; only Hometown Ticketing/TicketSmarter sponsor logos",
+    "streaming": "named \"CACC Network\" — white pill button in the header; external Hudl TV site caccnetwork.com",
+    "shop": "external Athletic Solutions storefront (18 sport tiles, blank imagery, no prices above the fold)",
+    "fantasy": "absent",
+    "social": "header + footer icon sets (Instagram, Facebook, X, YouTube); no embedded feed, handle text or share buttons",
+    "heroCopy": "CACC Women's Basketball Weekly Awards - Nov. 30, 2026",
+    "cms": "SIDEARM",
+    "breakage": "\"Around The Conference\" has 8 links reading \"There is currently no headline available.\"; homepage vs Network times disagree (5:00 PM vs 3:45/4:45 pm EST); hero-area video reads \"Unable to play media.\"",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a weekly-awards hero that names and pictures the winners (Player / Rookie / Co-Defensive Player + Honor Roll) instead of a generic brand image."
+      },
+      {
+        "tag": "story",
+        "text": "Give the hero graphic a big in-image date stamp (\"NOVEMBER 30, 2026\") so freshness is visible without reading the caption."
+      },
+      {
+        "tag": "story",
+        "text": "Run the same awards story as three carousel slides (women's basketball, men's basketball, women's bowling) plus three thumbnails below the hero, so one newsroom asset fills the whole hero zone."
+      },
+      {
+        "tag": "story",
+        "text": "Use an \"Around The Conference\" right rail that aggregates member-school headlines with school logos, so the league homepage is fed by its members."
+      }
+    ]
   },
   {
     "id": 90,
     "name": "Central Intercollegiate (CIAA)",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 9,
+    "domain": "theciaa.com",
+    "heroVerdict": "story-led",
+    "tickets": "light — small icon links in event cards + per-championship Ticketmaster links",
+    "streaming": "main-nav \"WATCH\" — CIAA Sports Network (YouTube, Twitch.tv); watch destination theciaasn.com refuses HTTPS",
+    "shop": "closed — shoptheciaa.merchorders.com reads only \"Site Closed\"",
+    "fantasy": "absent",
+    "social": "top-bar icons (Facebook, X, Instagram, YouTube) + mid-page Social Zone with YouTube embeds (\"CIAA TV\", 2.6K subscribers); no X/Facebook/Instagram feed",
+    "heroCopy": "1912 — Honor the Legacy. Invest in the Future.",
+    "cms": "SIDEARM",
+    "breakage": "Empty \"Countdown\" heading with no countdown; championship carousel tiles render as blank white cards; shop \"Site Closed\"; watch destination insecure (refuses HTTPS)",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Rotating 8-slide hero mixing championship results, awards, weekly honors and a giving campaign, with a dated \"12.01.26\"-style dateline on each slide."
+      },
+      {
+        "tag": "commercial",
+        "text": "Make the first hero slide of the day a Giving Tuesday / anniversary fundraising ask (\"Honor the Legacy. Invest in the Future.\"), not a game story."
+      },
+      {
+        "tag": "story",
+        "text": "Pair the hero with a narrow NEWS rail of 5 truncated headlines + \"LOAD MORE\" instead of a second story grid."
+      },
+      {
+        "tag": "feature",
+        "text": "Put EVENTS / STANDINGS / RESULTS as one tab bar directly under the hero, so scores, standings and fixtures share one strip."
+      }
+    ]
   },
   {
     "id": 91,
     "name": "Conference Carolinas",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 9,
+    "domain": "conferencecarolinas.com",
+    "heroVerdict": "story-led",
+    "tickets": "broken — \"Online Ticketing\" page is an empty heading + broken-image icon (2020 URL); only live route is the sibling HomeTown Ticketing link",
+    "streaming": "named \"Conference Carolinas Digital Network\" (conferencecarolinasdn.com) + \"Video\" link per game on the Scoreboard",
+    "shop": "absent — none anywhere; only a 2015 store-launch story",
+    "fantasy": "absent",
+    "social": "right-rail \"Follow Us\" module, 4 icons, no feed",
+    "heroCopy": "Conference Carolinas Monday Weekly Award Winners",
+    "cms": "SIDEARM",
+    "breakage": "Championship Tickets page effectively empty (heading + broken-image icon); central Stories/hero area rendered blank for a time on first load (54 images pending)",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a dated weekly-awards roundup (\"Monday Weekly Award Winners\") instead of a generic hero — it refreshes itself every week and names players."
+      },
+      {
+        "tag": "story",
+        "text": "Run a \"Featured Athletes\" rail of Player / Defensive Player of the Week cards with headshot, school, and award label, and let one star legitimately take two cards."
+      },
+      {
+        "tag": "story",
+        "text": "Use all-caps, exclamatory playoff headlines (\"SURVIVE AND ADVANCE! Braves Through To Third Round…\") as the emotional peak of the story list."
+      },
+      {
+        "tag": "story",
+        "text": "Publish a short, dated weekly release per sport (\"Football Weekly Release - Week 13\") on a fixed weekday cadence."
+      }
+    ]
   },
   {
     "id": 92,
     "name": "East Coast",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 10,
+    "domain": "eccsports.org",
+    "heroVerdict": "story-led",
+    "tickets": "absent — the word \"Tickets\" does not appear on the homepage",
+    "streaming": "no \"Watch\" button on the homepage; FloCollege is the streaming partner",
+    "shop": "external Athletic Solutions store (eccsports.athsolutions.shop) — homepage shows zero products or prices",
+    "fantasy": "absent",
+    "social": "\"Social Media\" section is an empty white box",
+    "heroCopy": "ECC SAAC Announces Conference-Wide Fall Drive Initiative from Nov. 30-Dec. 6",
+    "cms": "SIDEARM",
+    "breakage": "\"Social Media\" feed loads empty; shop homepage has zero products or prices; composite schedule defaults to Oct. 2; footer reads \"NCAA Divison 2\"",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with one big story, not a carousel."
+      },
+      {
+        "tag": "story",
+        "text": "Put a community/cause story in the hero slot (SAAC Fall Drive, Nov 30–Dec 6)."
+      },
+      {
+        "tag": "story",
+        "text": "Use a dated weekly-report franchise as the recurring top-right rail (Women's/Men's Basketball Weekly Report – November 30)."
+      },
+      {
+        "tag": "story",
+        "text": "Name a single player in a headline to carry star promotion (\"Mercy's Grace Dilena Headlines…\")."
+      }
+    ]
   },
   {
     "id": 93,
     "name": "Great American",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 10,
+    "domain": "greatamericanconference.com",
+    "heroVerdict": "story-led",
+    "tickets": "buried — TICKETS nav dropdown with one item, \"HomeTown Tickets\", that did not navigate",
+    "streaming": "header \"GAC Sports Network\" logo/button → gacsportsnetwork.com (Hudl TV)",
+    "shop": "blocked — STORE in the main nav links to a BSN Sideline store behind Cloudflare Turnstile",
+    "fantasy": "absent",
+    "social": "tabbed Facebook/Twitter/Instagram panel (embedded Facebook feed contains repeated blank posts)",
+    "heroCopy": "No. 2 Harding Mounts Comeback, Advances to Super Region 4 Championship Game",
+    "cms": "SIDEARM",
+    "breakage": "Standings filter defaults to \"2019 GAC MEN'S TENNIS STANDINGS\"; BSN Sideline shop Cloudflare-blocked; \"The GAC\" tab panel is empty",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a 6-slide story carousel, not a scoreboard — newest story first, dated by sport and day."
+      },
+      {
+        "tag": "story",
+        "text": "Rotate Players of the Week into the hero as named, school-tagged slides (Offensive/Defensive) instead of burying awards in a news list."
+      },
+      {
+        "tag": "story",
+        "text": "Use one trophy/award story (Harlon Hill nominees) as a hero slide to make an individual honor feel like a league event."
+      },
+      {
+        "tag": "story",
+        "text": "Put a single championship-hub page in the main nav that states the whole season in one line (\"10 championship events … for 14 of its 15 sports\") and lists every event with date, host and venue."
+      }
+    ]
   },
   {
     "id": 94,
     "name": "GLIAC",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 10,
+    "domain": "gliac.org",
+    "heroVerdict": "brand",
+    "tickets": "light — top-nav word-link to TicketSmarter; per-game \"Tickets\" links go to the host school",
+    "streaming": "branded \"FloCollege\" (\"FLO|COLLEGE\") in the top nav, linking to flosports.link/GLIAC",
+    "shop": "absent — none in nav, homepage or footer",
+    "fantasy": "absent",
+    "social": "embedded feed in the left rail under \"SOCIAL MEDIA\" (Instagram/Facebook toggles, \"@gliacsports\", \"Load More Posts\"); no X, YouTube or TikTok",
+    "heroCopy": "60 NATIONAL CHAMPIONSHIPS",
+    "cms": "SIDEARM",
+    "breakage": "Standings tab defaults to \"2025-26 Men's Tennis Standings\" on the men's basketball page while the page says \"There are no current standings for this sport\"; championships video block is \"FILM COMING SOON\"; Top Stories area renders blank on first load",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a weekly awards franchise (\"Players of the Week\") instead of a single match report — it refreshes every week and names multiple schools."
+      },
+      {
+        "tag": "story",
+        "text": "Stack two brand promos above the news (\"60 NATIONAL CHAMPIONSHIPS\" + \"2026-27 CHAMPIONSHIPS\") so heritage and the current season share the first screen."
+      },
+      {
+        "tag": "story",
+        "text": "Put an All-Conference team announcement and a national-poll story in the same Top Stories row as the weekly awards — awards, not results, are the news engine."
+      },
+      {
+        "tag": "promotion",
+        "text": "Give the whole left rail to a results/events calendar that runs the full height of the homepage, so scores are always visible without a top strip."
+      }
+    ]
   },
   {
     "id": 95,
-    "name": "GLVC",
+    "name": "Great Lakes Valley (GLVC)",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 10,
+    "domain": "glvcsports.com",
+    "heroVerdict": "story-led",
+    "tickets": "buried — FAN ZONE menu + a Hudl Tickets partner story; no ticket CTA, promo or pricing on the homepage",
+    "streaming": "branded \"GLVC Sports Network\" (GLVCSN) everywhere; no \"Watch\" item in the main nav",
+    "shop": "external Primo Designs store (shop.primodesigns.net/glvc; District Made Ladies Perfect Tri Crew Tee $25.00)",
+    "fantasy": "absent",
+    "social": "\"Social Wall\" band renders zero posts",
+    "heroCopy": "Roach, UMSL Sweep Weekly Men's Basketball Awards",
+    "cms": "SIDEARM",
+    "breakage": "\"Social Wall\" loads with zero posts; standings default to 2026 baseball; footer reads \"© 2026132969\" and labels an image \"NCAA Division Three\" for a D-II league; hero carousel images blank on first load",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a rotating story carousel whose lead changes daily, with pause/prev/next controls and a short story rail beneath it."
+      },
+      {
+        "tag": "story",
+        "text": "Date-stamp every story card (\"Women's Volleyball | December 1\") so freshness is visible at a glance."
+      },
+      {
+        "tag": "story",
+        "text": "Publish a same-day \"Players of the Week\" story in every in-season sport as a repeatable star-making slot."
+      },
+      {
+        "tag": "story",
+        "text": "Keep a paginated, filterable story archive (search + school + sport + season back to 2006) — 4,125 stories deep."
+      }
+    ]
   },
   {
     "id": 96,
     "name": "Great Midwest",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 10,
+    "domain": "greatmidwestsports.com",
+    "heroVerdict": "story-led",
+    "tickets": "buried — \"Event Tickets\" in the Championships menu → Hudl embed",
+    "streaming": "top-right \"WATCH ON FLO|COLLEGE\" logo + white \"Watch Now\" button → go.flocollege.com/partner/g-mac",
+    "shop": "absent — only a Dec. 31, 2015 store-launch story in search",
+    "fantasy": "absent",
+    "social": "header icons (Instagram, Facebook, X) beside the FloCollege logo; footer repeats them + YouTube; no embedded feed",
+    "heroCopy": "G-MAC Men's Basketball: Week 3 Recap",
+    "cms": "SIDEARM",
+    "breakage": "Homepage and /archives.aspx first render as a blank page of grey skeleton placeholders; championship date typo \"3/5/37\"; bare /standings.aspx redirects to sorry.ashx",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a dated weekly recap story (\"Week 3 Recap\") instead of a brand banner, so the hero is always fresh."
+      },
+      {
+        "tag": "story",
+        "text": "Put All-Region / awards honours stories in the hero-adjacent slots to turn a press release into player promotion."
+      },
+      {
+        "tag": "story",
+        "text": "Run a ranked-team headline in all caps (\"WALSH MEN'S BASKETBALL KEEPS RISING, RANKED 7TH IN THE COUNTRY\") as a free hype slot."
+      },
+      {
+        "tag": "story",
+        "text": "Keep a plain, filterable Story Archives table (Search / School / Sport / Season back to 2012) as the evergreen news hub."
+      }
+    ]
   },
   {
     "id": 97,
     "name": "Great Northwest (GNAC)",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 10,
+    "domain": "gnacsports.com",
+    "heroVerdict": "story-led",
+    "tickets": "light — plain \"Tickets\" text link in Quick Links to a 2024-dated page; HomeTown Ticketing iframe \"refused to connect\"",
+    "streaming": "called \"GNAC Network\" / \"Watch The GNAC Network\"; no Watch button in the header nav",
+    "shop": "absent — only sponsor logos (Game One, adidas, Barnes & Noble College) and a Sep. 16, 2026 store story",
+    "fantasy": "absent",
+    "social": "\"Follow GNAC\" in the left rail — four icon-only links, no handles, text or embedded feed",
+    "heroCopy": "Nighthawk women ride 2 wins into a home matchup with their rival",
+    "cms": "SIDEARM",
+    "breakage": "\"Championship Central\" renders as three blank rectangles; HomeTown Ticketing iframe refused to connect; composite schedule defaults to Oct. 2; typo \"Ellensurg, WA\"",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with one big team story and photo instead of a rotating hero carousel; GNAC's lead is \"Nighthawk women ride 2 wins into a home matchup with their rival.\""
+      },
+      {
+        "tag": "story",
+        "text": "Pair the lead story with exactly three smaller dated story cards plus two text-only items — a compact 1+3+2 news block."
+      },
+      {
+        "tag": "feature",
+        "text": "Put a full-width, filterable scoreboard strip directly under the nav and above the hero, with prev/next arrows and a calendar-icon link to the composite schedule."
+      },
+      {
+        "tag": "feature",
+        "text": "Give every scoreboard game an expand control that reveals its media links (GNAC shows a Boxscore link; add Video/Stats/Recap where available)."
+      }
+    ]
   },
   {
     "id": 98,
     "name": "Gulf South",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 10,
+    "domain": "gscsports.org",
+    "heroVerdict": "story-led",
+    "tickets": "light — \"Buy tickets\" pills on some home games inside the EVENTS panel",
+    "streaming": "FloCollege logo link in the main nav (go.flocollege.com/partner/gsc, \"600+ Gulf South games\"); no \"Watch\" word on the homepage",
+    "shop": "external Athletic Solutions store (gscsports.athsolutions.shop; tees $34.99, hoodies $59.99–$96.99, free shipping over $150)",
+    "fantasy": "absent",
+    "social": "vertical Facebook/Instagram/X/YouTube icon column down the left edge of the hero + SOCIAL MEDIA section with ALL/INSTAGRAM filters and 4 embedded posts",
+    "heroCopy": "GSC Women's Basketball Weekly Awards: Dec. 1",
+    "cms": "SIDEARM",
+    "breakage": "Standings default to out-of-season 2026 baseball in December; AROUND THE LEAGUE shows 11 school links reading \"There is currently no headline available.\"; social feed duplicates the Nov. 24 weekly-awards post",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a rotating Top Stories hero of weekly awards/recaps, dated the same day, with Pause and dot navigation."
+      },
+      {
+        "tag": "story",
+        "text": "Put a \"More Headlines\" red button directly under the hero to funnel to a searchable Story Archives page."
+      },
+      {
+        "tag": "story",
+        "text": "Publish a same-day Weekly Awards story per sport, with a named sponsor in the deck (\"presented by Athletic Solutions\")."
+      },
+      {
+        "tag": "story",
+        "text": "Run an \"Around the League\" strip giving every member school one headline slot — but only if the feed is populated (GSC's is empty)."
+      }
+    ]
   },
   {
     "id": 99,
     "name": "Lone Star",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 10,
+    "domain": "lonestarconference.org",
+    "heroVerdict": "brand",
+    "tickets": "light — per-game \"Buy Tickets\" links to the schools",
+    "streaming": "branded \"FloCollege\" everywhere, never \"Watch\" as a standalone product",
+    "shop": "external Athletic Solutions store (golsc.athsolutions.shop; \"LSC CHAMPIONSHIP APPAREL\")",
+    "fantasy": "absent",
+    "social": "\"Social Media\" heading with no feed under it",
+    "heroCopy": "LSC Indoor Track and Field Athletes to Watch lists announced",
+    "cms": "SIDEARM",
+    "breakage": "/news 404s; \"Social Media\" heading has no feed under it; three TRENDING boxes empty; hero a white box for roughly a minute on first load",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the hero with a logo-led brand graphic tied to a dated editorial list (\"Athletes to Watch\") instead of a score or ticket pitch."
+      },
+      {
+        "tag": "story",
+        "text": "Run a rotating hero of 5 story slides so one slot covers multiple sports without a headline dump."
+      },
+      {
+        "tag": "story",
+        "text": "Make \"Players of the Week\" a weekly graphic-led release franchise for every sport (WBB/MBB Week 4 model)."
+      },
+      {
+        "tag": "story",
+        "text": "Keep a 9-story \"Top Stories\" list as the homepage's main editorial engine, mixing releases, results stories, and individual-title stories."
+      }
+    ]
   },
   {
     "id": 100,
     "name": "Mid-America (MIAA)",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 10,
+    "domain": "themiaa.com",
+    "heroVerdict": "star-led",
+    "tickets": "light — per-game links hidden behind scoreboard toggles",
+    "streaming": "no \"Watch\" button on the homepage; \"MIAA Network\" is the Hudl TV streaming home",
+    "shop": "blocked — \"MIAA Store\" in the Fan Zone menu links to a BSN Sideline store behind Cloudflare Turnstile",
+    "fantasy": "absent",
+    "social": "\"Connect\" region under Top Stories with text-plus-icon links (Facebook, Twitter, Instagram, YouTube)",
+    "heroCopy": "Washburn's Bachelor Claims Second MIAA Men's Basketball Athlete of the Week Honor",
+    "cms": "SIDEARM",
+    "breakage": "Two literal \"Optional Link +\" placeholder links on a scoreboard card; sport pages default standings to 2026 baseball; BSN Sideline shop Cloudflare-blocked; TRENDING box empty",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a rotating Athlete of the Week award hero: big award graphic (season, award, name, school, class, position) plus the story headline and date."
+      },
+      {
+        "tag": "story",
+        "text": "Run the same award-hero template across sports (men's basketball, women's basketball, wrestling) so the hero refreshes weekly without new creative."
+      },
+      {
+        "tag": "story",
+        "text": "Put 3 dated secondary stories under the hero with sport eyebrow labels (FOOTBALL / WRESTLING) and short dates (11.30.26)."
+      },
+      {
+        "tag": "story",
+        "text": "Give the weekly-award stories a second life as the newest items in the story archive the next day."
+      }
+    ]
   },
   {
     "id": 101,
     "name": "Mountain East",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-01",
+    "wave": 10,
+    "domain": "mountaineast.org",
+    "heroVerdict": "story-led",
+    "tickets": "absent — only a Hometown logo in the footer sponsor row",
+    "streaming": "own platform \"MOUNTAINEAST.TV\" — \"WATCH LIVE OR REPLAY GAMES\"; Monthly Pass $9.99/mo vs free Basic Pass",
+    "shop": "external Inksoft store (stores.inksoft.com/mountain_east; Under Armour polos $67, quarter-zips $70–$95, backpack $109)",
+    "fantasy": "absent",
+    "social": "four icon-only links in the header (X, Facebook, Instagram, YouTube), repeated in the footer; no embedded feed",
+    "heroCopy": "Nine MEC Women's Soccer Players Named to 2026 D2CCA All-Atlantic Region Team",
+    "cms": "SIDEARM",
+    "breakage": "Scoreboard shows \"There are no events to display for this date range\" even though the homepage strip lists five Dec. 2 games in that range; hero carousel and scoreboard strip blank white for ~10 seconds on first load",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with an awards/recognition story (\"Nine MEC Women's Soccer Players Named to 2026 D2CCA All-Atlantic Region Team\") instead of a game recap — earned media as the hero."
+      },
+      {
+        "tag": "story",
+        "text": "Run a 5-slide auto-rotating Top Stories hero with Pause and prev/next controls, backed by a 6-card story grid, all dated within the last 8 days."
+      },
+      {
+        "tag": "feature",
+        "text": "Pin a 5-game scoreboard strip directly under the nav, above the hero, so scores/schedules outrank the hero."
+      },
+      {
+        "tag": "feature",
+        "text": "Give every scoreboard-strip game a toggle revealing Box Score / Watch / Listen / Stats links instead of sending users to a separate page."
+      }
+    ]
   },
   {
     "id": 102,
