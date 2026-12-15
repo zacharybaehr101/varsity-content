@@ -9,11 +9,16 @@
 // 30 more captured in waves 5–7, captures dated 2026-12-01;
 // 30 more captured in waves 8–10, captures dated 2026-12-01;
 // 9 more captured in wave 11, captures dated 2026-12-02, plus D-II
-// Independent recorded as blocked — no league site exists.)
+// Independent recorded as blocked — no league site exists;
+// 59 more captured in waves 12–18, captures dated 2026-12-15, plus
+// D-III Independent (no league site) and Chicagoland, California
+// Pacific, Continental, Red River and Wolverine–Hoosier (blank
+// soft-block) blocked. Index complete: 167 captured, 8 blocked,
+// 0 coming.)
 //
 // Rules enforced here:
 // - 175 records, ids 1–175 contiguous, groups/subgroups sum to 175.
-// - Captured 108 + blocked 2 + coming 65.
+// - Captured 167 + blocked 8 + coming 0.
 // - No duplicate (name, subgroup) pairs. ("Independent" is legitimately
 //   the index's literal name for both the D-II and the D-III independent
 //   entries, so uniqueness is on the pair, not the bare name.)
@@ -21,8 +26,7 @@
 //   with tags from the allowed set, and a captureDate/wave.
 // - No 'coming' record carries hero/domain/findings fields — nothing is
 //   invented for an uncaptured league.
-// - The one blocked record (USL Championship) carries its blockedNote
-//   and no evidence fields.
+// - Blocked records carry a blockedNote and no evidence fields.
 //
 // If the data changes, these fail loudly on purpose.
 
@@ -63,9 +67,9 @@ check('College NAIA', bySubgroup('NAIA'), 20)
 
 // --- Statuses ---------------------------------------------------------------
 const byStatus = (s) => leagues.filter((l) => l.status === s).length
-check('captured leagues', byStatus('captured'), 108)
-check('blocked leagues', byStatus('blocked'), 2)
-check('coming leagues', byStatus('coming'), 65)
+check('captured leagues', byStatus('captured'), 167)
+check('blocked leagues', byStatus('blocked'), 8)
+check('coming leagues', byStatus('coming'), 0)
 
 // --- Uniqueness -------------------------------------------------------------
 const pairs = leagues.map((l) => `${l.name}::${l.subgroup || ''}`)
@@ -85,23 +89,25 @@ check(
   true,
 )
 check(
-  'every captured record has captureDate 2026-11-30 (waves 1–4), 2026-12-01 (waves 5–10) or 2026-12-02 (wave 11) and a wave 1–11',
+  'every captured record has captureDate 2026-11-30 (waves 1–4), 2026-12-01 (waves 5–10), 2026-12-02 (wave 11) or 2026-12-15 (waves 12–18) and a wave 1–18',
   captured.every(
     (l) =>
       (l.wave <= 4
         ? l.captureDate === '2026-11-30'
         : l.wave <= 10
           ? l.captureDate === '2026-12-01'
-          : l.captureDate === '2026-12-02') &&
+          : l.wave === 11
+            ? l.captureDate === '2026-12-02'
+            : l.captureDate === '2026-12-15') &&
       l.wave >= 1 &&
-      l.wave <= 11,
+      l.wave <= 18,
   ),
   true,
 )
 check(
-  'captured waves are 10 / 10 / 10 / 9 / 10 / 10 / 10 / 10 / 10 / 10 / 9 (wave 11 is 9 captured + Independent blocked)',
-  JSON.stringify([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((w) => captured.filter((l) => l.wave === w).length)),
-  JSON.stringify([10, 10, 10, 9, 10, 10, 10, 10, 10, 10, 9]),
+  'captured waves are 10/10/10/9/10/10/10/10/10/10/9/10/10/10/10/6/9/4 (waves 11/16/17/18 have blocked records)',
+  JSON.stringify([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18].map((w) => captured.filter((l) => l.wave === w).length)),
+  JSON.stringify([10, 10, 10, 9, 10, 10, 10, 10, 10, 10, 9, 10, 10, 10, 10, 6, 9, 4]),
 )
 check(
   'every captured record has 3–5 steals, all with allowed tags',
@@ -131,10 +137,19 @@ check(
 // --- Blocked record ----------------------------------------------------------
 const blocked = leagues.filter((l) => l.status === 'blocked')
 check(
-  'blocked records are USL Championship and D-II Independent (no league site)',
-  blocked.length === 2 &&
+  'blocked records are USL Championship, both Independents (no league site) and the five soft-blocked NAIA conferences',
+  blocked.length === 8 &&
     JSON.stringify(blocked.map((l) => `${l.name}::${l.subgroup || ''}`).sort()) ===
-      JSON.stringify(['Independent::D-II', 'USL Championship::']),
+      JSON.stringify([
+        'California Pacific::NAIA',
+        'Chicagoland::NAIA',
+        'Continental::NAIA',
+        'Independent::D-II',
+        'Independent::D-III',
+        'Red River::NAIA',
+        'USL Championship::',
+        'Wolverine–Hoosier::NAIA',
+      ]),
   true,
 )
 check(
