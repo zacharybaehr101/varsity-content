@@ -54,6 +54,7 @@ export default function Navbar() {
           <Link to="/index" className={`${styles.link} ${active('/index')}`}>The Index</Link>
           <Link to="/ideas" className={`${styles.link} ${active('/ideas')}`}>Get Ideas</Link>
           <Link to="/news" className={`${styles.link} ${active('/news')}`}>News</Link>
+          <Link to="/leagues" className={`${styles.link} ${active('/leagues')}`}>Leagues</Link>
           <Link to="/my-ideas" className={`${styles.link} ${active('/my-ideas')}`}>
             My Ideas{ideaCount > 0 && <span className={styles.badge}>{ideaCount}</span>}
           </Link>
@@ -90,6 +91,7 @@ export default function Navbar() {
         <Link to="/index" className={`${styles.mobileLink} ${active('/index')}`} onClick={closeMenu}>The Index</Link>
         <Link to="/ideas" className={`${styles.mobileLink} ${active('/ideas')}`} onClick={closeMenu}>Get Ideas</Link>
         <Link to="/news" className={`${styles.mobileLink} ${active('/news')}`} onClick={closeMenu}>News</Link>
+        <Link to="/leagues" className={`${styles.mobileLink} ${active('/leagues')}`} onClick={closeMenu}>Leagues</Link>
         <Link to="/my-ideas" className={`${styles.mobileLink} ${active('/my-ideas')}`} onClick={closeMenu}>
           My Ideas{ideaCount > 0 && <span className={styles.badge}>{ideaCount}</span>}
         </Link>

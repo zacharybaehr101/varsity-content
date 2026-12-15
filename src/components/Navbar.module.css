@@ -208,7 +208,7 @@
     padding: 0 16px;
   }
 
-  /* The desktop row (6 links + 2 CTAs) cannot fit a phone — it was
+  /* The desktop row (7 links + 2 CTAs) cannot fit a phone — it was
      wrapping to two lines and cutting the red button off the edge. */
   .links,
   .cta {
