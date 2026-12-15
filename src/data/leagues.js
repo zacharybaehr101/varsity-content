@@ -3,8 +3,12 @@
 // Captured-league evidence: varsity-leagues-wave1/2/3/4-sweep-2026-11-30.md
 // and varsity-leagues-wave5/6/7-sweep-2026-12-01.md (captures dated
 // 2026-11-30 and 2026-12-01), plus varsity-leagues-wave8/9/10-sweep-
-// 2026-12-01.md (captures dated 2026-12-01). 99 captured, 1 blocked
-// (USL Championship), 75 capture-coming. Coming leagues carry name + group/subgroup ONLY —
+// 2026-12-01.md (captures dated 2026-12-01) and varsity-leagues-wave11-sweep-
+// 2026-12-02.md (captures dated 2026-12-02). 108 captured, 2 blocked
+// (USL Championship; D-II Independent — no league site exists), 65 capture-coming.
+// The Wave 11 sweep counts 109 filed captures; Independent is the 109th and is
+// recorded here as blocked, not captured, since there is no site to capture.
+// Coming leagues carry name + group/subgroup ONLY —
 // no domain, hero or findings are invented for an uncaptured league.
 // Steals are { tag, text } where tag is one of story / promotion / video /
 // social / feature / commercial, as tagged in the sweep files.
@@ -3864,70 +3868,341 @@ export const leagues = [
     "name": "Northeast-10",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-02",
+    "wave": 11,
+    "domain": "northeast10.org",
+    "heroVerdict": "story-led",
+    "tickets": "absent — no ticket sales, pricing or Tickets link anywhere; championships are streamed, not ticketed",
+    "streaming": "NE10 NOW on FloSports — $9.99 with an NE10 member .edu email / $19.99 monthly (from a 2024 FAQ PDF, possibly stale)",
+    "shop": "live — Athletic Solutions NIL store, prices shown (Classic Tee $34.99, Classic Hoodie $59.99); part of proceeds go to the NE10",
+    "fantasy": "absent",
+    "social": "STAY CONNECTED embedded feed (All / Instagram, Load More) mid-homepage; Twitter link in header; no footer icons",
+    "heroCopy": "Eight Soccer Players Advance to Academic All-America Ballot",
+    "cms": "SIDEARM",
+    "breakage": "/news 404s — no general news landing page, news only via the archive; FloSports FAQ PDF dated Sep 4, 2024; center promos link to Apr/Jun 2026 stories",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead-story hero: one large-image story with a dateline, then a short list of dated secondary stories, above the scoreboard."
+      },
+      {
+        "tag": "story",
+        "text": "\"Faces in the Crowd\" weekly recognition franchise, sponsored and repeated across stories, videos and the shop."
+      },
+      {
+        "tag": "story",
+        "text": "Sideline Stories: a dedicated first-person student-athlete series hub (\"Life of an NE10 Student-Athlete\") with a submit-your-story call-to-action (\"Submit your story idea!\")."
+      },
+      {
+        "tag": "story",
+        "text": "\"This Week's Athletic Solutions Faces in the Crowd\" as a recurring dated weekly story slot."
+      }
+    ]
   },
   {
     "id": 103,
     "name": "Northern Sun",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-02",
+    "wave": 11,
+    "domain": "northernsun.org",
+    "heroVerdict": "star-led",
+    "tickets": "buried/broken — Fan Zone ticket link is a 2021 article with no prices, no event list and no working buy link; Hometown iframe \"refused to connect\"",
+    "streaming": "NSIC Network via Midco Sports Plus — $19/$19/$15/mo tiers, $10 single-game pass with 48-hour replay access",
+    "shop": "blocked — BSN Sideline store, Cloudflare verification never cleared; no store content or prices recorded",
+    "fantasy": "absent",
+    "social": "menu-only — social links only inside the Fan Zone mega-menu (X, Facebook, Instagram, YouTube, RSS, GIPHY); none in header, hero or footer",
+    "heroCopy": "WSU's Heartle Named NABC/D2CIDA National Player of the Week",
+    "cms": "SIDEARM",
+    "breakage": "Homepage VIDEOS module empty (\"There are currently no videos\"); ticketing destination is a 2021 article; Story Archives rendered blank on first load; standings table rendered twice",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a national-award player graphic and headline instead of a generic hero banner."
+      },
+      {
+        "tag": "story",
+        "text": "Make all five top stories awards and weekly releases on a big news day."
+      },
+      {
+        "tag": "story",
+        "text": "Publish a short \"Game Day — click for scoreboard\" story as a daily traffic driver."
+      },
+      {
+        "tag": "story",
+        "text": "Run a weekly numbered \"Weekly Release\" per sport as a repeatable news product."
+      }
+    ]
   },
   {
     "id": 104,
     "name": "Pacific West",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-02",
+    "wave": 11,
+    "domain": "thepacwest.com",
+    "heroVerdict": "star-led",
+    "tickets": "buried/broken — /tickets redirects to a blank Hudl Fan page (spinner only, still blank after reload); no ticket pricing anywhere",
+    "streaming": "PacWest Network, powered by Hudl TV — paywalled (\"Log in to Purchase\"), no price shown anywhere on the Network homepage",
+    "shop": "absent",
+    "fantasy": "absent",
+    "social": "embedded Social stream with All Posts / Instagram / Facebook filters and Load More; header icons with handles",
+    "heroCopy": "Sea Lions and Vulcans Go 2-0, Woodward Rebounds, Weir Scores Way to Awards",
+    "cms": "SIDEARM",
+    "breakage": "Tickets page blank black with only a spinner after reload; Member Feed flaky — two pills read \"There is currently no headline available\" on one load; Videos all labelled \"1 months ago\"",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a weekly-awards graphic that names Player / Defender / Team of the Week in one image."
+      },
+      {
+        "tag": "story",
+        "text": "Run a \"Top Stories\" rail of exactly 7 dated, sport-tagged headlines with a large lead image and smaller tiles."
+      },
+      {
+        "tag": "story",
+        "text": "Use a \"PACWEST NEWS AND NOTES\" + \"WHAT'S NEXT\" closing block in every weekly-awards story."
+      },
+      {
+        "tag": "story",
+        "text": "Publish a filterable Story Archives table (Search / School / Sport / Season back to 2000-01) with POSTED / HEADLINE / CATEGORY columns."
+      }
+    ]
   },
   {
     "id": 105,
     "name": "Peach Belt",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-02",
+    "wave": 11,
+    "domain": "peachbeltconference.org",
+    "heroVerdict": "story-led",
+    "tickets": "buried/broken — main-nav TICKETS lands on a Nov 9 story for a volleyball tournament that ended Nov 14; Weekend/Single Day passes via HomeTown Ticketing, no prices shown",
+    "streaming": "PBC Sports Network, powered by Hudl TV",
+    "shop": "blocked — BSN Sideline store, Cloudflare Turnstile never cleared; no products or prices recorded",
+    "fantasy": "absent",
+    "social": "footer-only — six icon links with handles (Facebook, TikTok, X, Instagram, YouTube, Twitch); no header social",
+    "heroCopy": "PBC INDOOR TRACK & FIELD SEASON PREVIEW",
+    "cms": "SIDEARM",
+    "breakage": "peachbelt.com is dead (ERR_CONNECTION_CLOSED) — live site is peachbeltconference.org; TICKETS link points at a finished Nov 12–14 tournament; Featured Videos are March/April 2026 Play of the Month items",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Six-slide, story-only hero carousel with dot navigation, Previous/Next arrows and a Pause button — no score or commercial hero."
+      },
+      {
+        "tag": "story",
+        "text": "A season-preview story as the lead hero slot, dated the day before capture, to open a new season."
+      },
+      {
+        "tag": "story",
+        "text": "Weekly \"Players of the Week\" as both a hero slide and a dated card rail with a \"VIEW ALL ARCHIVES\" link."
+      },
+      {
+        "tag": "story",
+        "text": "Sponsored awards framing: \"fall Team Sportsmanship Awards presented by Athletic Solutions\"."
+      }
+    ]
   },
   {
     "id": 106,
     "name": "PSAC",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-02",
+    "wave": 11,
+    "domain": "psacsports.org",
+    "heroVerdict": "story-led",
+    "tickets": "no central tickets page — per-championship only, via Hudl Tickets; Adults $12 / Student K-12 $7 (2027 women's lacrosse championship)",
+    "streaming": "PSAC Sports Digital Network, powered by Hudl TV",
+    "shop": "link-only — sponsor link to the BSN Sideline Store, store never opened",
+    "fantasy": "absent",
+    "social": "homepage Social tab (Facebook/Instagram toggle) beside Standings — blank/empty; footer icons",
+    "heroCopy": "East Stroudsburg Leads Dixon Trophy Standings After Fall Championships",
+    "cms": "SIDEARM",
+    "breakage": "Scoreboard says \"There are no events to display for this date range\" while the homepage Calendar lists five Dec. 3 games; Social panel blank; Videos module \"There are currently no videos\"; hero image files named \"2024\" on 2026 stories",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Five-slide rotating \"Top Story\" hero with vertical dot rail, pause/previous/next controls and a \"STORY ARCHIVES\" button under the headline."
+      },
+      {
+        "tag": "story",
+        "text": "Weekly \"Athletes of the Week\" franchise as the hero engine — separate men's/women's basketball editions plus a general weekly edition, each with a branded cover graphic and #PSACPROUD tag."
+      },
+      {
+        "tag": "story",
+        "text": "\"PSAC Weekly Highlights\" dated roundup series (e.g. \"PSAC Weekly Highlights 11.19\") as a recurring news product."
+      },
+      {
+        "tag": "feature",
+        "text": "Story Archives with \"Filter by Sport\" (27 options), Most Recent/Oldest sort, items-per-page and a search box — \"Showing 1-10 out of 197\" over 20 pages."
+      }
+    ]
   },
   {
     "id": 107,
     "name": "Rocky Mountain (RMAC)",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-02",
+    "wave": 11,
+    "domain": "rmacsports.org",
+    "heroVerdict": "story-led",
+    "tickets": "buried/broken — Championship Ticketing page renders no ticket links; copy still says \"during the 2024-25 season\"",
+    "streaming": "RMAC Network, powered by Hudl TV — $25/mo, $130/yr, $12.50 single-game, $15 championship day, $300 commercial",
+    "shop": "live — Game One store, prices shown (Gildan tee $22.70, Heavy Blend Hoodie $42.94)",
+    "fantasy": "absent",
+    "social": "Social Stream section with FOLLOW US / Follow @RMACsports; header + footer icons",
+    "heroCopy": "13 RMAC Men's Soccer Athletes Named to D2CCA All-South Central Region Team",
+    "cms": "SIDEARM",
+    "breakage": "Championship Ticketing page copy still says \"2024-25 season\" and renders no ticket links; Member Updates images carry alt=\"undefined\"; Network featured stream has no free preview — \"Log in to Purchase\" wall",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a single branded awards-announcement hero graphic (e.g. \"2026 ALL-REGION\") instead of a live-score hero."
+      },
+      {
+        "tag": "story",
+        "text": "Run a \"Players of the Week - Week 4\" recurring series for each sport, with a matching academic-player-of-the-year series."
+      },
+      {
+        "tag": "story",
+        "text": "Pair every All-Region / Player of the Year announcement with a same-day region-player-of-the-year story to double the news surface."
+      },
+      {
+        "tag": "feature",
+        "text": "Three-column homepage: Events/Results rail left, story hero center, standings rail right."
+      }
+    ]
   },
   {
     "id": 108,
     "name": "South Atlantic",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-02",
+    "wave": 11,
+    "domain": "thesac.com",
+    "heroVerdict": "story-led",
+    "tickets": "light — header Tickets pill to tickets.thesac.com (TicketSauce); one event only, SAC Official Passes, no price shown",
+    "streaming": "FloCollege, named in the main nav",
+    "shop": "blocked — header Shop pill to BSN Sideline, Cloudflare Turnstile never cleared; no shop copy, products or prices recorded",
+    "fantasy": "absent",
+    "social": "nav + footer icons (Facebook, Twitter, Instagram, YouTube); Stay Connected newsletter block",
+    "heroCopy": "Eight SAC Men's Soccer Student-Athletes Earn D2CCA All-Region Honors",
+    "cms": "SIDEARM",
+    "breakage": "\"Content Stream\" and \"Countdown\" headings empty; \"Dummy Awards Header Ad\" placeholder; galleries newest Jul 2, 2024; bare /standings.aspx redirects to sorry.ashx",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Lead the homepage with a \"Top Stories\" rail headed by one large story image and a timestamped headline list, with an \"All News\" archive link."
+      },
+      {
+        "tag": "story",
+        "text": "Publish a daily \"All-Academic Team\" story per sport as a repeatable news franchise."
+      },
+      {
+        "tag": "story",
+        "text": "Run a \"League Buzz\" column for off-field league news (sponsorships, new members, commissioner, SAAC board)."
+      },
+      {
+        "tag": "story",
+        "text": "Aggregate \"Member Headlines\" — pull each member school's latest story into one league feed with school + sport + date."
+      }
+    ]
   },
   {
     "id": 109,
     "name": "SIAC",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-02",
+    "wave": 11,
+    "domain": "thesiac.com",
+    "heroVerdict": "story-led",
+    "tickets": "per-championship only — \"Purchase Here\" on the tournament hub, no ticket prices published anywhere",
+    "streaming": "SIAC Network (primary), ESPN+ for championship rounds, FloCollege for one game",
+    "shop": "live — BSN/Nike landing page (\"JUST DO IT — SIAC OFFICIAL NIKE ONLINE STORES\"), no prices on-site",
+    "fantasy": "absent",
+    "social": "fixed bottom ticker-bar icons on every page; MORE FROM THE SIAC media hub with filters",
+    "heroCopy": "VOLLEYBALL CHAMPS CROWNED: CLARK ATLANTA SWEEPS SIAC CHAMPIONSHIP",
+    "cms": "SIDEARM",
+    "breakage": "TICKETS menu item does not navigate; SHOP links to the Commissioner's Cup page, not a shop; YouTube module all 10 videos \"0 views\"; share tools still offer Google+",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Rotating recap-led hero: full-bleed action photo + one-line recap headline + date + \"Read More\" per slide, refreshed daily."
+      },
+      {
+        "tag": "story",
+        "text": "\"Weekly Honors\" headshot graphics as hero slides (two-player, star-led) — a recurring, ownable weekly content slot."
+      },
+      {
+        "tag": "story",
+        "text": "\"Players to Watch\" announcement post as a season-preview tentpole (\"SIAC ANNOUNCES 2026-27 WOMEN'S BASKETBALL PLAYERS TO WATCH\")."
+      },
+      {
+        "tag": "story",
+        "text": "Championship recap as the top news slot (\"VOLLEYBALL CHAMPS CROWNED…\") with a matching hero image."
+      }
+    ]
   },
   {
     "id": 110,
     "name": "Sunshine State",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "captured",
+    "captureDate": "2026-12-02",
+    "wave": 11,
+    "domain": "sunshinestateconference.com",
+    "heroVerdict": "story-led",
+    "tickets": "absent — no ticket CTA, shop or fantasy on the homepage; site searches found none",
+    "streaming": "SSC Digital Network, powered by Hudl TV (sunshinestateconference.tv)",
+    "shop": "absent",
+    "fantasy": "absent",
+    "social": "none on homepage — icons only on the streaming site's header",
+    "heroCopy": "Twelve SSC Men's Soccer Players Earn D2 CCA All-South Region Honors",
+    "cms": "SIDEARM",
+    "breakage": "Digital Network player renders as a black void with no live event and no \"coming up\" copy; homepage standings module defaults to 2026 Women's Soccer Standings",
+    "steals": [
+      {
+        "tag": "story",
+        "text": "Rotating Top Stories photo carousel with pause/previous/next controls and a single bold headline per slide."
+      },
+      {
+        "tag": "story",
+        "text": "Weekly-honours / all-region honours graphics as hero slides (named-player photo strips under a \"MEN'S SOCCER ALL-REGION\" banner)."
+      },
+      {
+        "tag": "story",
+        "text": "A \"Story Archives\" page with category, sport, school, keyword and date-range filters, kept fresh with same-week stories."
+      },
+      {
+        "tag": "story",
+        "text": "Academic honours given hero treatment alongside on-field honours (\"CSC Academic All-District Honors\")."
+      }
+    ]
   },
   {
     "id": 111,
     "name": "Independent",
     "group": "college",
     "subgroup": "D-II",
-    "status": "coming"
+    "status": "blocked",
+    "blockedNote": "No league site exists — D-II Independents are unaffiliated schools with no league office or official homepage, verified by search 2026-12-02; all five pillars absent by definition, 0 steals. Filed as a Wave 11 capture in the sweep (109/175), recorded here as blocked since there is no site to capture."
   },
   {
     "id": 112,

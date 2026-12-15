@@ -160,8 +160,9 @@ export default function Leagues() {
 
         <p className={styles.footnote}>
           Per-league detail pages are a later step — this page is the index of
-          captures. Captures dated 2026-11-30. USL Championship could not be
+          captures. Captures dated 2026-11-30–2026-12-02. USL Championship could not be
           captured: the site blocks automated browsing on both routes tried.
+          D-II Independent has no league site at all.
         </p>
 
       </div>

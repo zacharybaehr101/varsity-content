@@ -7,11 +7,13 @@
 // and varsity-leagues-wave5/6/7-sweep-2026-12-01.md
 // (39 captured + USL Championship blocked, captures dated 2026-11-30;
 // 30 more captured in waves 5–7, captures dated 2026-12-01;
-// 30 more captured in waves 8–10, captures dated 2026-12-01).
+// 30 more captured in waves 8–10, captures dated 2026-12-01;
+// 9 more captured in wave 11, captures dated 2026-12-02, plus D-II
+// Independent recorded as blocked — no league site exists.)
 //
 // Rules enforced here:
 // - 175 records, ids 1–175 contiguous, groups/subgroups sum to 175.
-// - Captured 69 + blocked 1 + coming 105.
+// - Captured 108 + blocked 2 + coming 65.
 // - No duplicate (name, subgroup) pairs. ("Independent" is legitimately
 //   the index's literal name for both the D-II and the D-III independent
 //   entries, so uniqueness is on the pair, not the bare name.)
@@ -61,9 +63,9 @@ check('College NAIA', bySubgroup('NAIA'), 20)
 
 // --- Statuses ---------------------------------------------------------------
 const byStatus = (s) => leagues.filter((l) => l.status === s).length
-check('captured leagues', byStatus('captured'), 99)
-check('blocked leagues', byStatus('blocked'), 1)
-check('coming leagues', byStatus('coming'), 75)
+check('captured leagues', byStatus('captured'), 108)
+check('blocked leagues', byStatus('blocked'), 2)
+check('coming leagues', byStatus('coming'), 65)
 
 // --- Uniqueness -------------------------------------------------------------
 const pairs = leagues.map((l) => `${l.name}::${l.subgroup || ''}`)
@@ -83,19 +85,23 @@ check(
   true,
 )
 check(
-  'every captured record has captureDate 2026-11-30 (waves 1–4) or 2026-12-01 (waves 5–10) and a wave 1–10',
+  'every captured record has captureDate 2026-11-30 (waves 1–4), 2026-12-01 (waves 5–10) or 2026-12-02 (wave 11) and a wave 1–11',
   captured.every(
     (l) =>
-      (l.wave <= 4 ? l.captureDate === '2026-11-30' : l.captureDate === '2026-12-01') &&
+      (l.wave <= 4
+        ? l.captureDate === '2026-11-30'
+        : l.wave <= 10
+          ? l.captureDate === '2026-12-01'
+          : l.captureDate === '2026-12-02') &&
       l.wave >= 1 &&
-      l.wave <= 10,
+      l.wave <= 11,
   ),
   true,
 )
 check(
-  'captured waves are 10 / 10 / 10 / 9 / 10 / 10 / 10 / 10 / 10 / 10',
-  JSON.stringify([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((w) => captured.filter((l) => l.wave === w).length)),
-  JSON.stringify([10, 10, 10, 9, 10, 10, 10, 10, 10, 10]),
+  'captured waves are 10 / 10 / 10 / 9 / 10 / 10 / 10 / 10 / 10 / 10 / 9 (wave 11 is 9 captured + Independent blocked)',
+  JSON.stringify([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((w) => captured.filter((l) => l.wave === w).length)),
+  JSON.stringify([10, 10, 10, 9, 10, 10, 10, 10, 10, 10, 9]),
 )
 check(
   'every captured record has 3–5 steals, all with allowed tags',
@@ -124,7 +130,13 @@ check(
 
 // --- Blocked record ----------------------------------------------------------
 const blocked = leagues.filter((l) => l.status === 'blocked')
-check('blocked record is USL Championship', blocked.length === 1 && blocked[0].name, 'USL Championship')
+check(
+  'blocked records are USL Championship and D-II Independent (no league site)',
+  blocked.length === 2 &&
+    JSON.stringify(blocked.map((l) => `${l.name}::${l.subgroup || ''}`).sort()) ===
+      JSON.stringify(['Independent::D-II', 'USL Championship::']),
+  true,
+)
 check(
   'blocked record has a blockedNote and no evidence fields',
   blocked.every((l) => l.blockedNote && EVIDENCE_FIELDS.every((f) => !(f in l))),
