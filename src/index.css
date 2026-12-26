@@ -3,13 +3,13 @@
   --brand-dark: #A01A1A;
   --gold: #F7B731;
   --ink: #1a1a1a;
-  --page: #e9e2d2;
-  --surface: #f8f7f4;
+  --page: #c9b183;
+  --surface: #fbfaf6;
   --surface-2: #f0ede8;
   --card: #ffffff;
   --muted: #6b6b6b;
-  --border: #e4e1da;
-  --nav-h: 60px;
+  --border: #b7a67e;
+  --nav-h: 68px;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -18,10 +18,10 @@ html { scroll-behavior: smooth; }
 
 body {
   font-family: 'Barlow', sans-serif;
-  font-size: 16px;
-  line-height: 1.6;
-  /* Deeper page surround (ParishVox-style): the content panels sit on a
-     light surface so the eye can track where the body starts and ends. */
+  font-size: 18px;
+  line-height: 1.65;
+  /* Deep parchment surround: content panels are near-white with a defined
+     edge, so the margin vs. body difference is obvious at a glance. */
   background: var(--page);
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
@@ -35,7 +35,7 @@ button { cursor: pointer; font-family: inherit; border: none; }
 
 select, input {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 600;
 }
 

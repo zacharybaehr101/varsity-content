@@ -95,7 +95,7 @@ export default function News() {
           <p className={styles.sub}>
             One feature story per school, picked from the June 2026 captures —
             awards, record chases, coach stories, profiles, and title runs.
-            No game recaps, no previews. Steal the angle for your next story.
+            No game recaps, no previews: just angles worth adapting for your next story.
           </p>
           <p className={styles.honestNote}>
             A snapshot feed, not live RSS: these are the headlines as captured on
