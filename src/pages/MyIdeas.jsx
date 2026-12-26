@@ -146,7 +146,7 @@ export default function MyIdeas() {
                     {idea.evidence && (
                       <blockquote className={styles.evidence}>
                         “{idea.evidence}”
-                        {idea.sourceField && <footer>— {idea.sourceField}, captured 2026-06-03</footer>}
+                        {idea.sourceField && <footer>— {idea.sourceField}, captured {idea.captureDate || '2026-06-03'}</footer>}
                       </blockquote>
                     )}
                     {idea.stealIt && (

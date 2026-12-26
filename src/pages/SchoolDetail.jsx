@@ -2,6 +2,9 @@ import { useState, useEffect } from 'react'
 import { useParams, Link, Navigate } from 'react-router-dom'
 import { schools } from '../data/schools'
 import { getLiveNotes } from '../data/liveNotes'
+import {
+  getPillars, pillarsBySchoolId, PILLAR_CAPTURE_DATE, PILLAR_KEYS, PILLAR_TITLES,
+} from '../data/pillars'
 import IdeaSaveButton from '../components/IdeaSaveButton'
 import { ideaFromEvidence } from '../lib/ideas'
 import { emphasisFor, pillarSignals, ideasFromSchool } from '../lib/schoolPage'
@@ -50,6 +53,25 @@ export default function SchoolDetail() {
   const pendingText = `Full audit coming — this page shows the live capture from ${school.captureDate}.`
   const emphasis = emphasisFor(school)
   const pillars = pillarSignals(school)
+  // Pillar-page deep dive (Wave 1, captured 2026-12-25): only the 20
+  // schools in pillars.js render the section; the other 1,301 pages are
+  // unchanged. Wave counts are computed from the data at render time so
+  // the copy cannot drift from the recount.
+  const pillarDeep = getPillars(school.id)
+  const pillarWave = Object.values(pillarsBySchoolId)
+  const pillarPricingCount = pillarWave.filter(p => p.pillars.tickets.pricingShown).length
+  const pillarIdea = (key, pillar) => ({
+    ideaKey: `${school.id}-pillar-${key}`,
+    schoolId: school.id,
+    name: school.name,
+    division: school.div,
+    conference: school.conf,
+    angle: `Pillar pages — ${PILLAR_TITLES[key]}`,
+    evidence: pillar.evidence[0] || pillar.steal,
+    evidenceSource: `Pillar pages deep dive (${PILLAR_TITLES[key]})`,
+    stealIt: pillar.steal,
+    captureDate: PILLAR_CAPTURE_DATE,
+  })
   const live = getLiveNotes(school.id)
   const schoolIdeas = ideasFromSchool(school)
   const compareSchools = compareIds
@@ -323,6 +345,58 @@ export default function SchoolDetail() {
                 </p>
               ) : null}
             </div>
+
+            {/* PILLAR PAGES DEEP DIVE (Wave 1, 20 schools) */}
+            {pillarDeep ? (
+              <div className={styles.sectionCard}>
+                <div className={styles.sectionKicker}>Pillar pages · deep dive</div>
+                <h2 className={styles.sectionTitle}>The four pillar pages, captured {PILLAR_CAPTURE_DATE}</h2>
+                <p className={styles.noteLine}>
+                  Tickets, the schedule hub, the roster, and support/giving/NIL — read live on {pillarDeep.domain} ({pillarDeep.cms}) on {PILLAR_CAPTURE_DATE}, one of {pillarWave.length} schools in this wave. Across the wave, {pillarPricingCount} of {pillarWave.length} schools showed ticket pricing anywhere. Evidence below is verbatim; blocked routes say so.
+                </p>
+                {PILLAR_KEYS.map((key) => {
+                  const pillar = pillarDeep.pillars[key]
+                  const idea = pillarIdea(key, pillar)
+                  return (
+                    <div key={key} className={styles.pillarDeepBlock}>
+                      <div className={styles.pillarDeepHead}>
+                        <h3 className={styles.pillarDeepTitle}>{PILLAR_TITLES[key]}</h3>
+                        <span className={styles.chip}>
+                          {pillar.status === 'captured'
+                            ? `Captured ${PILLAR_CAPTURE_DATE}`
+                            : `Captured in part ${PILLAR_CAPTURE_DATE}`}
+                        </span>
+                      </div>
+                      <p className={styles.pillarDeepText}>{pillar.emphasis}</p>
+                      {pillar.evidence.length ? (
+                        <ul className={styles.evidenceList}>
+                          {pillar.evidence.map((line) => (
+                            <li key={line}>“{line}”</li>
+                          ))}
+                        </ul>
+                      ) : null}
+                      {pillar.blockedNote ? (
+                        <p className={styles.blockedLine}><strong>Blocked in part:</strong> {pillar.blockedNote}</p>
+                      ) : null}
+                      {pillar.breakage.length ? (
+                        <p className={styles.breakageLine}><strong>Breakage:</strong> {pillar.breakage.join(' ')}</p>
+                      ) : null}
+                      <div className={styles.pillarStealRow}>
+                        <p className={styles.pillarSteal}><strong>Steal this:</strong> {pillar.steal}</p>
+                        {saveBtn(idea)}
+                      </div>
+                      {pillar.url ? (
+                        <p className={styles.pillarUrl}>
+                          <a href={pillar.url} target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>
+                            {pillar.url.replace(/^https?:\/\//, '')} ↗
+                          </a>
+                        </p>
+                      ) : null}
+                    </div>
+                  )
+                })}
+              </div>
+            ) : null}
 
             {/* IDEAS FROM THIS SCHOOL */}
             <div className={styles.sectionCard}>

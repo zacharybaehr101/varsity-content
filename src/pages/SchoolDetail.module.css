@@ -783,3 +783,86 @@
   .factGrid { grid-template-columns: 1fr; }
   .heroQuote { font-size: 30px; }
 }
+
+/* PILLAR PAGES DEEP DIVE (Wave 1) */
+.pillarDeepBlock {
+  border-top: 1px solid var(--border);
+  padding: 16px 0 4px;
+  margin-top: 16px;
+}
+
+.pillarDeepBlock:first-of-type {
+  border-top: none;
+  margin-top: 4px;
+  padding-top: 4px;
+}
+
+.pillarDeepHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.pillarDeepTitle {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0;
+}
+
+.pillarDeepText {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #444;
+  margin: 0 0 10px;
+}
+
+.evidenceList {
+  margin: 0 0 10px;
+  padding-left: 22px;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.evidenceList li { margin-bottom: 4px; }
+
+.blockedLine,
+.breakageLine {
+  font-size: 17px;
+  line-height: 1.55;
+  color: #444;
+  margin: 0 0 10px;
+}
+
+.pillarStealRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fff8e6;
+  border: 1px solid #f7d87c;
+  border-radius: 4px;
+  padding: 12px 14px;
+  margin: 0 0 10px;
+}
+
+.pillarSteal {
+  flex: 1;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.pillarUrl {
+  font-size: 16px;
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
+}

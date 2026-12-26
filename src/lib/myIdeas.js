@@ -143,6 +143,7 @@ export function snapshotIdea(idea) {
     schoolName: idea.name || idea.schoolName || '',
     division: idea.division || '',
     conference: idea.conference || '',
+    captureDate: idea.captureDate || null,
     savedAt: new Date().toISOString(),
     status: 'saved',
     notes: '',
