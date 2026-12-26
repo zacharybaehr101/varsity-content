@@ -79,9 +79,9 @@ export default function MyIdeas() {
           <div className={styles.eyebrow}>Get It Done · 2026 Edition</div>
           <h1 className={styles.title}>My Ideas</h1>
           <p className={styles.sub}>
-            The ideas you saved from the index, and the checklist that turns
-            them into shipped work. Every idea is traced to the school it
-            came from.
+            The phrases and themes you saved, and the checklist that turns
+            them into shipped work. Every idea stays traced to the program
+            it came from.
           </p>
           <div className={styles.summary}>
             <span><strong>{saved.length}</strong> saved idea{saved.length === 1 ? '' : 's'}</span>
@@ -107,7 +107,7 @@ export default function MyIdeas() {
           {saved.length === 0 && (
             <div className={styles.empty}>
               <div className={styles.emptyText}>
-                Nothing saved yet. Go find an idea worth stealing.
+                Nothing saved yet. Go find a phrase worth adapting.
               </div>
               <Link to="/ideas" className={styles.emptyBtn}>Get ideas →</Link>
               <Link to="/news" className={styles.emptyBtn}>Browse the feature-story feed →</Link>

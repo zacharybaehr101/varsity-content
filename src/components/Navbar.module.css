@@ -39,14 +39,14 @@
 
 .logoV {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 22px;
+  font-size: 26px;
   color: #D62828;
   line-height: 1;
 }
 
 .logoC {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 22px;
+  font-size: 26px;
   color: #ffffff;
   line-height: 1;
 }
@@ -59,14 +59,14 @@
 
 .logoVarsity {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 17px;
+  font-size: 22px;
   color: #1a1a1a;
   letter-spacing: 2px;
 }
 
 .logoContent {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 3px;
   color: #D62828;
@@ -83,7 +83,7 @@
 
 .link {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 13px;
+  font-size: 17px;
   font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
@@ -116,7 +116,7 @@
   background: var(--brand);
   color: #fff;
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: 0;
   vertical-align: 1px;
@@ -132,7 +132,7 @@
 
 .ctaFree {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
@@ -150,7 +150,7 @@
 
 .ctaPaid {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
@@ -239,7 +239,7 @@
     display: flex;
     align-items: center;
     font-family: 'Barlow Condensed', sans-serif;
-    font-size: 16px;
+    font-size: 21px;
     font-weight: 700;
     letter-spacing: 1.5px;
     text-transform: uppercase;
@@ -267,6 +267,8 @@
     flex: 1;
     text-align: center;
     padding: 10px 14px;
-    font-size: 13px;
+    font-size: 17px;
   }
 }
+
+.link, .ctaFree, .ctaPaid { white-space: nowrap; }

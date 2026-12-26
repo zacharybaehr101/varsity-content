@@ -35,21 +35,21 @@
 
 .logoV, .logoC {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 26px;
+  font-size: 30px;
   color: #fff;
   line-height: 1;
 }
 
 .name {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 20px;
+  font-size: 23px;
   color: #fff;
   letter-spacing: 2px;
 }
 
 .tagline {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 600;
   letter-spacing: 2px;
   color: rgba(255,255,255,0.35);
@@ -71,7 +71,7 @@
 
 .colHead {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -81,7 +81,7 @@
 
 .colLink {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 13px;
+  font-size: 17px;
   font-weight: 600;
   color: rgba(255,255,255,0.5);
   transition: color 0.15s;
@@ -103,7 +103,7 @@
 }
 
 .bottom > span {
-  font-size: 11px;
+  font-size: 15px;
   color: rgba(255,255,255,0.25);
 }
 
@@ -114,7 +114,7 @@
 
 .stat {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: 1px;
   color: rgba(255,255,255,0.25);

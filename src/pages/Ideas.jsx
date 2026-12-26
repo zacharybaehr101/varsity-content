@@ -55,11 +55,12 @@ export default function Ideas() {
     <div className={styles.page}>
       <div className={styles.header}>
         <div className={styles.headerInner}>
-          <div className={styles.eyebrow}>Steal What Works · 2026 Edition</div>
+          <div className={styles.eyebrow}>Idea Search · 2026 Edition</div>
           <h1 className={styles.title}>What do you need ideas for?</h1>
           <p className={styles.sub}>
-            Ask in plain words. Every idea below is traced to a real school in the
-            index, a real June 2026 capture, and the exact words on that school's homepage.
+            Ask in plain words — the assignment on your desk this week. Every
+            result is a real program's own phrasing, quoted from its homepage
+            and traced to the school it came from.
           </p>
           <form
             className={styles.promptBox}
@@ -128,7 +129,7 @@ export default function Ideas() {
         {!query && (
           <div className={styles.empty}>
             <div className={styles.emptyText}>
-              Try a prompt above — or ask for anything your department is working on this week.
+              Try an example above — or describe the piece you are working on: a ticket push, a feature story, a gameday post.
             </div>
           </div>
         )}

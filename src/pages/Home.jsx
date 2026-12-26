@@ -1,21 +1,33 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { schools } from '../data/schools'
+import { searchIdeas, SUGGESTED_CHIPS } from '../lib/ideas'
 import SchoolCard from '../components/SchoolCard'
 import styles from './Home.module.css'
 
 const FEATURED = schools.slice(0, 3)
 
-// Fully audited schools only — capture-only records (ASUN proof) are listed
-// in the index but are not audits yet, so they don't count here.
+// Fully audited schools only — capture-only records are listed in the
+// index but are not audits yet, so they don't count here.
 const AUDITED_COUNT = schools.filter((s) => !s.captureOnly).length
 
 const STATS = [
-  { num: String(AUDITED_COUNT), label: 'Schools Audited' },
-  { num: '10', label: 'Conferences' },
-  { num: '26', label: 'Data Fields' },
-  { num: '2026', label: 'Index Year' },
+  { num: String(schools.length), label: 'Schools Listed' },
+  { num: String(AUDITED_COUNT), label: 'Fully Audited' },
+  { num: '2026', label: 'Capture Year' },
+  { num: '3', label: 'Free Examples Below' },
 ]
+
+// A few real examples, free — pulled live from the same idea search
+// members use, so every phrase traces to a named school in the index.
+const FREE_EXAMPLE_QUERIES = [
+  'I need ideas on student ticket sales',
+  'Give me feature story ideas for track and field',
+  'NIL marketplace ideas',
+]
+const FREE_EXAMPLES = FREE_EXAMPLE_QUERIES
+  .map((q) => searchIdeas(q, { list: schools }).find((i) => i.evidence && i.evidence.length <= 160))
+  .filter(Boolean)
 
 export default function Home() {
   const navigate = useNavigate()
@@ -30,35 +42,43 @@ export default function Home() {
   return (
     <div className={styles.page}>
 
-      {/* HERO */}
+      {/* HERO — idea search first */}
       <section className={styles.hero}>
         <div className={styles.heroImg}>
           <img src="/hero.png" alt="Varsity Content — Collegiate Athletics UX" />
           <div className={styles.heroOverlay} />
         </div>
         <div className={styles.heroContent}>
-          <div className={styles.heroEyebrow}>The Definitive Resource · Est. 2026</div>
+          <div className={styles.heroEyebrow}>Varsity Content · Est. 2026</div>
           <h1 className={styles.heroTitle}>
-            Varsity<br /><span>Content</span>
+            See how other<br /><span>programs say it</span>
           </h1>
           <p className={styles.heroSub}>
-            Independent UX audits of {AUDITED_COUNT} collegiate athletics websites.<br />
-            From Power 4 to NAIA — every school, honestly graded.
+            You need the phrase, the theme, the angle — by Friday.
+            Search what you're working on, and see how {schools.length} college
+            programs already say it, in their own words.
           </p>
           <form className={styles.ideaBox} onSubmit={goIdeas}>
             <input
               type="text"
               className={styles.ideaInput}
-              placeholder="What do you need ideas for?"
+              placeholder="What are you working on?"
               value={ideaQuery}
               onChange={(e) => setIdeaQuery(e.target.value)}
-              aria-label="What do you need ideas for?"
+              aria-label="What are you working on?"
             />
             <button type="submit" className={styles.heroPrimary}>Get ideas →</button>
           </form>
-          <div className={styles.heroCtas}>
-            <Link to="/index" className={styles.heroSecondary}>Explore the Index</Link>
-            <Link to="/ideas" className={styles.heroSecondary}>Try: student ticket sales</Link>
+          <div className={styles.chips}>
+            {SUGGESTED_CHIPS.map((c) => (
+              <Link
+                key={c.label}
+                to={`/ideas?q=${encodeURIComponent(c.query)}`}
+                className={styles.chip}
+              >
+                {c.label}
+              </Link>
+            ))}
           </div>
         </div>
       </section>
@@ -75,43 +95,97 @@ export default function Home() {
 
       <div className={styles.container}>
 
-        {/* WHAT IS THIS */}
+        {/* FREE EXAMPLES */}
         <section className={styles.section}>
           <div className={styles.sectionHead}>
-            <div className={styles.eyebrow}>About the Index</div>
-            <h2 className={styles.h2}>What is Varsity Content?</h2>
+            <div className={styles.eyebrow}>Free Examples</div>
+            <h2 className={styles.h2}>Real phrases, from real homepages</h2>
           </div>
-          <div className={styles.aboutGrid}>
-            <div className={styles.aboutText}>
-              <p>Varsity Content is the only independent, data-driven audit of collegiate athletics websites across all divisions and associations. We analyze every major element — CMS platform, navigation architecture, NIL integration, streaming discoverability, hero content strategy, and UX discipline — and distill it into actionable intelligence.</p>
-              <p style={{marginTop: 16}}>Whether you're a digital agency pitching an athletic department, a solo consultant tracking conference rivals, or an AD benchmarking your own site, Varsity Content gives you the competitive intelligence you need — without hiring a research team.</p>
-            </div>
-            <div className={styles.aboutFeatures}>
-              {[
-                ['CMS Provider Data', 'Know exactly who powers every site — Sidearm, WMT, PrestoSports and beyond.'],
-                ['26 Tracked Fields', 'From hero narrative type to NIL link placement and streaming platform.'],
-                ['Editorial Analysis', 'UX critique written by practitioners, not algorithms.'],
-                ['Data Export', 'CSV and tab-delimited export for agencies and research teams.'],
-              ].map(([title, desc]) => (
-                <div key={title} className={styles.feature}>
-                  <span className={styles.featureIcon} aria-hidden="true" />
-                  <div>
-                    <div className={styles.featureTitle}>{title}</div>
-                    <div className={styles.featureDesc}>{desc}</div>
-                  </div>
+          <p className={styles.lede}>
+            No mock-ups and no invented copy. Each example below is the exact
+            wording on a school's homepage, captured in June 2026 — the same
+            material a search returns.
+          </p>
+          <div className={styles.exampleGrid}>
+            {FREE_EXAMPLES.map((idea) => (
+              <article key={idea.id} className={styles.exampleCard}>
+                <div className={styles.exampleAngle}>{idea.angle}</div>
+                <blockquote className={styles.exampleQuote}>“{idea.evidence}”</blockquote>
+                <div className={styles.exampleSchool}>
+                  <Link to={`/school/${idea.schoolId}`}>{idea.name}</Link>
+                  <span> · {idea.division} · {idea.conference}</span>
                 </div>
-              ))}
-            </div>
+                {idea.stealIt && <p className={styles.exampleNote}>{idea.stealIt}</p>}
+              </article>
+            ))}
+          </div>
+          <div className={styles.moreCta}>
+            <Link to="/ideas" className={styles.moreBtn}>Search for your theme</Link>
           </div>
         </section>
 
-        {/* FEATURED SCHOOLS */}
+        {/* WHAT YOU CAN FIND */}
         <section className={styles.section}>
           <div className={styles.sectionHead}>
-            <div className={styles.eyebrow}>Featured Audits</div>
-            <h2 className={styles.h2}>From the Index</h2>
+            <div className={styles.eyebrow}>What You Can Find</div>
+            <h2 className={styles.h2}>Built for the working week</h2>
+          </div>
+          <div className={styles.aboutGrid}>
+            <div className={styles.aboutText}>
+              <p>
+                Varsity Content is an independent index of collegiate athletics
+                websites, read the way a practitioner reads them: what each
+                homepage emphasizes, and how it says it.
+              </p>
+              <p style={{ marginTop: 16 }}>
+                Bring the assignment — a ticket push, a feature story, a
+                recruiting page — and leave with language other programs have
+                already put in front of their fans.
+              </p>
+            </div>
+            <ul className={styles.bulletList}>
+              <li><strong>Phrases that carry a campaign</strong> — hero copy and headlines, quoted verbatim</li>
+              <li><strong>Narrative themes</strong> — the story each homepage leads with, and why</li>
+              <li><strong>Gameday and ticket ideas</strong> — how programs sell the next game</li>
+              <li><strong>Recruiting, NIL, and streaming</strong> — placement and wording, school by school</li>
+              <li><strong>Editorial notes on every audit</strong> — what we love, and where the opportunity sits</li>
+            </ul>
+          </div>
+        </section>
+
+        {/* HOW IT WORKS */}
+        <section className={styles.section}>
+          <div className={styles.sectionHead}>
+            <div className={styles.eyebrow}>How It Works</div>
+            <h2 className={styles.h2}>Search. See it. Save it.</h2>
+          </div>
+          <div className={styles.stepGrid}>
+            {[
+              ['1 · Search a theme', 'Ask in plain words — “student ticket sales,” “track and field feature stories.” No filters to learn first.'],
+              ['2 · See real examples', 'Every result names the school and quotes its homepage, so you can judge the phrasing in context.'],
+              ['3 · Save what fits', 'Keep the ideas worth adapting in My Ideas, then work them off your checklist.'],
+            ].map(([title, desc]) => (
+              <div key={title} className={styles.step}>
+                <div className={styles.featureTitle}>{title}</div>
+                <p className={styles.featureDesc}>{desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* COVERAGE */}
+        <section className={styles.section}>
+          <div className={styles.sectionHead}>
+            <div className={styles.eyebrow}>Coverage</div>
+            <h2 className={styles.h2}>The index behind the ideas</h2>
             <Link to="/index" className={styles.sectionLink}>See all {schools.length} schools →</Link>
           </div>
+          <p className={styles.lede}>
+            {schools.length} schools are listed today, {AUDITED_COUNT} of them with a full
+            editorial audit — hero narrative, tickets, streaming, NIL, and the
+            words on the page. Every school page stands on its own; compare
+            programs side by side when you're ready.
+          </p>
           <div className={styles.cardList}>
             {FEATURED.map(school => (
               <SchoolCard key={school.id} school={school} locked={false} compact />
@@ -125,12 +199,15 @@ export default function Home() {
         {/* PRICING TEASER */}
         <section className={styles.pricingTeaser}>
           <div className={styles.pricingTeaserInner}>
-            <div className={styles.eyebrow} style={{color: 'rgba(255,255,255,0.5)'}}>Unlock the Full Index</div>
-            <h2 className={styles.pricingTeaserTitle}>Built for Agencies,<br />Consultants & Athletic Departments</h2>
-            <p className={styles.pricingTeaserSub}>Free access gives you the directory. Scout and Agency unlock the full editorial analysis, comparison tools, and data export.</p>
+            <div className={styles.eyebrow} style={{ color: 'rgba(255,255,255,0.5)' }}>Pricing</div>
+            <h2 className={styles.pricingTeaserTitle}>Start free.<br />Go deeper with Scout.</h2>
+            <p className={styles.pricingTeaserSub}>
+              The directory and a first look are free. Scout ($39/month) and
+              Agency ($129/month) open the full audits, comparisons, and export.
+            </p>
             <div className={styles.pricingTeaserBtns}>
               <Link to="/pricing" className={styles.pricingTeaserPrimary}>See Pricing</Link>
-              <Link to="/index" className={styles.pricingTeaserSecondary}>Browse Free First</Link>
+              <Link to="/ideas" className={styles.pricingTeaserSecondary}>Try a Search First</Link>
             </div>
           </div>
         </section>

@@ -11,7 +11,7 @@ const TIERS = [
     name: 'Free',
     price: '$0',
     period: '/month',
-    desc: 'For curious staff, students & casual researchers',
+    desc: 'For staff getting a first look at how other programs say it',
     ideal: 'Athletic department staffers, students, casual researchers',
     cta: 'Start Free',
     ctaStyle: 'outline',
@@ -36,7 +36,7 @@ const TIERS = [
     name: 'Scout',
     price: '$39',
     period: '/month',
-    desc: 'Solo consultants, NIL agents & individual athletic departments',
+    desc: 'For the SID or marketing staffer searching themes every week',
     ideal: 'Solo sports marketing consultants, NIL agents, individual ADs tracking rivals',
     cta: 'Start Scout',
     ctaStyle: 'primary',
@@ -64,7 +64,7 @@ const TIERS = [
     name: 'Agency',
     price: '$129',
     period: '/month',
-    desc: 'Digital agencies, web firms & conference offices',
+    desc: 'For agencies, conference offices & departments comparing at scale',
     ideal: 'Digital sports marketing agencies, web design firms pitching colleges, SaaS companies',
     cta: 'Start Agency',
     ctaStyle: 'dark',
@@ -99,7 +99,7 @@ export default function Pricing() {
       <div className={styles.header}>
         <div className={styles.eyebrow}>Transparent Pricing</div>
         <h1 className={styles.title}>Pick Your Plan</h1>
-        <p className={styles.sub}>Start free. Upgrade when you need the depth.</p>
+        <p className={styles.sub}>Start free — the directory, a first look, three full profiles a month. Upgrade when the search becomes part of your week.</p>
       </div>
 
       <div className={styles.container}>

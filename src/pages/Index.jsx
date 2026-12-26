@@ -54,11 +54,12 @@ export default function Index() {
       {/* PAGE HEADER */}
       <div className={styles.header}>
         <div className={styles.headerInner}>
-          <div className={styles.eyebrow}>2026 Edition</div>
+          <div className={styles.eyebrow}>The Index · 2026 Edition</div>
           <h1 className={styles.title}>The Varsity Content Index</h1>
           <p className={styles.sub}>
-            Independent UX audits of {auditedCount} collegiate athletics websites — {schools.length} schools listed.
-            Free users see 3 full profiles/month — unlock all with Scout or Agency.
+            {schools.length} college programs, {auditedCount} with a full editorial audit.
+            Open a school to see how its homepage is built — and how it says things.
+            Free readers see 3 full profiles a month; Scout and Agency open the rest.
           </p>
         </div>
       </div>
