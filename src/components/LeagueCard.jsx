@@ -1,24 +1,7 @@
+import { Link } from 'react-router-dom'
+import { groupLabel } from '../lib/leagues'
 import styles from './LeagueCard.module.css'
 
-const GROUP_LABELS = {
-  us: 'US Pro',
-  intl: 'International',
-  emerging: 'Emerging',
-  college: 'College',
-}
-
-const SUBGROUP_LABELS = {
-  association: 'Association',
-  'D-I': 'Division I',
-  'D-II': 'Division II',
-  'D-III': 'Division III',
-  NAIA: 'NAIA',
-}
-
-export function groupLabel(league) {
-  if (league.group === 'college') return SUBGROUP_LABELS[league.subgroup] || 'College'
-  return GROUP_LABELS[league.group] || league.group
-}
 
 // A league row/card. Full detail on the Leagues page; compact on Home.
 export default function LeagueCard({ league, compact = false }) {
@@ -29,7 +12,9 @@ export default function LeagueCard({ league, compact = false }) {
     <article className={`${styles.card} ${compact ? styles.compact : ''}`}>
       <div className={styles.top}>
         <div>
-          <h3 className={styles.name}>{league.name}</h3>
+          <h3 className={styles.name}>
+            <Link to={`/league/${league.id}`}>{league.name}</Link>
+          </h3>
           <div className={styles.meta}>
             <span>{groupLabel(league)}</span>
             {captured && league.domain && (
@@ -100,6 +85,10 @@ export default function LeagueCard({ league, compact = false }) {
           Homepage + up to 5 pillar pages, captured with the same method as the school audits. Capture coming.
         </p>
       )}
+
+      <Link to={`/league/${league.id}`} className={styles.viewLink}>
+        View league →
+      </Link>
     </article>
   )
 }

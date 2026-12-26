@@ -19,7 +19,7 @@ const TIERS = [
       `Full school directory (${LISTED_COUNT} schools)`,
       'High-level checklist data for all schools',
       '3 deep-dive profile unlocks per month',
-      '2-school comparison',
+      '2-school or 2-league comparison',
       'Top nav count overview',
       'CMS provider identification',
       'Surface-level editorial summary',
@@ -27,7 +27,7 @@ const TIERS = [
     ],
     locked: [
       'Full UX editorial analysis',
-      '3+ school comparison',
+      '3+ school or league comparison',
       'Data export (CSV / tab-delimited)',
       'API access',
     ],
@@ -45,7 +45,7 @@ const TIERS = [
     features: [
       '30 deep-dive profile unlocks per month',
       'Full UX editorial analysis (love, strengths, opportunities)',
-      'Up to 4-school comparison',
+      'Up to 4-school or 4-league comparison',
       'CSV export up to 25 rows per month',
       'Basic filter capabilities (conf, division, CMS)',
       'Hero narrative & scoreboard position data',
@@ -53,7 +53,7 @@ const TIERS = [
     ],
     locked: [
       'Unlimited unlocks',
-      '5–8 school comparison',
+      '5–8 school or league comparison',
       'Unlimited CSV & tab-delimited export',
       'Full API access',
       'Team seats',
@@ -70,7 +70,7 @@ const TIERS = [
     ctaStyle: 'dark',
     features: [
       'Unlimited deep-dive profile unlocks',
-      'Up to 8-school comparison matrix',
+      'Up to 8-school or 8-league comparison matrix',
       'Filter by Conference, Division, or CMS',
       'Unlimited CSV & tab-delimited export',
       'Full programmatic API access',

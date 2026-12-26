@@ -31,6 +31,16 @@
 // If the data changes, these fail loudly on purpose.
 
 import { leagues } from '../src/data/leagues.js'
+import {
+  capturedLeagues,
+  compareRowsFor,
+  highlightWordCount,
+  leagueById,
+  pickHighlights,
+  searchLeagues,
+  tierForCompareColumn,
+  MAX_COMPARE_LEAGUES,
+} from '../src/lib/leagues.js'
 
 let passed = 0
 let failed = 0
@@ -155,6 +165,55 @@ check(
 check(
   'blocked record has a blockedNote and no evidence fields',
   blocked.every((l) => l.blockedNote && EVIDENCE_FIELDS.every((f) => !(f in l))),
+  true,
+)
+
+
+// --- Redesign: detail pages, highlights, search, compare --------------------
+// Every league resolves to a detail page record (/league/:id).
+check(
+  'all 175 league ids resolve for detail pages',
+  leagues.every((l) => leagueById(l.id) === l) && leagueById(176) === null,
+  true,
+)
+// Highlights: captured only, three distinct, 50 words or less each.
+check('highlight pool is captured leagues only', capturedLeagues.length, 167)
+check(
+  'every captured highlight is 50 words or less (name + category + first steal)',
+  capturedLeagues.every((l) => highlightWordCount(l) <= 50),
+  true,
+)
+check(
+  'pickHighlights returns 3 distinct captured leagues',
+  (() => {
+    for (let i = 0; i < 200; i += 1) {
+      const picks = pickHighlights(3)
+      if (picks.length !== 3) return false
+      if (new Set(picks.map((l) => l.id)).size !== 3) return false
+      if (!picks.every((l) => l.status === 'captured')) return false
+    }
+    return true
+  })(),
+  true,
+)
+// Dynamic typing search matches name + category.
+// 20 NAIA conferences + the NAIA association itself.
+check('search "naia" finds 20 conferences + the association', searchLeagues('naia').length, 21)
+check('search "division i" finds D-I (and D-II/D-III via substring rules)', searchLeagues('division i').length >= 32, true)
+check('search by name fragment finds NFL', searchLeagues('nfl').some((l) => l.name === 'NFL'), true)
+check('empty search returns all 175', searchLeagues('').length, 175)
+// Compare limits: 2 free, up to 4 Scout, up to 8 Agency.
+check('compare max is 8 leagues', MAX_COMPARE_LEAGUES, 8)
+check(
+  'compare tiers by column are free/free/Scout/Scout/Agency×4',
+  JSON.stringify([0, 1, 2, 3, 4, 5, 6, 7].map(tierForCompareColumn)),
+  JSON.stringify([null, null, 'Scout', 'Scout', 'Agency', 'Agency', 'Agency', 'Agency']),
+)
+check(
+  'compare rows exist for captured and blocked leagues alike',
+  compareRowsFor(captured[0]).length === 10 &&
+    compareRowsFor(blocked[0]).length === 10 &&
+    compareRowsFor(blocked[0]).every(([, v]) => typeof v === 'string' && v.length > 0),
   true,
 )
 

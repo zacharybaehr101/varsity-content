@@ -206,3 +206,18 @@
   .facts { grid-template-columns: 1fr; }
   .name { font-size: 26px; }
 }
+
+.name a:hover { color: var(--brand); }
+
+.viewLink {
+  display: inline-block;
+  margin-top: 14px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.viewLink:hover { text-decoration: underline; }
