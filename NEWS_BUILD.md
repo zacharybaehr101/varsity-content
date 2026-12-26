@@ -20,6 +20,67 @@ untouched; the kinds still classify, they just aren't shown.
 - Reversible in one edit: re-add the toggle + the `item.kind ===
   'announcement'` branch and the announcements return to the feed.
 
+## 2026-12-25: retune shipped as draft PR (Zachary: "Yes, do that")
+The 2026-11-20 retune below sat unshipped while D-II/D-III/NAIA listing
+rollouts took precedence. Recomputed over the full 1,321 schools
+(1,052 feed items): pre-retune feature 225, announcement 64, preview
+53, game 264, unclear 446; retune alone 248/87/154/342/221. The
+remaining unclear still held obvious feature misses from the smaller
+divisions, so a small same-day addition landed with it: weekly honours
+("of the Week" — 34 items, all Player/Athlete/Rookie of the Week),
+Hall of Fame joins, all-conference teams, result verbs (lifts/sends/
+propels past/over, tops, edges, falling to), "Preview:" anywhere,
+gears up. Final: feature 288, announcement 87, preview 156, game 356,
+unclear 165. 288 items changed kind vs pre-retune; 281 came out of
+unclear, and of the 7 previously-classified changes five are
+corrections (Iona signing → announcement, Missouri Southern title →
+feature, Texas State away game → preview, two weekly-honours wins →
+feature) and two minor (Albany State "Set for SIAC Champ Morehouse"
+preview → feature on "champ"; UT Tyler "WELCOME HOME" game → preview).
+Categories stay hidden; the visible change is the feature feed growing
+225 → 288 stories. test-news 50/50.
+
+## 2026-11-20: classifier retune (unclear 140 → 13) (Zachary: "retune it")
+The D-I rollout grew the feed to 434 items and left the unclear bucket at
+140 — mostly game results phrased with verbs no rule covered and upcoming
+home games ("Hosts X Saturday", "Travels to…"). New rules in
+`src/lib/news.js`, all verified against a before/after diff over all 434
+items (130 items changed kind; only 3 were previously classified, and all
+three are corrections — Iona signing → announcement, Missouri Southern
+title win → feature, Texas State away game → preview):
+- GAME: downed, felled, ousted, topped by, drops, setback, loss (noun),
+  comes up short, victory/victories, dooms, clinches, berth, shines,
+  rolls past/to, takes down, bests/besting, soars past, victorious,
+  season comes to an end, finish top N, finish campaign/season,
+  Nth-place finish.
+- PREVIEW: "Preview:" lead, "… Preview" tail, hosts, welcomes (qualified
+  — "Welcome to Mizzou Athletics" is a brand line, not a game),
+  travels, heads to, visits, begins/opens/closes/continues (qualified to
+  tournament/season/road/against), faces, battles, starts, concludes,
+  "look to", wraps up, to compete, competes at, showdown, shootout,
+  matchup, trip to, home opener, game day, game information, countdown
+  to kickoff, plays for, rivalry N.
+- FEATURE: "champs", "captures title", "of (the) Year", "Cy Young",
+  "Play of the Week", "record breaking" (space variant),
+  "surpasses/shatters … record", "program records", "season in review",
+  "shared history", "sets an example", "retirement".
+- ANNOUNCE: bare "announces"/"announced", signing class/period,
+  "signs … for/to", "adds … to class/roster/program/team", ticket
+  offers, streaming platform, traffic plan, commitment, "coming to",
+  "partners with", "named … partner".
+- Deliberately NOT added (they did more harm than good in the diff):
+  bare "slate" (stole "Road Slate"/"Weekend Slate" results and previews),
+  "team stores" (promoted merch-promo hero copy above real game
+  headlines), bare "welcomes" (see above).
+- Counts now (434): feature 121, announcement 72, preview 101, game
+  127, unclear 13. The page is unchanged except the capture note, which
+  is dynamic: "121 stories from 434 schools". The 13 unclear are brand
+  slogans, promo CTAs and unreadable headlines (see test-news.mjs).
+- Verified: news 49/49 (4 new spot checks), school-page 320/320,
+  my-ideas 23/23, mobile-nav 30/30, test-ideas exit 0, build passes,
+  headless check of /news at 1280px shows 121 stories, no toggle,
+  no kind tags.
+
 Built 2026-11-14 in the local clone at `~/workspace/varsity-content-build`
 (repo `zacharybaehr101/varsity-content`, main, HEAD `7286d6aa`, 2026-06-04,
 on top of the idea-search UI and My Ideas from `IDEA_SEARCH_BUILD.md` /
