@@ -50,6 +50,9 @@ import { schools } from '../src/data/schools.js'
 import { themeFor, emphasisFor, pillarSignals, ideasFromSchool } from '../src/lib/schoolPage.js'
 import { ideaFromEvidence, getIdeaByKey } from '../src/lib/ideas.js'
 import { liveNotes, getLiveNotes } from '../src/data/liveNotes.js'
+import {
+  pillarsBySchoolId, getPillars, PILLAR_CAPTURE_DATE, PILLAR_KEYS,
+} from '../src/data/pillars.js'
 
 let passed = 0
 let failed = 0
@@ -362,6 +365,58 @@ check('page uses the lightbulb save button', page.includes('IdeaSaveButton'), tr
     getIdeaByKey(1, blockKeys[1], schools).evidenceSource, 'Strengths')
   check('legacy key still migrates as before',
     getIdeaByKey(1, '1-from-the-audit', schools).evidenceSource, 'What We Love')
+}
+
+// --- pillar-page deep dive Wave 1 (src/data/pillars.js) -----------------------
+// 20 schools × 4 pillars, captured 2026-12-25. Counts must match the Wave 1
+// report recount: 72 captured / 8 captured-in-part / 0 blocked / 0 absent;
+// ticket pricing shown 11/20; giving tiers dollars 6 / named 4 / none 10.
+{
+  const ids = Object.keys(pillarsBySchoolId).map(Number)
+  check('pillar deep dive covers exactly 20 schools', ids.length, 20)
+  check('pillar capture date', PILLAR_CAPTURE_DATE, '2026-12-25')
+  check('pillar school ids all exist in schools.js',
+    ids.filter((id) => !schools.some((s) => s.id === id)).length, 0)
+  check('pillar domains match schools.js urls',
+    ids.filter((id) => pillarsBySchoolId[id].domain !== schools.find((s) => s.id === id).url).length, 0)
+  const all = ids.flatMap((id) => PILLAR_KEYS.map((k) => pillarsBySchoolId[id].pillars[k]))
+  check('pillar count is 80', all.length, 80)
+  check('pillars captured', all.filter((p) => p.status === 'captured').length, 72)
+  check('pillars captured-in-part', all.filter((p) => p.status === 'captured-in-part').length, 8)
+  check('pillars blocked', all.filter((p) => p.status === 'blocked').length, 0)
+  check('pillars absent', all.filter((p) => p.status === 'absent').length, 0)
+  check('every captured-in-part pillar has a blockedNote',
+    all.filter((p) => p.status === 'captured-in-part' && !(p.blockedNote || '').trim()).length, 0)
+  check('every pillar has emphasis, evidence, and a steal',
+    all.filter((p) => !(p.emphasis || '').trim() || !p.evidence.length || !(p.steal || '').trim()).length, 0)
+  check('ticket pricing shown count is 11',
+    ids.filter((id) => pillarsBySchoolId[id].pillars.tickets.pricingShown).length, 11)
+  const tiers = ids.map((id) => pillarsBySchoolId[id].pillars.support.givingTiers)
+  check('giving tiers with dollars', tiers.filter((t) => t === 'dollars').length, 6)
+  check('giving tiers named-no-dollars', tiers.filter((t) => t === 'named-no-dollars').length, 4)
+  check('giving tiers none', tiers.filter((t) => t === 'none').length, 10)
+  const nilCounts = {}
+  for (const id of ids) {
+    const n = pillarsBySchoolId[id].pillars.support.nilPresence
+    nilCounts[n] = (nilCounts[n] || 0) + 1
+  }
+  check('NIL taxonomy matches the report recount',
+    JSON.stringify(Object.entries(nilCounts).sort()),
+    JSON.stringify(Object.entries({
+      marketplace: 8, agency: 1, collective: 2, 'policy-only': 3,
+      'announcements-only': 2, 'none-found': 2, 'dead-route': 1, blank: 1,
+    }).sort()))
+  // No score/ranking language anywhere in the pillar strings. ("grade
+  // band" for youth groups and "placeholder-grade" are report wording,
+  // not a grade assigned to a school, so bare "grade" is not banned.)
+  const pillarText = JSON.stringify(pillarsBySchoolId)
+  check('no score/ranking language in pillar data',
+    /\b(scores?|scored|rankings?|ranked|graded|grading)\b/i.test(pillarText), false)
+  check('getPillars returns null outside the wave', getPillars(2), null)
+  check('page wires the pillar deep dive section',
+    page.includes('Pillar pages · deep dive') && page.includes('getPillars(school.id)'), true)
+  check('pillar saves carry a pillar source block in the key',
+    page.includes('-pillar-${key}'), true)
 }
 
 console.log(`\n${passed} passed, ${failed} failed`)
