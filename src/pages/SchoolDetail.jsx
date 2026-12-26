@@ -113,14 +113,14 @@ export default function SchoolDetail() {
   const fields = [
     ['Conference', school.conf],
     ['Division', school.div],
-    ['CMS Provider', school.cms],
+    ['CMS Provider', school.cms || '—'],
     ['Primary URL', school.url],
     ['Nav Item Count', school.navCount ?? '—'],
     ['Hero Asset', school.heroAssetType || '—'],
     ['Hero Narrative', school.hero],
     ['Has Live Scoreboard', school.hasScoreboard == null ? '—' : (school.hasScoreboard ? 'Yes' : 'No')],
     ['Scoreboard Position', school.scoreboardPosition || '—'],
-    ['Streaming Platform', school.streaming],
+    ['Streaming Platform', school.streaming || '—'],
     ['Has NIL Link', school.hasNIL ? 'Yes' : 'No'],
     ['Has Tickets CTA', school.hasTickets ? 'Yes' : 'No'],
     ['Has Live Stream Link', school.hasLiveStream ? 'Yes' : 'No'],
@@ -265,7 +265,7 @@ export default function SchoolDetail() {
                 </div>
                 <div className={styles.factItem}>
                   <span className={styles.factLabel}>Streaming platform</span>
-                  <span className={styles.factValue}>{school.streaming}</span>
+                  <span className={styles.factValue}>{school.streaming || '—'}</span>
                 </div>
                 <div className={styles.factItem}>
                   <span className={styles.factLabel}>Hero asset</span>
