@@ -20,6 +20,7 @@ export default function Footer() {
           <div className={styles.col}>
             <div className={styles.colHead}>Product</div>
             <Link to="/index" className={styles.colLink}>The Index</Link>
+            <Link to="/leagues" className={styles.colLink}>Leagues</Link>
             <Link to="/pricing" className={styles.colLink}>Pricing</Link>
             <Link to="/pricing" className={styles.colLink}>Free Access</Link>
           </div>

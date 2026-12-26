@@ -408,3 +408,19 @@
   .ideaBox { flex-direction: column; }
   .heroPrimary { width: 100%; }
 }
+
+/* LEAGUE LIST — featured leagues: 4 across, not stacked */
+.leagueList {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+@media (max-width: 900px) {
+  .leagueList { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .leagueList { grid-template-columns: 1fr; }
+}
