@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { schools } from '../data/schools'
 import SchoolCard from '../components/SchoolCard'
 import styles from './Index.module.css'
@@ -65,6 +65,11 @@ export default function Index() {
       </div>
 
       <div className={styles.container}>
+
+        {/* LEAGUES CROSS-LINK */}
+        <div className={styles.leagueLink}>
+          Looking for leagues &amp; conferences? <Link to="/leagues">See the Leagues &amp; Conferences index →</Link>
+        </div>
 
         {/* TOOLBAR */}
         <div className={styles.toolbar}>
