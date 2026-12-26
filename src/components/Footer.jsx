@@ -12,7 +12,7 @@ export default function Footer() {
           </div>
           <div>
             <div className={styles.name}>VARSITY CONTENT</div>
-            <div className={styles.tagline}>The Collegiate Athletics UX Index</div>
+            <div className={styles.tagline}>See how other programs say it</div>
           </div>
         </div>
 
