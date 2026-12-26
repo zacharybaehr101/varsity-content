@@ -1,4 +1,4 @@
-// Leagues & Conferences index — 175 leagues, conferences and associations.
+// Leagues & Conferences index — 177 leagues, conferences and associations.
 // Source of truth for names/grouping: varsity-league-index-2026-11-30.md.
 // Captured-league evidence: varsity-leagues-wave1/2/3/4-sweep-2026-11-30.md
 // and varsity-leagues-wave5/6/7-sweep-2026-12-01.md (captures dated
@@ -6,12 +6,15 @@
 // 2026-12-01.md (captures dated 2026-12-01), varsity-leagues-wave11-sweep-
 // 2026-12-02.md (captures dated 2026-12-02) and varsity-leagues-wave12/13/
 // 14/15/16/17/18-sweep-2026-12-15.md (captures dated 2026-12-15).
-// 167 captured, 8 blocked (USL Championship; D-II Independent and
+// 169 captured, 8 blocked (USL Championship; D-II Independent and
 // D-III Independent — no league site exists; Chicagoland, California
 // Pacific, Continental, Red River and Wolverine–Hoosier — blank
 // soft-block after human verification), 0 capture-coming — the
-// 175-league index is complete.
-// The sweeps count 174 filed captures plus USL Championship blocked;
+// 177-league index is complete.
+// LOVB and Major League Volleyball (MLV, formerly Pro Volleyball
+// Federation) added 2026-12-25 (wave 19, varsity-leagues-additions-
+// 2026-12-25.md). The sweeps count 174 filed captures plus USL
+// Championship blocked;
 // the seven blocked investigations are recorded here as blocked, not
 // captured, since there is no site content to capture.
 // Steals are { tag, text } where tag is one of story / promotion / video /
@@ -6431,5 +6434,69 @@ export const leagues = [
     "subgroup": "NAIA",
     "status": "blocked",
     "blockedNote": "Could not be captured 2026-12-15: assigned whacsports.com does not resolve; live domain whac.net blank soft-block after human verification (gate solved twice, then blank /landing/index and /landing/headlines-featured on every route). Homepage and all five pillars blocked, not absent; nothing invented."
+  },
+  {
+    "id": 176,
+    "name": "LOVB (League One Volleyball)",
+    "group": "us",
+    "status": "captured",
+    "captureDate": "2026-12-25",
+    "wave": 19,
+    "domain": "lovb.com",
+    "heroVerdict": "story-led",
+    "tickets": "broken menu door — Tickets → tickets.lovb.com does not resolve; working Season Memberships page for 10 teams (no pricing) + per-match Buy Tickets on Schedule, no prices shown",
+    "streaming": "USA Network Match of the Week; ESPN+ (36 matches); Yahoo! Sports, Fandango Stream (23 matches) and YouTube free — partner named per match on Schedule",
+    "shop": "external Shopify shop.lovb.com — Shop by Team, replica jerseys $50.00 USD, free shipping on orders $75+",
+    "fantasy": "absent — no fantasy game found; Season Memberships + free LOVB Insider email program",
+    "social": "footer only — X, YouTube, TikTok, Instagram, Facebook icons",
+    "heroCopy": "A New Era of LOVB Begins: 2026-27 Season Preview",
+    "cms": null,
+    "breakage": "ticker still says \"SIX VIBRANT TEAMS / ONE NEW LEAGUE\" against \"10 pro teams\" copy on the same homepage; Standings and Statistics menu doors land on \"Ball Out!\" error page (working /2027/standings and /2027/league-statistics found via search only); tickets.lovb.com DNS dead; \"A New Chapter Begin\" typo on Watch",
+    "steals": [
+      {
+        "tag": "promotion",
+        "text": "A named weekly tentpole — \"LOVB Match of the Week\" on a fixed Wednesday night, repeated on Schedule and in the How to Watch partner copy — gives one appointment window a broadcast identity."
+      },
+      {
+        "tag": "feature",
+        "text": "Put the watch door inside every fixture card (\"Watch Live On\" / \"Watch Replay On\" with the partner named per match) so the schedule itself answers where to watch, instead of sending fans to a separate guide."
+      },
+      {
+        "tag": "commercial",
+        "text": "Lead the shop with \"Shop by Team\" identity tiles and replica jerseys at a flat \"$50.00 USD\", using the persistent Shop pill on every page."
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "name": "Major League Volleyball (MLV)",
+    "group": "us",
+    "status": "captured",
+    "captureDate": "2026-12-25",
+    "wave": 19,
+    "domain": "mlvb.com",
+    "heroVerdict": "brand",
+    "tickets": "route-to-clubs — Ticketing Center tiles out to 12 club doors, no prices at league level; BUY TICKETS on only a subset of schedule cards",
+    "streaming": "NBC/Peacock/NBCSN, ESPN platforms (ESPN+ Match of the Week), CBS Sports Network, ION, Scripps Sports and YouTube — 134 national broadcasts claimed, no prices stated",
+    "shop": "external Shopify shopmlv.com — 2027 team apparel, hoodies $40.00, T-shirts $21.00, premium REN Athletics oversized hoodie $110.00",
+    "fantasy": "absent — no fantasy game or membership door found",
+    "social": "header + footer icons — Facebook, X, Instagram, YouTube, TikTok",
+    "heroCopy": "SEE YOU IN THE MAJORS",
+    "cms": "SportsEngine",
+    "breakage": "formerly Pro Volleyball Federation — provolleyball.com redirects to mlvb.com, PVF branding replaced by MLV throughout; standings default to 2027 \"No standings to display\" while stats default to stale \"2026 MLV Regular Season\"; schedule start times largely \"TBA\" with no team or month filter; duplicated \"more more\" in How to Watch copy; SYITM hat sold at /products/mlv-2027-crew-socks",
+    "steals": [
+      {
+        "tag": "feature",
+        "text": "A single \"How to Watch\" page that turns a fragmented rights map into named weekly rituals — \"THURSDAY NIGHT RIVALRIES\", \"SUNDAY SHOWDOWNS\", \"FRIDAY NIGHTS ALL SEASON LONG\" — each with a \"How do I get …?\" door."
+      },
+      {
+        "tag": "commercial",
+        "text": "An off-season rebrand drop: \"2027 MLV Team Apparel Available Now!\" with uniform $40.00 hoodies / $21.00 T-shirts across every club plus one premium $110.00 designer line."
+      },
+      {
+        "tag": "promotion",
+        "text": "\"ADD TO CALENDAR\" on every fixture card paired with the watch-platform logo on the same card, so the schedule itself is the reminder and tune-in surface."
+      }
+    ]
   }
 ]

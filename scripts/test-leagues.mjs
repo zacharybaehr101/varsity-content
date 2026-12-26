@@ -1,7 +1,7 @@
 // Verification for the Leagues & Conferences index (node scripts/test-leagues.mjs).
 //
 // Source of truth for names/grouping: varsity-league-index-2026-11-30.md
-// (175 leagues: US pro 19, International & individual 26, Emerging 8,
+// (177 leagues: US pro 21, International & individual 26, Emerging 8,
 // College 122 — associations 2, D-I 32, D-II 24, D-III 44, NAIA 20).
 // Captured-league evidence: varsity-leagues-wave1/2/3/4-sweep-2026-11-30.md
 // and varsity-leagues-wave5/6/7-sweep-2026-12-01.md
@@ -14,11 +14,12 @@
 // D-III Independent (no league site) and Chicagoland, California
 // Pacific, Continental, Red River and Wolverine–Hoosier (blank
 // soft-block) blocked. Index complete: 167 captured, 8 blocked,
-// 0 coming.)
+// 0 coming. LOVB + Major League Volleyball added 2026-12-25 as wave 19:
+// 169 captured, 8 blocked, 0 coming of 177.)
 //
 // Rules enforced here:
-// - 175 records, ids 1–175 contiguous, groups/subgroups sum to 175.
-// - Captured 167 + blocked 8 + coming 0.
+// - 177 records, ids 1–177 contiguous, groups/subgroups sum to 177.
+// - Captured 169 + blocked 8 + coming 0.
 // - No duplicate (name, subgroup) pairs. ("Independent" is legitimately
 //   the index's literal name for both the D-II and the D-III independent
 //   entries, so uniqueness is on the pair, not the bare name.)
@@ -60,16 +61,16 @@ const TAGS = new Set(['story', 'promotion', 'video', 'social', 'feature', 'comme
 const EVIDENCE_FIELDS = ['domain', 'heroVerdict', 'heroCopy', 'cms', 'tickets', 'streaming', 'shop', 'fantasy', 'social', 'breakage', 'steals']
 
 // --- Shape -----------------------------------------------------------------
-check('total leagues', leagues.length, 175)
+check('total leagues', leagues.length, 177)
 check(
-  'ids 1–175 contiguous',
-  JSON.stringify(leagues.map((l) => l.id)) === JSON.stringify(Array.from({ length: 175 }, (_, i) => i + 1)),
+  'ids 1–177 contiguous',
+  JSON.stringify(leagues.map((l) => l.id)) === JSON.stringify(Array.from({ length: 177 }, (_, i) => i + 1)),
   true,
 )
 
 // --- Groups ----------------------------------------------------------------
 const byGroup = (g) => leagues.filter((l) => l.group === g).length
-check('US pro leagues', byGroup('us'), 19)
+check('US pro leagues', byGroup('us'), 21)
 check('International leagues', byGroup('intl'), 26)
 check('Emerging leagues', byGroup('emerging'), 8)
 check('College leagues', byGroup('college'), 122)
@@ -82,13 +83,13 @@ check('College NAIA', bySubgroup('NAIA'), 20)
 
 // --- Statuses ---------------------------------------------------------------
 const byStatus = (s) => leagues.filter((l) => l.status === s).length
-check('captured leagues', byStatus('captured'), 167)
+check('captured leagues', byStatus('captured'), 169)
 check('blocked leagues', byStatus('blocked'), 8)
 check('coming leagues', byStatus('coming'), 0)
 
 // --- Uniqueness -------------------------------------------------------------
 const pairs = leagues.map((l) => `${l.name}::${l.subgroup || ''}`)
-check('no duplicate (name, subgroup) pairs', new Set(pairs).size, 175)
+check('no duplicate (name, subgroup) pairs', new Set(pairs).size, 177)
 // The one legitimate shared name: "Independent" in D-II and D-III.
 check(
   '"Independent" appears once per subgroup',
@@ -104,7 +105,7 @@ check(
   true,
 )
 check(
-  'every captured record has captureDate 2026-11-30 (waves 1–4), 2026-12-01 (waves 5–10), 2026-12-02 (wave 11) or 2026-12-15 (waves 12–18) and a wave 1–18',
+  'every captured record has captureDate 2026-11-30 (waves 1–4), 2026-12-01 (waves 5–10), 2026-12-02 (wave 11) or 2026-12-15 (waves 12–18) or 2026-12-25 (wave 19) and a wave 1–19',
   captured.every(
     (l) =>
       (l.wave <= 4
@@ -113,16 +114,18 @@ check(
           ? l.captureDate === '2026-12-01'
           : l.wave === 11
             ? l.captureDate === '2026-12-02'
-            : l.captureDate === '2026-12-15') &&
+            : l.wave <= 18
+              ? l.captureDate === '2026-12-15'
+              : l.captureDate === '2026-12-25') &&
       l.wave >= 1 &&
-      l.wave <= 18,
+      l.wave <= 19,
   ),
   true,
 )
 check(
-  'captured waves are 10/10/10/9/10/10/10/10/10/10/9/10/10/10/10/6/9/4 (waves 11/16/17/18 have blocked records)',
-  JSON.stringify([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18].map((w) => captured.filter((l) => l.wave === w).length)),
-  JSON.stringify([10, 10, 10, 9, 10, 10, 10, 10, 10, 10, 9, 10, 10, 10, 10, 6, 9, 4]),
+  'captured waves are 10/10/10/9/10/10/10/10/10/10/9/10/10/10/10/6/9/4/2 (waves 11/16/17/18 have blocked records)',
+  JSON.stringify([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19].map((w) => captured.filter((l) => l.wave === w).length)),
+  JSON.stringify([10, 10, 10, 9, 10, 10, 10, 10, 10, 10, 9, 10, 10, 10, 10, 6, 9, 4, 2]),
 )
 check(
   'every captured record has 3–5 steals, all with allowed tags',
@@ -177,12 +180,12 @@ check(
 // --- Redesign: detail pages, highlights, search, compare --------------------
 // Every league resolves to a detail page record (/league/:id).
 check(
-  'all 175 league ids resolve for detail pages',
-  leagues.every((l) => leagueById(l.id) === l) && leagueById(176) === null,
+  'all 177 league ids resolve for detail pages',
+  leagues.every((l) => leagueById(l.id) === l) && leagueById(178) === null,
   true,
 )
 // Highlights: captured only, three distinct, 50 words or less each.
-check('highlight pool is captured leagues only', capturedLeagues.length, 167)
+check('highlight pool is captured leagues only', capturedLeagues.length, 169)
 check(
   'every captured highlight is 50 words or less (name + category + first steal)',
   capturedLeagues.every((l) => highlightWordCount(l) <= 50),
@@ -206,7 +209,7 @@ check(
 check('search "naia" finds 20 conferences + the association', searchLeagues('naia').length, 21)
 check('search "division i" finds D-I (and D-II/D-III via substring rules)', searchLeagues('division i').length >= 32, true)
 check('search by name fragment finds NFL', searchLeagues('nfl').some((l) => l.name === 'NFL'), true)
-check('empty search returns all 175', searchLeagues('').length, 175)
+check('empty search returns all 177', searchLeagues('').length, 177)
 // Compare limits: 2 free, up to 4 Scout, up to 8 Agency.
 check('compare max is 8 leagues', MAX_COMPARE_LEAGUES, 8)
 check(
@@ -222,12 +225,12 @@ check(
   true,
 )
 
-// Similar leagues: eight peer groups, counts sum to 175, every league in
+// Similar leagues: eight peer groups, counts sum to 177, every league in
 // exactly one group, peers exclude self and stay inside the group.
 check(
-  'peer group counts are 19/26/8/32/24/44/20/2 and sum to 175',
-  JSON.stringify(peerGroupCounts().map((g) => g.count)) === JSON.stringify([19, 26, 8, 32, 24, 44, 20, 2]) &&
-    peerGroupCounts().reduce((sum, g) => sum + g.count, 0) === 175,
+  'peer group counts are 21/26/8/32/24/44/20/2 and sum to 177',
+  JSON.stringify(peerGroupCounts().map((g) => g.count)) === JSON.stringify([21, 26, 8, 32, 24, 44, 20, 2]) &&
+    peerGroupCounts().reduce((sum, g) => sum + g.count, 0) === 177,
   true,
 )
 check(
@@ -244,11 +247,11 @@ check(
   true,
 )
 check(
-  'similarLeagues excludes self, stays in-group, captured first (NFL peers = 18 US pro)',
+  'similarLeagues excludes self, stays in-group, captured first (NFL peers = 20 US pro)',
   (() => {
     const nfl = leagues.find((l) => l.name === 'NFL')
     const peers = similarLeagues(nfl)
-    if (peers.length !== 18 || peers.some((l) => l.id === nfl.id)) return false
+    if (peers.length !== 20 || peers.some((l) => l.id === nfl.id)) return false
     if (!peers.every((l) => peerGroupFor(l).id === 'us-pro')) return false
     const acc = leagues.find((l) => l.name === 'ACC')
     if (similarLeagues(acc).length !== 31) return false

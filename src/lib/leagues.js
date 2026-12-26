@@ -30,7 +30,7 @@ export function leagueById(id) {
 
 // --- Similar leagues (peer groups) -------------------------------------------
 // Eight peer groups derived from group/subgroup: every league belongs to
-// exactly one, and the counts sum to 175 (enforced in test-leagues).
+// exactly one, and the counts sum to 177 (enforced in test-leagues).
 // "Browse similar leagues" chips on /leagues and the "Similar leagues"
 // section on /league/:id both read from here.
 
