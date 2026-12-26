@@ -16,45 +16,49 @@
 // Proof track examples: Dickinson (record chase), Cincinnati (coach
 // extension), Mount Marty (All-American), WVU Tech (freshman) → feature.
 //
-// Counts below are the verified counts over the 709-school capture
-// (148 audited + the 561 capture-only schools: the 8 ASUN proof schools
-// plus the 278-school D-I rollout of Nov 20–21, 2026, plus the 275-school
-// D-II rollout of Nov 20, 2026).
-// If the data changes, these fail loudly on purpose.
+// Counts below are the verified counts over the full 1,321-school list
+// (1,052 schools with a quoted headline produce a feed item; 210 D-III +
+// 59 NAIA schools have none). If the data changes, these fail loudly on
+// purpose.
 //
-// The 278 rollout schools classify as: feature 20, announcement 33,
-// preview 24, game 74, unclear 135. The unclear bucket is large because
-// most capture-only headlines are game recaps phrased in ways no rule
-// covers ("FALLS TO", "TOPS", berth announcements, ticket promos) —
-// pre-existing classifier behaviour, not retuned in the rollout.
+// Classifier retuned 2026-11-20 (built then, shipped 2026-12-25 on
+// Zachary's word): the D-I rollout had left the unclear bucket at 140 of
+// 434 — mostly game results phrased with verbs no rule covered (downed,
+// felled, topped by, clinches…) and upcoming home games ("Hosts X
+// Saturday", "Travels to…"). New GAME/PREVIEW patterns cover those
+// phrasings; new FEATURE patterns cover title/award phrasings ("champs",
+// "captures title", "of the Year", "record breaking",
+// "surpasses/shatters record"). At 434 that took unclear 140 → 13.
 //
-// The 275 D-II schools classify as: feature 16, announcement 4,
-// preview 18, game 115, unclear 122. Same pattern as D-I, heavier on
-// game: D-II heroes are overwhelmingly game recaps ("WINS", "FALLS TO",
-// "TOPS", "DOWNS", sweeps and upsets) that the game rules mostly do
-// cover — 115 land as game — while the remaining 122 are phrased in
-// ways no rule covers (berth announcements, "SOAR PAST", "SHINES AT",
-// ticket promos, sponsor/award lines). The unclear bucket saying
-// "needs a human look" is the honest output; no retune in this rollout.
+// At the full 1,321 (1,052 feed items) the pre-retune classifier gave
+// feature 225, announcement 64, preview 53, game 264, unclear 446; the
+// retune alone gives 248/87/154/342/221. A small same-day addition for
+// D-II/D-III/NAIA phrasings — weekly honours ("Player of the Week", 34
+// items), Hall of Fame joins, all-conference teams, lifts/sends past,
+// tops, edges, falling to, "Preview:" anywhere, gears up — lands at
+// feature 288, announcement 87, preview 156, game 356, unclear 165.
+// 288 items changed kind vs pre-retune; 281 came out of unclear and the
+// 7 previously-classified changes are corrections bar two minor ones
+// (Albany State "Set for SIAC Champ Morehouse" preview → feature on
+// "champ"; UT Tyler "WELCOME HOME" game → preview on "welcomes…home").
+// The feed stays feature-only, so only the new FEATURE patterns change
+// what visitors see: 225 → 288 feature stories.
 //
-// The 8 ASUN schools classify as: feature 1 (FGCU — its "By The Numbers"
-// strip beats the championship-run headline), announcement 2 (Stetson
-// schedule announcement; West Florida season-ticket on-sale),
-// game 2 (Jacksonville result; Lipscomb "WINS THREE AWARDS" — the wins
-// verb reads as a result), unclear 3 (Bellarmine, Queens, North Florida).
+// The 8 ASUN schools classify as: feature 2 (FGCU — its "By The Numbers"
+// strip beats the championship-run headline; North Florida — "Surpasses
+// Program Record"), announcement 2 (Stetson schedule announcement;
+// West Florida season-ticket on-sale), preview 2 (Bellarmine "RETURNS
+// HOME TO HOST", Queens "Welcome Familiar Foe"), game 2 (Jacksonville
+// result; Lipscomb "WINS THREE AWARDS" — the wins verb reads as a result).
 //
-// The 7 new schools classify as: feature 2 (Rogers State academic
-// honours, Washburn conference title), preview 1 (Central Oklahoma —
-// its hero copy "Broncho Football Prepares for Opener" beats the
-// headline staff addition, the same best-candidate behaviour as
-// Baylor), game 1 (Missouri Southern sweep), unclear 3 (Alabama
-// "Secures Top-Seed Berth" — a berth announcement no rule covers;
-// Central Missouri "Shines At National Preview Meet" — a result
-// verb at an event named a preview meet; Newman "Soar Past Opponent"
-// — a result verb the game rules do not list). The unclear bucket
-// saying "needs a human look" is the honest output for all three;
-// adding a "soar past" game rule is a possible future tweak, not
-// part of the add-schools change.
+// The 7 restored audited schools classify as: feature 3 (Rogers State
+// academic honours, Washburn conference title, Missouri Southern
+// "Capture Regional Crown"), preview 1 (Central Oklahoma — its hero
+// copy "Broncho Football Prepares for Opener" beats the headline staff
+// addition, the same best-candidate behaviour as Baylor), game 3
+// (Alabama "Secures Top-Seed Berth" — the berth game rule; Central
+// Missouri "Shines At National Preview Meet" — the shines game rule;
+// Newman "Soar Past Opponent" — the soar-past game rule), unclear 0.
 
 import { readFileSync } from 'node:fs'
 import { schools } from '../src/data/schools.js'
@@ -115,12 +119,19 @@ check('Clemson feed item → feature (headline title beats hero signing)', feedK
 check('Baylor feed item → announcement (hero ticket ad beats postgame headline)', feedKind('Baylor Bears'), 'announcement')
 check('Fort Hays feed item → preview (headline preview beats hero result line)', feedKind('Fort Hays State Tigers'), 'preview')
 check('Central Oklahoma feed item → preview (hero copy "Prepares for Opener" beats headline staff addition)', feedKind('Central Oklahoma Bronchos'), 'preview')
-check('Missouri Southern feed item → game (sweep headline)', feedKind('Missouri Southern Lions'), 'game')
+check('Missouri Southern feed item → feature ("Capture Regional Crown" title win)', feedKind('Missouri Southern Lions'), 'feature')
 check('Rogers State feed item → feature (postseason academic honours)', feedKind('Rogers State Hillcats'), 'feature')
 check('Washburn feed item → feature (conference title)', feedKind('Washburn Ichabods'), 'feature')
-check('Alabama feed item → unclear (berth announcement, no rule matches)', feedKind('Alabama Crimson Tide'), 'unclear')
-check('Central Missouri feed item → unclear (result verb at a "Preview Meet")', feedKind('Central Missouri Mules'), 'unclear')
-check('Newman feed item → unclear ("soar past" is not a game rule)', feedKind('Newman Jets'), 'unclear')
+check('Alabama feed item → game (berth result, "berth" game rule)', feedKind('Alabama Crimson Tide'), 'game')
+check('Central Missouri feed item → game ("Shines" result verb)', feedKind('Central Missouri Mules'), 'game')
+check('Newman feed item → game ("soar past" game rule)', feedKind('Newman Jets'), 'game')
+
+// --- Retune spot checks (2026-11-20, shipped 2026-12-25) ---------------------
+check('Iona feed item → announcement (signing period)', feedKind('Iona Gaels'), 'announcement')
+check('Texas State feed item → preview ("Travels to" away game)', feedKind('Texas State Bobcats'), 'preview')
+check('South Carolina State feed item → feature ("Capturing Third Straight MEAC Title")', feedKind('South Carolina State Bulldogs'), 'feature')
+check('Stephen F. Austin feed item → feature ("SLC CHAMPS")', feedKind('Stephen F. Austin Lumberjacks'), 'feature')
+check('Alfred feed item → feature ("Player of the Week" weekly honours)', feedKind('Alfred University'), 'feature')
 
 // --- Sport normalisation ----------------------------------------------------
 check("normalizeSport('Track & field')", normalizeSport('Track & field'), 'Track & Field')
@@ -135,13 +146,13 @@ const counts = newsCounts()
 check('feed items (schools with a quoted headline)', feed.length, 1052)
 check('feed schoolIds are unique', new Set(feed.map((i) => i.schoolId)).size, 1052)
 check('total schools', counts.total, 1321)
-check('feature items', counts.feature, 225)
-check('announcement items', counts.announcement, 64)
-check('preview items', counts.preview, 53)
-check('game items', counts.game, 264)
-check('unclear items', counts.unclear, 446)
+check('feature items', counts.feature, 288)
+check('announcement items', counts.announcement, 87)
+check('preview items', counts.preview, 156)
+check('game items', counts.game, 356)
+check('unclear items', counts.unclear, 165)
 const unclear = feed.filter((i) => i.kind === 'unclear').map((i) => i.schoolName).sort()
-check('unclear items are the 446 the classifier has no rule for', JSON.stringify(unclear), JSON.stringify(["Abilene Christian Wildcats","Air Force Falcons","Alabama A&M Bulldogs","Alabama Crimson Tide","Alaska Fairbanks Nanooks","Albany Great Danes","Albertus Magnus College","Alcorn State Braves","Alfred University","Allen Yellow Jackets","American Eagles","Anderson University (Indiana)","Andrew College","Angelo State Rams","Arizona Christian University","Arkansas Baptist College","Arkansas State Red Wolves","Arkansas-Monticello Boll Weevils","Arkansas–Fort Smith Lions","Army Black Knights","Auburn Montgomery Warhawks","Averett University","Avila University","Azusa Pacific University","Babson College","Bard College","Barry Buccaneers","Belhaven University","Bellarmine Knights","Bellevue University","Bethel College (KS)","Bethel University (TN)","Binghamton Bearcats","Biola Eagles","Blue Mountain Christian University","Bluefield State Big Blue","Bowling Green Falcons","Bradley Braves","Brenau University","Brescia University","Brewton–Parker Christian University","Bridgewater State University","Brown Bears","Bucknell Bison","Buffalo State University","CSU Bakersfield Roadrunners","CSUN Matadors","Cairn University","Cal Poly Mustangs","Cal State Dominguez Hills Toros","Cal State East Bay Pioneers","Cal State LA Golden Eagles","Caldwell Cougars","California Baptist Lancers","California Lutheran University","Calumet College of St. Joseph (CCSJ)","Canisius Golden Griffins","Capital University","Carroll College","Carroll University","Carson–Newman Eagles","Cedarville Yellow Jackets","Centenary University (NJ)","Central Arkansas Bears","Central Baptist College","Central Methodist University","Central Missouri Mules","Chadron State Eagles","Chaminade Silverswords","Charleston Southern Buccaneers","Charlotte 49ers","Chattanooga Mocs","Chowan Hawks","Claflin Panthers","Clark University","College of Charleston Cougars","College of the Ozarks","Colorado Christian Cougars","Colorado Mesa Mavericks","Colorado State Rams","Columbia College (MO)","Columbus State Cougars","Concord Mountain Lions","Concordia Irvine Golden Eagles","Concordia–St. Paul Golden Bears","Converse Valkyries","Corban University","Cottey College","Covenant College","Culver–Stockton College","Curry College","Davis & Elkins Senators","Delta State Statesmen","Detroit Mercy Titans","Dickinson State University","Dillard University","Dominican Penguins","Dominican University New York Chargers","Drew University","Drury Panthers","Earlham College","East Carolina Pirates","East Stroudsburg Warriors","East Tennessee State Buccaneers","East Texas A&M Lions","East Texas Baptist University","Eastern Connecticut State University","Eastern Illinois Panthers","Eastern Oregon University","Eckerd Tritons","Elizabeth City State Vikings","Elizabethtown College","Embry-Riddle Eagles","Emmanuel Lions","Emory & Henry Wasps","Emory University","Evangel University","Evansville Purple Aces","Fairfield Stags","Faulkner University","Fayetteville State Broncos","Felician Golden Falcons","Findlay Oilers","Fisk University","Florida A&M Rattlers","Florida Atlantic Owls","Florida College","Florida National University","Florida Tech Panthers","Framingham State University","Francis Marion Patriots","Franciscan University of Steubenville","Fresno State Bulldogs","Furman Paladins","Gardner-Webb Runnin' Bulldogs","Georgetown College","Georgian Court Lions","Goldey-Beacom Lightning","Gordon College","Grand Canyon Lopes","Green Bay Phoenix","Gwynedd Mercy University","Harding Bisons","Hartwick College","Hawai'i Hilo Vulcans","Hawai'i Pacific Sharks","Hawaii Rainbow Warriors","Hendrix College","Hesston College","High Point Panthers","Hilbert College","Hillsdale Chargers","Holy Family University","Houston Christian Huskies","Howard Bison","Howard Payne University","Hunter College","Huston–Tillotson University","Idaho State Bengals","Illinois Springfield Prairie Stars","Incarnate Word Cardinals","Indiana PA Crimson Hawks","Indiana University South Bend (IU South Bend)","Indianapolis Greyhounds","Jamestown Jimmies","Johnson & Wales University Charlotte","Johnson & Wales University Providence","Johnson University","Judson University","Kansas City Roos","Keene State College","Kentucky State Thorobreds","Kentucky Wesleyan Panthers","Keystone College","King Tornado","La Roche University","La Salle Explorers","La Sierra University","LaGrange College","Lafayette Leopards","Lake Erie Storm","Lake Superior State Lakers","Lander Bearcats","Lane Dragons","Le Moyne Dolphins","LeTourneau University","Lebanon Valley College","Lesley University","Lewis Flyers","Lewis–Clark State College","Liberty Flames","Lincoln Lions","Lindenwood Lions","Louisiana Christian University","Louisiana Tech Bulldogs","Loyola Chicago Ramblers","Loyola Maryland Greyhounds","Loyola Marymount Lions","Loyola University New Orleans","Lubbock Christian Chaparrals","Lynn Fighting Knights","MSU Moorhead Dragons","Malone Pioneers","Mansfield Mountaineers","Maranatha Baptist University","Marian University (Indiana)","Marietta College","Marist Red Foxes","Mars Hill Lions","Maryland Eastern Shore Hawks","Marymount University","Marywood University","McKendree Bearcats","McNeese Cowboys","Memphis Tigers","Menlo Oaks","Mercer Bears","Mercyhurst Lakers","Messiah University","Methodist University","Miami RedHawks","Michigan Tech Huskies","Miles Golden Bears","Milligan University","Milwaukee Panthers","Minnesota Crookston Golden Eagles","Misericordia University","Missouri Baptist University","Missouri State Bears","Montana Grizzlies","Morehouse Maroon Tigers","Mount Mercy University","NJIT Highlanders","Navy Midshipmen","Nazareth University","Nelson University","Nevada State University","Nevada Wolf Pack","New England College","New Haven Chargers","New Mexico Lobos","Newman Jets","North Alabama Lions","North Carolina Wesleyan University","North Florida Ospreys","North Georgia Nighthawks","Northeastern Huskies","Northern Arizona Lumberjacks","Northern Colorado Bears","Northern Illinois Huskies","Northern Kentucky Norse","Northern New Mexico College","Northwest University","Northwestern State Demons","Nova Southeastern Sharks","Oakland Golden Grizzlies","Oglethorpe University","Ohio Bobcats","Ohio Wesleyan University","Oklahoma Christian Eagles","Oral Roberts Golden Eagles","Ottawa University","Our Lady of the Lake University","Pacific Tigers","Pacific Union College","Park University","Park University Gilbert","Paul Quinn College","Penn State Abington","Penn State Berks","PennWest California Vulcans","Peru State College","Pfeiffer University","Philander Smith University","Piedmont University","Pitt-Johnstown Mountain Cats","Point Park Pioneers","Portland State Vikings","Post Eagles","Presbyterian Blue Hose","Queens Royals","Quincy Hawks","Quinnipiac Bobcats","Radford Highlanders","Ramapo College","Regis Rangers","Reinhardt University","Rensselaer Polytechnic Institute (RPI)","Rhode Island Rams","Robert Morris Colonials","Rochester Christian University","Roger Williams University","Rollins Tars","Roosevelt Lakers","Rust College","Rutgers University–Newark","SIUE Cougars","SUNY Brockport","SUNY Cobleskill","SUNY Delhi","SUNY Fredonia","SUNY Geneseo","SUNY Morrisville","SUNY Oneonta","SUNY Oswego","SUNY Polytechnic Institute","Sacred Heart Pioneers","Saint Anselm Hawks","Saint Francis University (PA)","Saint John's University","Saint Mary's College (IN)","Saint Mary's Gaels","Saint Michael's Purple Knights","Saint Peter's Peacocks","Sam Houston Bearkats","San Francisco Dons","San Jose State Spartans","Savannah College of Art and Design","Savannah State Tigers","Schreiner University","Seattle Pacific Falcons","Seattle Redhawks","Seton Hill Griffins","Shepherd Rams","Shorter Hawks","Sioux Falls Cougars","Soka University of America","South Carolina State Bulldogs","Southern Arkansas Muleriders","Southern Illinois Salukis","Southern Indiana Screaming Eagles","Southern Jaguars","Southern Nazarene Crimson Storm","Southern University at New Orleans (SUNO)","Southern Utah Thunderbirds","Southern Wesleyan Warriors","Southwestern College","Spring Hill Badgers","St. Cloud State Huskies","St. Lawrence University","St. Mary's Rattlers","St. Thomas Tommies","Stanton University","Stephen F. Austin Lumberjacks","Stephens College","Sterling College","Stevens Institute of Technology","Stony Brook Seawolves","Sul Ross Lobos","Sweet Briar College","Tabor College","Tarleton State Texans","Temple Owls","Tennessee State Tigers","Tennessee Tech Golden Eagles","Tennessee Wesleyan University","Texas A&M International Dustdevils","Texas A&M–Corpus Christi Islanders","Texas Southern Tigers","Texas Tech Red Raiders","Texas Wesleyan University","The Citadel Bulldogs","The Evergreen State College","The Master's University","Tougaloo College","Towson Tigers","Transylvania University","Trevecca Nazarene Trojans","Trinity Western University","Troy Trojans","Truett McConnell University","Truman State Bulldogs","Tulane Green Wave","Tusculum Pioneers","Tuskegee Golden Tigers","UAB Blazers","UC Davis Aggies","UC San Diego Tritons","UIC Flames","UMass Lowell River Hawks","UNC Asheville Bulldogs","UNC Greensboro Spartans","UNLV Rebels","UPR Bayamón","UPR Mayagüez","UPR Río Piedras","UT Arlington Mavericks","UT Martin Skyhawks","UW-River Falls","UW-Stout","UW-Whitewater","Union Bulldogs","Union Commonwealth University","University of British Columbia","University of Health Sciences and Pharmacy in St. Louis","University of La Verne","University of Mary Hardin-Baylor","University of Massachusetts Dartmouth","University of Michigan–Dearborn","University of Minnesota Morris","University of Northwestern Ohio (UNOH)","University of Saint Mary","University of St. Francis","University of Victoria","University of the Southwest","University of the Virgin Islands","Upper Iowa Peacocks","Utah Tech Trailblazers","VMI Keydets","Valdosta State Blazers","Valley City State University","Valparaiso Beacons","Vanguard Lions","Vermont Catamounts","Vermont State University–Johnson","Virginia State Trojans","Virginia Union Panthers","Wagner Seahawks","Wartburg College","Washington and Lee University","Wayland Baptist University","Webster University","Wesleyan College","West Virginia State Yellow Jackets","Westcliff University","Western Connecticut State University","Western Illinois Leathernecks","Western Michigan Broncos","Western New Mexico Mustangs","Western Oregon Wolves","Westfield State University","Westmont Warriors","Wheeling Cardinals","Whitman Blues","Wiley University","William & Mary Tribe","William Woods University","Williams Baptist University","Wilmington Wildcats","Winston-Salem State Rams","Wright State Raiders","Xavier University of Louisiana","York College (CUNY)","York College of Pennsylvania","Young Harris Mountain Lions","Youngstown State Penguins"]))
+check('unclear items are the 165 the classifier has no rule for', JSON.stringify(unclear), JSON.stringify(["Abilene Christian Wildcats","Alabama A&M Bulldogs","Alaska Fairbanks Nanooks","Anderson University (Indiana)","Arkansas–Fort Smith Lions","Averett University","Barry Buccaneers","Bellevue University","Bethel College (KS)","Bethel University (TN)","Bluefield State Big Blue","Brewton–Parker Christian University","Bridgewater State University","Buffalo State University","Cairn University","Cal State East Bay Pioneers","Caldwell Cougars","California Lutheran University","Capital University","Carroll University","Chattanooga Mocs","Chowan Hawks","College of the Ozarks","Columbia College (MO)","Concordia–St. Paul Golden Bears","Corban University","Cottey College","Covenant College","Delta State Statesmen","Drury Panthers","Earlham College","East Texas Baptist University","Eastern Oregon University","Eckerd Tritons","Elizabethtown College","Emmanuel Lions","Emory & Henry Wasps","Emory University","Faulkner University","Fisk University","Florida College","Florida Tech Panthers","Francis Marion Patriots","Franciscan University of Steubenville","Georgian Court Lions","Goldey-Beacom Lightning","Gordon College","Grand Canyon Lopes","Harding Bisons","Hawai'i Hilo Vulcans","Hawai'i Pacific Sharks","Holy Family University","Howard Payne University","Hunter College","Huston–Tillotson University","Indiana PA Crimson Hawks","Johnson & Wales University Charlotte","Johnson & Wales University Providence","Johnson University","Judson University","Kansas City Roos","Kentucky Wesleyan Panthers","King Tornado","LaGrange College","Lake Superior State Lakers","Lander Bearcats","Lane Dragons","Lebanon Valley College","Louisiana Christian University","Loyola Marymount Lions","Lynn Fighting Knights","MSU Moorhead Dragons","Malone Pioneers","Mansfield Mountaineers","Maranatha Baptist University","Marian University (Indiana)","Marietta College","Marywood University","Menlo Oaks","Michigan Tech Huskies","Miles Golden Bears","Milligan University","Minnesota Crookston Golden Eagles","Montana Grizzlies","Navy Midshipmen","Nevada State University","Northern Colorado Bears","Nova Southeastern Sharks","Ohio Wesleyan University","Oklahoma Christian Eagles","Pacific Union College","Park University","Paul Quinn College","Penn State Berks","PennWest California Vulcans","Philander Smith University","Piedmont University","Pitt-Johnstown Mountain Cats","Post Eagles","Ramapo College","Regis Rangers","Rensselaer Polytechnic Institute (RPI)","Roger Williams University","Rollins Tars","Rutgers University–Newark","SUNY Brockport","SUNY Fredonia","SUNY Oneonta","SUNY Polytechnic Institute","Saint Francis University (PA)","Saint John's University","Saint Michael's Purple Knights","Savannah College of Art and Design","Schreiner University","Seattle Pacific Falcons","Shepherd Rams","Sioux Falls Cougars","Soka University of America","Southern Nazarene Crimson Storm","Southern Utah Thunderbirds","Southwestern College","Spring Hill Badgers","St. Cloud State Huskies","St. Lawrence University","Stanton University","Sterling College","Sul Ross Lobos","Sweet Briar College","Tennessee Wesleyan University","Texas Tech Red Raiders","The Evergreen State College","Trevecca Nazarene Trojans","Trinity Western University","Truett McConnell University","Truman State Bulldogs","UPR Bayamón","UPR Mayagüez","UPR Río Piedras","UW-River Falls","Union Bulldogs","University of British Columbia","University of Health Sciences and Pharmacy in St. Louis","University of Mary Hardin-Baylor","University of Massachusetts Dartmouth","University of Minnesota Morris","University of Saint Mary","University of St. Francis","University of Victoria","Vanguard Lions","Vermont State University–Johnson","Virginia Union Panthers","Wartburg College","Washington and Lee University","Wayland Baptist University","Westcliff University","Western Connecticut State University","Westfield State University","Westmont Warriors","Wheeling Cardinals","Whitman Blues","Wiley University","William & Mary Tribe","William Woods University","Wilmington Wildcats","York College of Pennsylvania"]))
 check('feed is A–Z by school', JSON.stringify(feed.map((i) => i.schoolName)) === JSON.stringify([...feed.map((i) => i.schoolName)].sort((a, b) => a.localeCompare(b))), true)
 
 // --- Categories hidden from the page (2026-11-20) ---------------------------

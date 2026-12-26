@@ -26,6 +26,20 @@
 // is the feature angle (team title / record chase), while a scoreline or
 // an opponent result ("St. John's Stuns No. 10 Florida State, 6-5") is
 // a game. That is a deliberate judgment call — see NEWS_BUILD.md.
+//
+// Retuned 2026-11-20: the D-I rollout grew the feed to 434 items and the
+// unclear bucket to 140 — mostly game results phrased with verbs no rule
+// covered (downed, felled, topped by, clinches…) and upcoming home games
+// ("Hosts X Saturday", "Travels to…"). The GAME and PREVIEW patterns added
+// below cover those phrasings. The feed stays feature-only, so only the new
+// FEATURE patterns change what the feed shows.
+//
+// Shipped 2026-12-25 at 1,321 schools (1,052 feed items): unclear
+// 446 → 221 before a small same-day addition for phrasings the D-II /
+// D-III / NAIA rollouts brought in — weekly honours ("Player of the
+// Week", 34 items), Hall of Fame joins, all-conference teams, and a
+// few result/preview verbs (lifts/sends past, tops, edges, gears up).
+// See NEWS_BUILD.md for final counts.
 
 import { schools } from '../data/schools.js'
 import { CAPTURE_DATE } from './ideas.js'
@@ -59,8 +73,13 @@ const FEATURE_AWARD = [
   [/\ball-(sec|big|miaa|east|conference)\b/i, 'award — all-conference honours'],
   [/\bathlete of the year\b/i, 'award — Athlete of the Year'],
   [/\bfinalist\b/i, 'award — finalist'],
-  [/\b(tewaaraton|heisman|hermann trophy|wooden award|naismith|bowerman|brooks wallace)\b/i, 'award — named award (Tewaaraton / Heisman / etc.)'],
+  [/\b(tewaaraton|heisman|hermann trophy|wooden award|naismith|bowerman|brooks wallace|cy young)\b/i, 'award — named award (Tewaaraton / Heisman / etc.)'],
   [/\bmvp\b/i, 'award — MVP'],
+  [/\bof (the )?year\b/i, 'award — of the Year honours'],
+  [/\bplay of the week\b/i, 'award — Play of the Week'],
+  [/\bof the week\b/i, 'award — weekly honours (Player/Athlete of the Week)'],
+  [/\b(joins|joined|enters|elected)\b.*\bhall of fame\b/i, 'award — Hall of Fame'],
+  [/\ball[- ][a-z0-9]+ teams?\b/i, 'award — all-conference team'],
   [/\bacademic\b/i, 'academic honours'],
   [/\bhonor roll\b/i, 'academic — Honor Roll'],
   [/\bgpa\b/i, 'academic — GPA'],
@@ -76,6 +95,7 @@ const FEATURE_COACH = [
   [/\bextends?\b.*\bcoach\b/i, 'coach — extension'],
   [/\bcoach of the year\b/i, 'coach — Coach of the Year'],
   [/\bto retire from coaching\b/i, 'coach — retirement'],
+  [/\bretirement\b/i, 'coach — retirement announcement'],
   [/\bconclude\b.*\bseasons leading\b/i, 'coach — concluding seasons'],
 ]
 
@@ -84,6 +104,10 @@ const FEATURE_RECORD = [
   [/\bbreaks?\b.*\bschool record\b/i, 'record — breaks school record'],
   [/\brecord-setting\b/i, 'record — record-setting'],
   [/\brecord-breaking\b/i, 'record — record-breaking'],
+  [/\brecord breaking\b/i, 'record — record breaking'],
+  [/\bsurpasses?\b.*\b(record|mark)\b/i, 'record — surpasses record'],
+  [/\bshatters?\b.*\brecord\b/i, 'record — shatters record'],
+  [/\bprogram records?\b/i, 'record — program records'],
   [/\bsets?\b.*\bprogram\b.*\brecords?\b/i, 'record — program records'],
   [/\bhistoric\b.*\bthree-title\b/i, 'record — historic three-title'],
   [/\brecord streak\b/i, 'record — record streak'],
@@ -97,6 +121,8 @@ const FEATURE_TITLE = [
   [/\bsecure\b.*\b(crown|title|championship)\b/i, 'team title — secures crown/title'],
   [/\bcrowned\b.*\bchampion/i, 'team title — crowned champions'],
   [/\bcomplete\b.*\brun to secure\b.*\b(crown|title)\b/i, 'team title — perfect run to crown'],
+  [/\bchamps?\b/i, 'team title — champs'],
+  [/\bcaptur\w*\b.*\b(title|championship|crown)\b/i, 'team title — captures title'],
 ]
 
 const FEATURE_OTHER = [
@@ -108,6 +134,9 @@ const FEATURE_OTHER = [
   [/\bupdate from [A-Z][a-z]+ [A-Z][a-z]+\b/, "coach's update column"],
   [/\brepresented on\b.*\bcover\b/i, 'cover feature'],
   [/\bsenior night\b/i, 'senior-night recognition'],
+  [/\bseason in review\b/i, 'retrospective — season in review'],
+  [/\bshared history\b/i, 'profile — shared history'],
+  [/\bset(s)? (an )?example\b/i, 'profile — sets an example'],
 ]
 
 // Categories that lean feature — used only as a fallback, after
@@ -143,6 +172,19 @@ const ANNOUNCE = [
   [/\binformation$/i, 'event information'],
   [/\bleadership change\b/i, 'leadership change'],
   [/\bleaving\b.*\bfor\b/i, 'personnel move — departure'],
+  [/\bannounces?\b/i, 'announcement — announces'],
+  [/\bannounced\b/i, 'announcement — announced'],
+  [/\bsigning class\b/i, 'signing announcement — signing class'],
+  [/\bsigning period\b/i, 'signing announcement — signing period'],
+  [/\bsigns?\b.*\b(for|to)\b/i, 'signing announcement — signs'],
+  [/\badds?\b.*\bto\b.*\b(class|roster|program|team)\b/i, 'roster addition'],
+  [/\bticket offers?\b/i, 'ticket announcement — ticket offers'],
+  [/\bstreaming platform\b/i, 'announcement — streaming platform launch'],
+  [/\btraffic\b/i, 'announcement — traffic plan'],
+  [/\bcommitment\b/i, 'announcement — commitment'],
+  [/\bcoming to\b/i, 'event announcement — coming to'],
+  [/\bpartners? with\b/i, 'announcement — partnership'],
+  [/\bnamed\b.*\bpartner\b/i, 'announcement — named partner'],
 ]
 
 const GAME = [
@@ -178,6 +220,33 @@ const GAME = [
   [/\bdominates?\b/i, 'game — dominates'],
   [/\bwin over\b/i, 'game — win over'],
   [/\bwin\b/i, 'game — win'],
+  [/\bdowned\b/i, 'game — downed'],
+  [/\bfelled\b/i, 'game — felled'],
+  [/\bousted\b/i, 'game — ousted'],
+  [/\btopped by\b/i, 'game — topped by'],
+  [/\bdrops?\b/i, 'game — drops'],
+  [/\bsetback\b/i, 'game — setback'],
+  [/\bloss\b/i, 'game — loss'],
+  [/\bcomes? up short\b/i, 'game — comes up short'],
+  [/\bvictor(y|ies)\b/i, 'game — victory'],
+  [/\bdooms?\b/i, 'game — dooms'],
+  [/\bclinches?\b/i, 'game — clinches'],
+  [/\bberth\b/i, 'game — berth'],
+  [/\bshines?\b/i, 'game — shines'],
+  [/\brolls?\b.*\b(past|to|over)\b/i, 'game — rolls past/to'],
+  [/\b(lifts?|sends?|propels?|carries|races?|rallies)\b.*\b(past|over)\b/i, 'game — lifts/sends past/over'],
+  [/\btops\b/i, 'game — tops'],
+  [/\bedges\b/i, 'game — edges'],
+  [/\bfalling to\b/i, 'game — falling to'],
+  [/\btakes?\b.*\bdown\b/i, 'game — takes down'],
+  [/\bbests?\b/i, 'game — bests'],
+  [/\bbesting\b/i, 'game — besting'],
+  [/\bsoars?\b.*\bpast\b/i, 'game — soars past'],
+  [/\bvictorious\b/i, 'game — victorious'],
+  [/\bcomes?\b.*\bto an end\b/i, 'game — season comes to an end'],
+  [/\bfinish(es|ed)?\b.*\btop \d+/i, 'game — finish top N'],
+  [/\bfinish(es|ed)?\b.*\b(campaign|season)\b/i, 'game — finish campaign/season'],
+  [/\b(third|second|first|ninth)[- ]place\b/i, 'game — Nth-place finish'],
 ]
 
 const PREVIEW = [
@@ -192,6 +261,37 @@ const PREVIEW = [
   [/\btabbed\b.*\bpreseason\b/i, 'preview — preseason poll'],
   [/\btop\b.*\bpreseason\b.*\bpolls?\b/i, 'preview — preseason poll'],
   [/\bnotebook\b/i, 'preview — notebook column'],
+  [/^\s*preview:/i, 'preview — "Preview:" lead'],
+  [/\bpreview:/i, 'preview — "Preview:"'],
+  [/\bgears? up\b/i, 'preview — gears up'],
+  [/\bpreview:?\s*$/i, 'preview — "… Preview"'],
+  [/\bhosts?\b/i, 'preview — hosts'],
+  [/\bwelcomes?\b.*\b(for|to town|back|home)\b/i, 'preview — welcomes'],
+  [/\btravels?\b/i, 'preview — travels'],
+  [/\bheads?\b/i, 'preview — heads to'],
+  [/\bvisits?\b/i, 'preview — visits'],
+  [/\bbegins?\b.*\b(tournament|season|road|stint|against|play)\b/i, 'preview — begins'],
+  [/\bopens?\b.*\b(tournament|season|play|against|versus|vs\.?)\b/i, 'preview — opens'],
+  [/\bcloses?\b.*\b(regular season|season|with|trip)\b/i, 'preview — closes'],
+  [/\bcontinues?\b.*\b(against|at|road trip|home stand|gauntlet)\b/i, 'preview — continues'],
+  [/\bfaces?\b/i, 'preview — faces'],
+  [/\bbattles?\b/i, 'preview — battles'],
+  [/\bstarts?\b.*\b(tournament|season|play|against|versus|vs\.?)\b/i, 'preview — starts'],
+  [/\bconcludes?\b.*\b(campaign|season)\b/i, 'preview — concludes'],
+  [/\blook(s)? to\b/i, 'preview — "look to"'],
+  [/\bwraps? up\b/i, 'preview — wraps up'],
+  [/\bto compete\b/i, 'preview — to compete'],
+  [/\bcompetes?\b.*\bat\b/i, 'preview — competes at'],
+  [/\bshowdown\b/i, 'preview — showdown'],
+  [/\bshootout\b/i, 'preview — shootout'],
+  [/\bmatchups?\b/i, 'preview — matchup'],
+  [/\btrip to\b/i, 'preview — trip to'],
+  [/\bhome opener\b/i, 'preview — home opener'],
+  [/\bgame day\b/i, 'preview — game day'],
+  [/\bgame information\b/i, 'preview — game information'],
+  [/\bcountdown to kickoff\b/i, 'preview — countdown to kickoff'],
+  [/\bplays? for\b/i, 'preview — plays for'],
+  [/\brivalry \d+\b/i, 'preview — rivalry game'],
 ]
 
 function matchRules(rules, text) {
