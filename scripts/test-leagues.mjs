@@ -31,6 +31,21 @@
 // If the data changes, these fail loudly on purpose.
 
 import { leagues } from '../src/data/leagues.js'
+import {
+  capturedLeagues,
+  compareRowsFor,
+  highlightWordCount,
+  leagueById,
+  leaguesInPeerGroup,
+  peerGroupCounts,
+  peerGroupFor,
+  pickHighlights,
+  searchLeagues,
+  similarLeagues,
+  tierForCompareColumn,
+  PEER_GROUPS,
+  MAX_COMPARE_LEAGUES,
+} from '../src/lib/leagues.js'
 
 let passed = 0
 let failed = 0
@@ -155,6 +170,90 @@ check(
 check(
   'blocked record has a blockedNote and no evidence fields',
   blocked.every((l) => l.blockedNote && EVIDENCE_FIELDS.every((f) => !(f in l))),
+  true,
+)
+
+
+// --- Redesign: detail pages, highlights, search, compare --------------------
+// Every league resolves to a detail page record (/league/:id).
+check(
+  'all 175 league ids resolve for detail pages',
+  leagues.every((l) => leagueById(l.id) === l) && leagueById(176) === null,
+  true,
+)
+// Highlights: captured only, three distinct, 50 words or less each.
+check('highlight pool is captured leagues only', capturedLeagues.length, 167)
+check(
+  'every captured highlight is 50 words or less (name + category + first steal)',
+  capturedLeagues.every((l) => highlightWordCount(l) <= 50),
+  true,
+)
+check(
+  'pickHighlights returns 3 distinct captured leagues',
+  (() => {
+    for (let i = 0; i < 200; i += 1) {
+      const picks = pickHighlights(3)
+      if (picks.length !== 3) return false
+      if (new Set(picks.map((l) => l.id)).size !== 3) return false
+      if (!picks.every((l) => l.status === 'captured')) return false
+    }
+    return true
+  })(),
+  true,
+)
+// Dynamic typing search matches name + category.
+// 20 NAIA conferences + the NAIA association itself.
+check('search "naia" finds 20 conferences + the association', searchLeagues('naia').length, 21)
+check('search "division i" finds D-I (and D-II/D-III via substring rules)', searchLeagues('division i').length >= 32, true)
+check('search by name fragment finds NFL', searchLeagues('nfl').some((l) => l.name === 'NFL'), true)
+check('empty search returns all 175', searchLeagues('').length, 175)
+// Compare limits: 2 free, up to 4 Scout, up to 8 Agency.
+check('compare max is 8 leagues', MAX_COMPARE_LEAGUES, 8)
+check(
+  'compare tiers by column are free/free/Scout/Scout/Agency×4',
+  JSON.stringify([0, 1, 2, 3, 4, 5, 6, 7].map(tierForCompareColumn)),
+  JSON.stringify([null, null, 'Scout', 'Scout', 'Agency', 'Agency', 'Agency', 'Agency']),
+)
+check(
+  'compare rows exist for captured and blocked leagues alike',
+  compareRowsFor(captured[0]).length === 10 &&
+    compareRowsFor(blocked[0]).length === 10 &&
+    compareRowsFor(blocked[0]).every(([, v]) => typeof v === 'string' && v.length > 0),
+  true,
+)
+
+// Similar leagues: eight peer groups, counts sum to 175, every league in
+// exactly one group, peers exclude self and stay inside the group.
+check(
+  'peer group counts are 19/26/8/32/24/44/20/2 and sum to 175',
+  JSON.stringify(peerGroupCounts().map((g) => g.count)) === JSON.stringify([19, 26, 8, 32, 24, 44, 20, 2]) &&
+    peerGroupCounts().reduce((sum, g) => sum + g.count, 0) === 175,
+  true,
+)
+check(
+  'every league belongs to exactly one peer group',
+  leagues.every((l) => PEER_GROUPS.filter((g) => g.match(l)).length === 1 && peerGroupFor(l) !== null),
+  true,
+)
+check(
+  'leaguesInPeerGroup matches the counts (d1 = 32, associations = NCAA + NAIA)',
+  leaguesInPeerGroup('d1').length === 32 &&
+    JSON.stringify(leaguesInPeerGroup('associations').map((l) => l.name).sort()) ===
+      JSON.stringify(['NAIA', 'NCAA']) &&
+    leaguesInPeerGroup('nope').length === 0,
+  true,
+)
+check(
+  'similarLeagues excludes self, stays in-group, captured first (NFL peers = 18 US pro)',
+  (() => {
+    const nfl = leagues.find((l) => l.name === 'NFL')
+    const peers = similarLeagues(nfl)
+    if (peers.length !== 18 || peers.some((l) => l.id === nfl.id)) return false
+    if (!peers.every((l) => peerGroupFor(l).id === 'us-pro')) return false
+    const acc = leagues.find((l) => l.name === 'ACC')
+    if (similarLeagues(acc).length !== 31) return false
+    return leagues.every((l) => similarLeagues(l).length === leaguesInPeerGroup(peerGroupFor(l).id).length - 1)
+  })(),
   true,
 )
 

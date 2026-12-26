@@ -1,0 +1,149 @@
+.pickers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+}
+
+.chipName {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.chipName:hover { color: var(--brand); }
+
+.chipMeta {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tierTag {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--brand);
+  border: 1px solid var(--brand);
+  border-radius: 3px;
+  padding: 1px 6px;
+  margin-left: 8px;
+  white-space: nowrap;
+}
+
+.chip .tierTag { margin-left: 0; }
+
+.chipRemove {
+  font-size: 15px;
+  color: var(--muted);
+  background: none;
+  padding: 2px 4px;
+}
+
+.chipRemove:hover { color: var(--ink); }
+
+.hint {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.wrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.table th {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-align: left;
+  color: var(--ink);
+  border-bottom: 2px solid var(--border);
+  padding: 6px 8px;
+  min-width: 180px;
+}
+
+.table th:first-child { min-width: 130px; }
+
+.table th a:hover { color: var(--brand); }
+
+.table td {
+  vertical-align: top;
+  color: #444;
+  border-bottom: 1px solid var(--border);
+  padding: 8px;
+}
+
+.label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.lockCell {
+  text-align: center;
+  vertical-align: middle !important;
+  background: var(--surface-2);
+}
+
+.lockIcon {
+  display: inline-flex;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.lockTitle {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.lockText {
+  font-size: 16px;
+  color: var(--muted);
+  margin: 4px 0 10px;
+}
+
+.unlockBtn {
+  display: inline-block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--brand);
+  border-radius: 3px;
+  padding: 8px 14px;
+}
+
+.unlockBtn:hover { background: var(--brand-dark); }

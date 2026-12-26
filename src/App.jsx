@@ -9,6 +9,7 @@ import News from './pages/News'
 import SchoolDetail from './pages/SchoolDetail'
 import Pricing from './pages/Pricing'
 import Leagues from './pages/Leagues'
+import LeagueDetail from './pages/LeagueDetail'
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="/school/:id" element={<SchoolDetail />} />
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/leagues" element={<Leagues />} />
+          <Route path="/league/:id" element={<LeagueDetail />} />
         </Routes>
       </main>
       <Footer />
