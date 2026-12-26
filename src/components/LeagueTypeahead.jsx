@@ -4,7 +4,7 @@ import { groupLabel, searchLeagues } from '../lib/leagues'
 import styles from './LeagueTypeahead.module.css'
 
 // Type-ahead league picker: dynamic typing search with suggestions,
-// instead of a 175-item dropdown. Matches name + category as you type.
+// instead of a 177-item dropdown. Matches name + category as you type.
 export default function LeagueTypeahead({
   onPick,
   excludeIds = [],
