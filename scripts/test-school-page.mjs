@@ -67,7 +67,7 @@ function byName(name) {
 }
 
 // --- data: all 709 populated (148 audited + 561 capture-only) ----------------
-check('schools count', schools.length, 1112)
+check('schools count', schools.length, 1321)
 // Sheet-only fields: the 561 capture-only schools were never in the
 // Sheet, so these are asserted over the 148 audited schools only.
 // Capture-only schools omit them (undefined), and the page renders '—'.
@@ -98,7 +98,7 @@ check('captureDate is 2026-11-14 for all 76 Nov 14 capture-only', schools.filter
 // audit yet. The page must say so (pending text) instead of rendering
 // empty blocks, and must never claim a field the capture didn't record.
 const captureOnly = schools.filter((s) => s.captureOnly)
-check('capture-only count', captureOnly.length, 964)
+check('capture-only count', captureOnly.length, 1173)
 check('capture-only D-I count', captureOnly.filter((s) => s.div === 'Division I').length, 286)
 check('capture-only D-II count', captureOnly.filter((s) => s.div === 'Division II').length, 275)
 check('capture-only D-II ids are 435–709 with no gaps',
@@ -119,22 +119,28 @@ check('capture-only editorial is empty (pending, not invented)',
 // a verbatim headline but no deck/sub-copy.
 // D-III sweeps often record hero freshness without quoting the headline:
 // 210 of the 403 have neither heroCopy nor headline (incl. 9 blocked).
+// NAIA sweeps likewise: 59 of 209 have neither (incl. 1 blocked and 2
+// headlines left empty where stripping a ranking/score omission would
+// have left broken copy).
 check('capture-only heroCopy or headline present (missing both)',
-  captureOnly.filter((s) => !(s.heroCopy || '').trim() && !(s.headline || '').trim()).length, 210)
-check('capture-only with both heroCopy and headline', captureOnly.filter((s) => (s.heroCopy || '').trim() && (s.headline || '').trim()).length, 677)
+  captureOnly.filter((s) => !(s.heroCopy || '').trim() && !(s.headline || '').trim()).length, 269)
+check('capture-only with both heroCopy and headline', captureOnly.filter((s) => (s.heroCopy || '').trim() && (s.headline || '').trim()).length, 827)
 check('capture-only D-II with both heroCopy and headline', captureOnly.filter((s) => s.div === 'Division II' && (s.heroCopy || '').trim() && (s.headline || '').trim()).length, 212)
-check('capture-only ids are 149–1112 with no gaps',
-  new Set(captureOnly.map((s) => s.id)).size === 964 && Math.min(...captureOnly.map((s) => s.id)) === 149 && Math.max(...captureOnly.map((s) => s.id)) === 1112, true)
+check('capture-only ids are 149–1321 with no gaps',
+  new Set(captureOnly.map((s) => s.id)).size === 1173 && Math.min(...captureOnly.map((s) => s.id)) === 149 && Math.max(...captureOnly.map((s) => s.id)) === 1321, true)
 check('capture-only D-III count', captureOnly.filter((s) => s.div === 'Division III').length, 403)
 check('D-III total is 423 (403 capture-only + 20 audited)', schools.filter((s) => s.div === 'Division III').length, 423)
-check('D-III blocked count', schools.filter((s) => s.blocked).length, 9)
+check('blocked count (9 D-III + 1 NAIA)', schools.filter((s) => s.blocked).length, 10)
+check('capture-only NAIA count', captureOnly.filter((s) => s.div === 'NAIA').length, 209)
+check('NAIA total is 237 (209 capture-only + 28 audited)', schools.filter((s) => s.div === 'NAIA').length, 237)
+check('captureDate is 2026-12-25 for all 209 NAIA capture-only', schools.filter((s) => s.captureOnly && s.captureDate === '2026-12-25').length, 209)
 check('capture-only CMS is Sidearm 537 / WMT 7 / PrestoSports 11 / omitted 6',
   JSON.stringify([captureOnly.filter((s) => s.cms === 'Sidearm Sports').length, captureOnly.filter((s) => s.cms === 'WMT Digital').length, captureOnly.filter((s) => s.cms === 'PrestoSports').length, captureOnly.filter((s) => !s.cms).length]),
-  JSON.stringify([893, 7, 48, 16]))
+  JSON.stringify([1018, 7, 89, 59]))
 check('capture-only D-II CMS is Sidearm 261 / PrestoSports 9 / omitted 5',
   JSON.stringify([captureOnly.filter((s) => s.div === 'Division II' && s.cms === 'Sidearm Sports').length, captureOnly.filter((s) => s.div === 'Division II' && s.cms === 'PrestoSports').length, captureOnly.filter((s) => s.div === 'Division II' && !s.cms).length]),
   JSON.stringify([261, 9, 5]))
-const expectedConfCounts = {"ASUN": 8, "SWAC": 12, "Southland": 12, "MAC": 12, "Horizon League": 12, "Big West": 12, "Northeast": 9, "Ivy League": 8, "Ohio Valley": 9, "Southern": 11, "Summit League": 8, "West Coast": 10, "America East": 9, "Big Sky": 11, "CUSA": 10, "Missouri Valley": 11, "Patriot League": 10, "Big South": 9, "MEAC": 8, "Mountain West": 10, "United Athletic": 9, "Pac-12": 9, "Atlantic 10": 14, "Sun Belt": 14, "MAAC": 13, "CAA": 13, "American": 13, "CCAA": 14, "CACC": 11, "CIAA": 12, "Conference Carolinas": 15, "Great American": 12, "GLIAC": 11, "GLVC": 15, "Great Midwest": 13, "Lone Star": 18, "Gulf South": 11, "SIAC": 15, "PSAC": 17, "Mountain East": 11, "South Atlantic": 12, "Peach Belt": 10, "Northern Sun": 16, "RMAC": 15, "GNAC": 10, "Pacific West": 10, "Northeast-10": 10, "Sunshine State": 11, "MIAA": 2, "Independent": 5, "Allegheny Mountain Collegiate Conference": 8, "American Rivers Conference": 8, "American Southwest Conference": 6, "Atlantic East Conference": 6, "City University of New York Athletic Conference": 8, "Coast to Coast Athletic Conference": 8, "College Conference of Illinois and Wisconsin": 9, "Collegiate Conference of the South": 7, "Conference of New England": 11, "Empire 8": 12, "Great Northeast Athletic Conference": 14, "Heartland Collegiate Athletic Conference": 10, "Landmark Conference": 10, "Liberty League": 11, "Little East Conference": 9, "MAC Commonwealth": 9, "MAC Freedom": 9, "Massachusetts State Collegiate Athletic Conference": 8, "Michigan Intercollegiate Athletic Association": 9, "Midwest Conference": 10, "Minnesota Intercollegiate Athletic Conference": 13, "New England Small College Athletic Conference": 11, "New England Women's and Men's Athletic Conference": 12, "New Jersey Athletic Conference": 10, "North Atlantic Conference": 8, "North Coast Athletic Conference": 9, "Northern Athletics Collegiate Conference": 13, "Ohio Athletic Conference": 9, "Old Dominion Athletic Conference": 14, "Presidents' Athletic Conference": 13, "Skyline Conference": 12, "Southern Athletic Association": 9, "Southern California Intercollegiate Athletic Conference": 10, "Southern Collegiate Athletic Conference": 10, "St. Louis Intercollegiate Athletic Conference": 9, "State University of New York Athletic Conference": 12, "USA South Athletic Conference": 10, "United East Conference": 13, "University Athletic Association": 8, "Upper Midwest Athletic Conference": 7, "Wisconsin Intercollegiate Athletic Conference": 8}
+const expectedConfCounts = {"ASUN": 8, "SWAC": 12, "Southland": 12, "MAC": 12, "Horizon League": 12, "Big West": 12, "Northeast": 9, "Ivy League": 8, "Ohio Valley": 9, "Southern": 11, "Summit League": 8, "West Coast": 10, "America East": 9, "Big Sky": 11, "CUSA": 10, "Missouri Valley": 11, "Patriot League": 10, "Big South": 9, "MEAC": 8, "Mountain West": 10, "United Athletic": 9, "Pac-12": 9, "Atlantic 10": 14, "Sun Belt": 14, "MAAC": 13, "CAA": 13, "American": 13, "CCAA": 14, "CACC": 11, "CIAA": 12, "Conference Carolinas": 15, "Great American": 12, "GLIAC": 11, "GLVC": 15, "Great Midwest": 13, "Lone Star": 18, "Gulf South": 11, "SIAC": 15, "PSAC": 17, "Mountain East": 11, "South Atlantic": 12, "Peach Belt": 10, "Northern Sun": 16, "RMAC": 15, "GNAC": 10, "Pacific West": 10, "Northeast-10": 10, "Sunshine State": 11, "MIAA": 2, "Independent": 5, "Allegheny Mountain Collegiate Conference": 8, "American Rivers Conference": 8, "American Southwest Conference": 6, "Atlantic East Conference": 6, "City University of New York Athletic Conference": 8, "Coast to Coast Athletic Conference": 8, "College Conference of Illinois and Wisconsin": 9, "Collegiate Conference of the South": 7, "Conference of New England": 11, "Empire 8": 12, "Great Northeast Athletic Conference": 14, "Heartland Collegiate Athletic Conference": 10, "Landmark Conference": 10, "Liberty League": 11, "Little East Conference": 9, "MAC Commonwealth": 9, "MAC Freedom": 9, "Massachusetts State Collegiate Athletic Conference": 8, "Michigan Intercollegiate Athletic Association": 9, "Midwest Conference": 10, "Minnesota Intercollegiate Athletic Conference": 13, "New England Small College Athletic Conference": 11, "New England Women's and Men's Athletic Conference": 12, "New Jersey Athletic Conference": 10, "North Atlantic Conference": 8, "North Coast Athletic Conference": 9, "Northern Athletics Collegiate Conference": 13, "Ohio Athletic Conference": 9, "Old Dominion Athletic Conference": 14, "Presidents' Athletic Conference": 13, "Skyline Conference": 12, "Southern Athletic Association": 9, "Southern California Intercollegiate Athletic Conference": 10, "Southern Collegiate Athletic Conference": 10, "St. Louis Intercollegiate Athletic Conference": 9, "State University of New York Athletic Conference": 12, "USA South Athletic Conference": 10, "United East Conference": 13, "University Athletic Association": 8, "Upper Midwest Athletic Conference": 7, "Wisconsin Intercollegiate Athletic Conference": 8, "American Midwest Conference": 10, "Appalachian Athletic Conference": 14, "California Pacific Conference": 5, "Cascade Collegiate Conference": 13, "Chicagoland Collegiate Athletic Conference": 11, "Continental Athletic Conference": 14, "Crossroads League": 10, "Frontier Conference": 12, "Great Plains Athletic Conference": 2, "Great Southwest Athletic Conference": 11, "HBCU Athletic Conference": 16, "Heart of America Athletic Conference": 16, "Kansas Collegiate Athletic Conference": 14, "Mid-South Conference": 7, "Red River Athletic Conference": 11, "River States Conference": 4, "Sooner Athletic Conference": 12, "Southern States Athletic Conference": 15, "The Sun Conference": 2, "Wolverine–Hoosier Athletic Conference": 10}
 const confCounts = captureOnly.reduce((m, s) => { m[s.conf] = (m[s.conf] || 0) + 1; return m }, {})
 const sortedCounts = (o) => JSON.stringify(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)))
 check('capture-only per-conference counts', sortedCounts(confCounts), sortedCounts(expectedConfCounts))
@@ -205,9 +211,9 @@ for (const s of schools) {
   }
 }
 // 210 D-III schools have no quoted headline, so no verbatim evidence.
-check('emphasisFor valid (bad = 210 no-headline D-III)', emphasisBad, 210)
-check('pillarSignals valid for all 1112 (bad)', pillarBad, 0)
-check('ideasFromSchool 1–2 valid ideas (bad = 210 no-headline D-III)', ideasBad, 210)
+check('emphasisFor valid (bad = 269 no-headline D-III + NAIA)', emphasisBad, 269)
+check('pillarSignals valid for all 1321 (bad)', pillarBad, 0)
+check('ideasFromSchool 1–2 valid ideas (bad = 269 no-headline D-III + NAIA)', ideasBad, 269)
 
 // Spot checks on the derived ideas.
 const nd = ideasFromSchool(byName('Notre Dame Fighting Irish'))
@@ -236,7 +242,7 @@ check('FGCU ideas carry the Nov 20 capture date', fgcuIdeas.every((i) => i.captu
 // original 18 keep per-id checks; the 278 + 275 new ones are checked in
 // aggregate (per-id lines for 571 schools would be ~5,000 lines of
 // output).
-check('liveNotes covers exactly 571 schools', Object.keys(liveNotes).length, 974)
+check('liveNotes covers exactly 1183 schools', Object.keys(liveNotes).length, 1183)
 for (const id of [13, 65, 112, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156]) {
   const n = getLiveNotes(id)
   check(`liveNotes[${id}] exists`, !!n, true)
@@ -289,6 +295,19 @@ for (const id of [13, 65, 112, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151,
     if (!n.steal) bad++
   }
   check('liveNotes[710–1112] all present with right date, media, pillars, steal (bad)', bad, 0)
+}
+{
+  // NAIA rollout entries 1113–1321: Dec 25, 2026 captures.
+  let bad = 0
+  for (let id = 1113; id <= 1321; id++) {
+    const n = getLiveNotes(id)
+    if (!n || n.schoolId !== id) { bad++; continue }
+    if (n.audited !== '2026-12-25') bad++
+    for (const k of ['audio', 'video', 'photos', 'social']) if (!n.media[k]) bad++
+    for (const k of ['tickets', 'sportHub', 'roster', 'giving']) if (!n.pillars[k]) bad++
+    if (!n.steal) bad++
+  }
+  check('liveNotes[1113–1321] all present with right date, media, pillars, steal (bad)', bad, 0)
 }
 check('no live notes for Nebraska (not audited live)', getLiveNotes(1), null)
 check('liveNotes ids all exist in schools.js',
