@@ -1,28 +1,19 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { leagues } from '../data/leagues'
-import { groupLabel, leagueMatchesSearch, pickHighlights } from '../lib/leagues'
+import {
+  groupLabel,
+  leagueMatchesSearch,
+  leaguesInPeerGroup,
+  peerGroupById,
+  peerGroupCounts,
+  peerGroupFor,
+  pickHighlights,
+} from '../lib/leagues'
 import LeagueCompare from '../components/LeagueCompare'
 import styles from './Leagues.module.css'
 
-const GROUPS = [
-  { id: 'all', label: 'All' },
-  { id: 'us', label: 'US Pro' },
-  { id: 'intl', label: 'International' },
-  { id: 'emerging', label: 'Emerging' },
-  { id: 'college', label: 'College' },
-]
-
-const SUBGROUPS = [
-  { id: '', label: 'All college' },
-  { id: 'association', label: 'Associations' },
-  { id: 'D-I', label: 'Division I' },
-  { id: 'D-II', label: 'Division II' },
-  { id: 'D-III', label: 'Division III' },
-  { id: 'NAIA', label: 'NAIA' },
-]
-
-const GROUP_ORDER = ['us', 'intl', 'emerging', 'college']
+const PEER_COUNTS = peerGroupCounts()
 const STATUS_ORDER = { captured: 0, blocked: 1, coming: 2 }
 
 const capturedCount = leagues.filter((l) => l.status === 'captured').length
@@ -32,34 +23,37 @@ const comingCount = leagues.filter((l) => l.status === 'coming').length
 export default function Leagues() {
   // Three captured leagues at random, fresh on every visit.
   const [highlights, setHighlights] = useState(() => pickHighlights(3))
-  const [group, setGroup] = useState('all')
-  const [subgroup, setSubgroup] = useState('')
+  // Similar-league peer group, deep-linkable as /leagues?group=d1 so a
+  // detail page's "see all" lands here already filtered.
+  const [searchParams, setSearchParams] = useSearchParams()
+  const peerGroup = peerGroupById(searchParams.get('group')) ? searchParams.get('group') : 'all'
   const [capturedOnly, setCapturedOnly] = useState(false)
   const [search, setSearch] = useState('')
 
+  const setPeerGroup = (id) => {
+    // Tapping the active group (or All) clears back to every league.
+    const next = id === peerGroup ? 'all' : id
+    setSearchParams(next === 'all' ? {} : { group: next }, { preventScrollReset: true })
+  }
+
   const filtered = useMemo(() => {
-    return leagues
+    const pool = peerGroup === 'all' ? leagues : leaguesInPeerGroup(peerGroup)
+    return pool
       .filter((l) => {
-        if (group !== 'all' && l.group !== group) return false
-        if (group === 'college' && subgroup && l.subgroup !== subgroup) return false
         if (capturedOnly && l.status !== 'captured') return false
         if (!leagueMatchesSearch(l, search)) return false
         return true
       })
       .sort((a, b) => {
-        // Captured first within each group, then group order, then name.
+        // Captured first, then peer-group order, then name.
         const byStatus = STATUS_ORDER[a.status] - STATUS_ORDER[b.status]
         if (byStatus !== 0) return byStatus
-        const byGroup = GROUP_ORDER.indexOf(a.group) - GROUP_ORDER.indexOf(b.group)
+        const order = PEER_COUNTS.map((g) => g.id)
+        const byGroup = order.indexOf(peerGroupFor(a)?.id) - order.indexOf(peerGroupFor(b)?.id)
         if (byGroup !== 0) return byGroup
         return a.name.localeCompare(b.name)
       })
-  }, [group, subgroup, capturedOnly, search])
-
-  const setGroupAndReset = (g) => {
-    setGroup(g)
-    setSubgroup('')
-  }
+  }, [peerGroup, capturedOnly, search])
 
   return (
     <div className={styles.page}>
@@ -124,8 +118,32 @@ export default function Leagues() {
           <h2 className={styles.sectionTitle}>Find a league</h2>
           <p className={styles.sectionLede}>
             Type a name or a world — NAIA, Division I, pro — and the list
-            narrows as you type. Every league has its own page.
+            narrows as you type. Or browse similar leagues: one tap shows
+            just the D-I conferences, the major US pro leagues, and so on.
           </p>
+
+          <div className={styles.peerChips} role="group" aria-label="Browse similar leagues">
+            <span className={styles.peerChipsLabel}>Similar leagues</span>
+            <button
+              type="button"
+              className={`${styles.peerChip} ${peerGroup === 'all' ? styles.peerChipActive : ''}`}
+              onClick={() => setPeerGroup('all')}
+              aria-pressed={peerGroup === 'all'}
+            >
+              All <span className={styles.peerCount}>{leagues.length}</span>
+            </button>
+            {PEER_COUNTS.map((g) => (
+              <button
+                key={g.id}
+                type="button"
+                className={`${styles.peerChip} ${peerGroup === g.id ? styles.peerChipActive : ''}`}
+                onClick={() => setPeerGroup(g.id)}
+                aria-pressed={peerGroup === g.id}
+              >
+                {g.label} <span className={styles.peerCount}>{g.count}</span>
+              </button>
+            ))}
+          </div>
 
           <div className={styles.toolbar}>
             <div className={styles.toolbarLeft}>
@@ -137,30 +155,6 @@ export default function Leagues() {
                 onChange={(e) => setSearch(e.target.value)}
                 aria-label="Search leagues"
               />
-              <div className={styles.groupBtns}>
-                {GROUPS.map((g) => (
-                  <button
-                    key={g.id}
-                    type="button"
-                    className={`${styles.groupBtn} ${group === g.id ? styles.groupBtnActive : ''}`}
-                    onClick={() => setGroupAndReset(g.id)}
-                  >
-                    {g.label}
-                  </button>
-                ))}
-              </div>
-              {group === 'college' && (
-                <select
-                  className={styles.select}
-                  value={subgroup}
-                  onChange={(e) => setSubgroup(e.target.value)}
-                  aria-label="College subgroup"
-                >
-                  {SUBGROUPS.map((s) => (
-                    <option key={s.id} value={s.id}>{s.label}</option>
-                  ))}
-                </select>
-              )}
               <label className={styles.capturedOnly}>
                 <input
                   type="checkbox"
@@ -184,7 +178,7 @@ export default function Leagues() {
               </div>
               <button
                 className={styles.emptyBtn}
-                onClick={() => { setGroupAndReset('all'); setCapturedOnly(false); setSearch('') }}
+                onClick={() => { setPeerGroup('all'); setCapturedOnly(false); setSearch('') }}
               >
                 Clear filters
               </button>

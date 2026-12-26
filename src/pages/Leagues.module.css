@@ -418,3 +418,50 @@
   .rowMeta { min-width: 0; }
   .rowDetail { display: none; }
 }
+
+/* SIMILAR-LEAGUE PEER CHIPS */
+.peerChips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.peerChipsLabel {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-right: 4px;
+}
+
+.peerChip {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.peerChip:hover { background: var(--surface-2); color: var(--ink); }
+
+.peerChipActive {
+  background: var(--brand) !important;
+  color: #fff !important;
+  border-color: var(--brand) !important;
+}
+
+.peerCount {
+  font-weight: 600;
+  opacity: 0.65;
+  margin-left: 2px;
+}

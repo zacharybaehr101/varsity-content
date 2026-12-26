@@ -36,9 +36,14 @@ import {
   compareRowsFor,
   highlightWordCount,
   leagueById,
+  leaguesInPeerGroup,
+  peerGroupCounts,
+  peerGroupFor,
   pickHighlights,
   searchLeagues,
+  similarLeagues,
   tierForCompareColumn,
+  PEER_GROUPS,
   MAX_COMPARE_LEAGUES,
 } from '../src/lib/leagues.js'
 
@@ -214,6 +219,41 @@ check(
   compareRowsFor(captured[0]).length === 10 &&
     compareRowsFor(blocked[0]).length === 10 &&
     compareRowsFor(blocked[0]).every(([, v]) => typeof v === 'string' && v.length > 0),
+  true,
+)
+
+// Similar leagues: eight peer groups, counts sum to 175, every league in
+// exactly one group, peers exclude self and stay inside the group.
+check(
+  'peer group counts are 19/26/8/32/24/44/20/2 and sum to 175',
+  JSON.stringify(peerGroupCounts().map((g) => g.count)) === JSON.stringify([19, 26, 8, 32, 24, 44, 20, 2]) &&
+    peerGroupCounts().reduce((sum, g) => sum + g.count, 0) === 175,
+  true,
+)
+check(
+  'every league belongs to exactly one peer group',
+  leagues.every((l) => PEER_GROUPS.filter((g) => g.match(l)).length === 1 && peerGroupFor(l) !== null),
+  true,
+)
+check(
+  'leaguesInPeerGroup matches the counts (d1 = 32, associations = NCAA + NAIA)',
+  leaguesInPeerGroup('d1').length === 32 &&
+    JSON.stringify(leaguesInPeerGroup('associations').map((l) => l.name).sort()) ===
+      JSON.stringify(['NAIA', 'NCAA']) &&
+    leaguesInPeerGroup('nope').length === 0,
+  true,
+)
+check(
+  'similarLeagues excludes self, stays in-group, captured first (NFL peers = 18 US pro)',
+  (() => {
+    const nfl = leagues.find((l) => l.name === 'NFL')
+    const peers = similarLeagues(nfl)
+    if (peers.length !== 18 || peers.some((l) => l.id === nfl.id)) return false
+    if (!peers.every((l) => peerGroupFor(l).id === 'us-pro')) return false
+    const acc = leagues.find((l) => l.name === 'ACC')
+    if (similarLeagues(acc).length !== 31) return false
+    return leagues.every((l) => similarLeagues(l).length === leaguesInPeerGroup(peerGroupFor(l).id).length - 1)
+  })(),
   true,
 )
 

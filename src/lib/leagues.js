@@ -28,6 +28,54 @@ export function leagueById(id) {
   return leagues.find((l) => l.id === Number(id)) || null
 }
 
+// --- Similar leagues (peer groups) -------------------------------------------
+// Eight peer groups derived from group/subgroup: every league belongs to
+// exactly one, and the counts sum to 175 (enforced in test-leagues).
+// "Browse similar leagues" chips on /leagues and the "Similar leagues"
+// section on /league/:id both read from here.
+
+export const PEER_GROUPS = [
+  { id: 'us-pro', label: 'Major US pro', match: (l) => l.group === 'us' },
+  { id: 'international', label: 'International & individual', match: (l) => l.group === 'intl' },
+  { id: 'emerging', label: 'Emerging', match: (l) => l.group === 'emerging' },
+  { id: 'd1', label: 'NCAA Division I conferences', match: (l) => l.group === 'college' && l.subgroup === 'D-I' },
+  { id: 'd2', label: 'NCAA Division II conferences', match: (l) => l.group === 'college' && l.subgroup === 'D-II' },
+  { id: 'd3', label: 'NCAA Division III conferences', match: (l) => l.group === 'college' && l.subgroup === 'D-III' },
+  { id: 'naia', label: 'NAIA conferences', match: (l) => l.group === 'college' && l.subgroup === 'NAIA' },
+  { id: 'associations', label: 'Associations', match: (l) => l.group === 'college' && l.subgroup === 'association' },
+]
+
+export function peerGroupFor(league) {
+  return PEER_GROUPS.find((g) => g.match(league)) || null
+}
+
+export function peerGroupById(id) {
+  return PEER_GROUPS.find((g) => g.id === id) || null
+}
+
+export function leaguesInPeerGroup(id, pool = leagues) {
+  const group = peerGroupById(id)
+  if (!group) return []
+  return pool.filter((l) => group.match(l))
+}
+
+export function peerGroupCounts(pool = leagues) {
+  return PEER_GROUPS.map((g) => ({ id: g.id, label: g.label, count: pool.filter((l) => g.match(l)).length }))
+}
+
+// Peers of a league: same group, itself excluded, captured first then name.
+export function similarLeagues(league, pool = leagues) {
+  const group = peerGroupFor(league)
+  if (!group) return []
+  return pool
+    .filter((l) => l.id !== league.id && group.match(l))
+    .sort((a, b) => {
+      const byStatus = (a.status === 'captured' ? 0 : 1) - (b.status === 'captured' ? 0 : 1)
+      if (byStatus !== 0) return byStatus
+      return a.name.localeCompare(b.name)
+    })
+}
+
 export const capturedLeagues = leagues.filter((l) => l.status === 'captured')
 
 // --- Highlights -------------------------------------------------------------

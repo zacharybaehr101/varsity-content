@@ -1,6 +1,6 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { leagues } from '../data/leagues'
-import { groupLabel, leagueById } from '../lib/leagues'
+import { groupLabel, leagueById, peerGroupFor, similarLeagues } from '../lib/leagues'
 import LeagueCompare from '../components/LeagueCompare'
 import styles from './LeagueDetail.module.css'
 
@@ -12,6 +12,9 @@ export default function LeagueDetail() {
 
   const captured = league.status === 'captured'
   const blocked = league.status === 'blocked'
+  const peerGroup = peerGroupFor(league)
+  const peers = similarLeagues(league)
+  const shownPeers = peers.slice(0, 12)
   const prev = leagues.find((l) => l.id === league.id - 1)
   const next = leagues.find((l) => l.id === league.id + 1)
 
@@ -123,6 +126,40 @@ export default function LeagueDetail() {
               Homepage + up to 5 pillar pages, captured with the same method
               as the school audits.
             </p>
+          </section>
+        )}
+
+        {peerGroup && peers.length > 0 && (
+          <section className={styles.section}>
+            <h2 className={styles.sectionTitle}>Similar leagues</h2>
+            <p className={styles.lede}>
+              {league.name} is one of {peers.length + 1} in its group —{' '}
+              {peerGroup.label}. Same world, same jobs: see how the
+              neighbors say it.
+            </p>
+            <ul className={styles.peerList}>
+              {shownPeers.map((peer) => (
+                <li key={peer.id}>
+                  <Link to={`/league/${peer.id}`} className={styles.peerRow}>
+                    <span className={styles.peerName}>{peer.name}</span>
+                    <span className={styles.peerMeta}>{groupLabel(peer)}</span>
+                    <span className={styles.peerStatus}>
+                      {peer.status === 'captured'
+                        ? 'Captured'
+                        : peer.status === 'blocked'
+                          ? 'Capture blocked'
+                          : 'Capture coming'}
+                    </span>
+                    <span className={styles.peerArrow} aria-hidden="true">→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            {peers.length > shownPeers.length && (
+              <Link to={`/leagues?group=${peerGroup.id}`} className={styles.peerSeeAll}>
+                See all {peers.length + 1} in {peerGroup.label} →
+              </Link>
+            )}
           </section>
         )}
 

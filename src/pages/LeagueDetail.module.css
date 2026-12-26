@@ -223,3 +223,70 @@
   .facts { grid-template-columns: 1fr; }
   .heroCopy { font-size: 21px; }
 }
+
+/* SIMILAR LEAGUES */
+.peerList {
+  list-style: none;
+  border-top: 1px solid var(--border);
+  max-width: 900px;
+}
+
+.peerRow {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.peerRow:hover { background: var(--surface-2); }
+
+.peerName {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+  min-width: 220px;
+}
+
+.peerRow:hover .peerName { color: var(--brand); }
+
+.peerMeta {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--muted);
+  min-width: 130px;
+}
+
+.peerStatus {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--brand);
+  flex: 1;
+}
+
+.peerArrow { color: var(--muted); font-size: 18px; }
+
+.peerSeeAll {
+  display: inline-block;
+  margin-top: 14px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.peerSeeAll:hover { text-decoration: underline; }
+
+@media (max-width: 900px) {
+  .peerName { min-width: 0; flex: 1; }
+  .peerMeta { min-width: 0; }
+  .peerStatus { display: none; }
+}
