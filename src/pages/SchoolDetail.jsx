@@ -5,6 +5,9 @@ import { getLiveNotes } from '../data/liveNotes'
 import {
   getPillars, pillarsBySchoolId, PILLAR_CAPTURE_DATE, PILLAR_KEYS, PILLAR_TITLES,
 } from '../data/pillars'
+import {
+  getCurrentCapture, currentCapturesBySchoolId, CURRENT_CAPTURE_DATE, HERO_VERDICT_LABELS,
+} from '../data/currentCaptures'
 import IdeaSaveButton from '../components/IdeaSaveButton'
 import { ideaFromEvidence } from '../lib/ideas'
 import { emphasisFor, pillarSignals, ideasFromSchool } from '../lib/schoolPage'
@@ -72,6 +75,24 @@ export default function SchoolDetail() {
     stealIt: pillar.steal,
     captureDate: PILLAR_CAPTURE_DATE,
   })
+  // Current-capture layer (Track C): November 14, 2026 homepage
+  // re-capture for the 148 June-audited schools, alongside the June
+  // audit above. Schools outside the 148 render nothing new.
+  const current = getCurrentCapture(school.id)
+  const currentWave = Object.values(currentCapturesBySchoolId)
+  const currentCapturedCount = currentWave.filter(c => c.status === 'captured').length
+  const currentIdea = current && current.steal ? {
+    ideaKey: `${school.id}-current-capture`,
+    schoolId: school.id,
+    name: school.name,
+    division: school.div,
+    conference: school.conf,
+    angle: 'Homepage re-capture',
+    evidence: current.heroCopy || current.headline || current.steal,
+    evidenceSource: 'Homepage re-capture',
+    stealIt: current.steal,
+    captureDate: CURRENT_CAPTURE_DATE,
+  } : null
   const live = getLiveNotes(school.id)
   const schoolIdeas = ideasFromSchool(school)
   const compareSchools = compareIds
@@ -395,6 +416,60 @@ export default function SchoolDetail() {
                     </div>
                   )
                 })}
+              </div>
+            ) : null}
+
+            {/* CURRENT CAPTURE (Track C, 148 audited schools) */}
+            {current ? (
+              <div className={styles.sectionCard}>
+                <div className={styles.sectionKicker}>Current capture</div>
+                <h2 className={styles.sectionTitle}>The homepage again, {CURRENT_CAPTURE_DATE}</h2>
+                <p className={styles.noteLine}>
+                  Re-captured live on {CURRENT_CAPTURE_DATE} — one of {currentCapturedCount} of the 148 June-audited schools re-read that day, alongside the June 3, 2026 audit above. Hero copy and headlines are verbatim; fields the capture could not support are left blank, not guessed.
+                </p>
+                {current.status === 'blocked' ? (
+                  <p className={styles.blockedLine}><strong>Capture blocked:</strong> {current.breakage}</p>
+                ) : (
+                  <>
+                    <div className={styles.chipRow}>
+                      <span className={styles.chip}>Hero: {HERO_VERDICT_LABELS[current.heroVerdict] || current.heroVerdict}</span>
+                      {current.verdictNote ? <span className={styles.chip}>{current.verdictNote}</span> : null}
+                    </div>
+                    {current.heroCopy ? (
+                      <blockquote className={styles.heroQuote}>“{current.heroCopy}”</blockquote>
+                    ) : null}
+                    {current.headline ? (
+                      <div className={styles.headlineLine}>Top headline: <strong>{current.headline}</strong></div>
+                    ) : null}
+                    <div className={styles.factGrid}>
+                      {[
+                        ['Ticket weight', current.ticketWeight],
+                        ['Streaming named', current.streamingNamed],
+                        ['Nav items', current.navCount],
+                        ['CMS', current.cms],
+                        ['NIL named', current.hasNIL == null ? null : (current.hasNIL ? 'Yes' : 'No')],
+                        ['Video', current.hasVideo == null ? null : (current.hasVideo ? (current.newestVideoDate ? `Yes · newest ${current.newestVideoDate}` : 'Yes') : 'No')],
+                        ['Photo galleries', current.hasGalleries == null ? null : (current.hasGalleries ? 'Yes' : 'No')],
+                        ['Scoreboard', current.scoreboard],
+                      ].filter(([, v]) => v != null && v !== '').map(([label, value]) => (
+                        <div key={label} className={styles.factItem}>
+                          <span className={styles.factLabel}>{label}</span>
+                          <span className={styles.factValue}>{value}</span>
+                        </div>
+                      ))}
+                    </div>
+                    {current.ticketNote ? <p className={styles.noteLine}><strong>Tickets:</strong> {current.ticketNote}</p> : null}
+                    {current.nilNote ? <p className={styles.noteLine}><strong>NIL:</strong> {current.nilNote}</p> : null}
+                    {current.socialPlacement ? <p className={styles.noteLine}><strong>Social on the page:</strong> {current.socialPlacement}</p> : null}
+                    {current.breakage ? <p className={styles.breakageLine}><strong>Breakage:</strong> {current.breakage}</p> : null}
+                    {current.steal ? (
+                      <div className={styles.pillarStealRow}>
+                        <p className={styles.pillarSteal}><strong>Steal this:</strong> {current.steal}</p>
+                        {currentIdea ? saveBtn(currentIdea) : null}
+                      </div>
+                    ) : null}
+                  </>
+                )}
               </div>
             ) : null}
 

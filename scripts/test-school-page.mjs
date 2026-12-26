@@ -53,6 +53,9 @@ import { liveNotes, getLiveNotes } from '../src/data/liveNotes.js'
 import {
   pillarsBySchoolId, getPillars, PILLAR_CAPTURE_DATE, PILLAR_KEYS,
 } from '../src/data/pillars.js'
+import {
+  currentCapturesBySchoolId, getCurrentCapture, CURRENT_CAPTURE_DATE,
+} from '../src/data/currentCaptures.js'
 
 let passed = 0
 let failed = 0
@@ -417,6 +420,63 @@ check('page uses the lightbulb save button', page.includes('IdeaSaveButton'), tr
     page.includes('Pillar pages · deep dive') && page.includes('getPillars(school.id)'), true)
   check('pillar saves carry a pillar source block in the key',
     page.includes('-pillar-${key}'), true)
+}
+
+// --- current-capture layer (Track C, src/data/currentCaptures.js) -----------
+// November 14, 2026 homepage re-captures of the 148 June-audited schools.
+// Counts must match the sweep recount: 147 captured / 1 blocked (Oakland
+// City, site down); verdicts story 76 / gameday 36 / commercial 26 /
+// brand 9; ticket weight 52/54/26/15; NIL 82/61/5; streaming not named
+// 50; per-school steal recorded 38.
+{
+  const ids = Object.keys(currentCapturesBySchoolId).map(Number)
+  const audited = schools.filter((s) => !s.captureOnly)
+  check('current capture covers exactly 148 schools', ids.length, 148)
+  check('current capture date is honest November', CURRENT_CAPTURE_DATE, '2026-11-14')
+  check('current capture ids are exactly the audited 148',
+    ids.filter((id) => !audited.some((s) => s.id === id)).length, 0)
+  check('every audited school has a current capture',
+    audited.filter((s) => !currentCapturesBySchoolId[s.id]).length, 0)
+  const all = ids.map((id) => currentCapturesBySchoolId[id])
+  check('current captures captured', all.filter((c) => c.status === 'captured').length, 147)
+  check('current captures blocked', all.filter((c) => c.status === 'blocked').length, 1)
+  check('blocked record is Oakland City with a breakage note',
+    currentCapturesBySchoolId[120].status === 'blocked'
+      && !!(currentCapturesBySchoolId[120].breakage || '').trim(), true)
+  check('blocked record invents no fields',
+    [currentCapturesBySchoolId[120].heroVerdict, currentCapturesBySchoolId[120].heroCopy,
+      currentCapturesBySchoolId[120].ticketWeight, currentCapturesBySchoolId[120].steal]
+      .every((v) => v === null), true)
+  const verdicts = {}
+  for (const c of all) if (c.heroVerdict) verdicts[c.heroVerdict] = (verdicts[c.heroVerdict] || 0) + 1
+  check('hero verdict recount', JSON.stringify(Object.entries(verdicts).sort()),
+    JSON.stringify(Object.entries({ story: 76, gameday: 36, commercial: 26, brand: 9 }).sort()))
+  check('every captured school has a valid hero verdict',
+    all.filter((c) => c.status === 'captured'
+      && !['story', 'gameday', 'commercial', 'brand'].includes(c.heroVerdict)).length, 0)
+  const tickets = {}
+  for (const c of all) if (c.ticketWeight) tickets[c.ticketWeight] = (tickets[c.ticketWeight] || 0) + 1
+  check('ticket weight recount', JSON.stringify(Object.entries(tickets).sort()),
+    JSON.stringify(Object.entries({
+      'High Contrast': 52, Present: 54, 'Menu only': 26, None: 15,
+    }).sort()))
+  check('NIL named yes', all.filter((c) => c.hasNIL === true).length, 82)
+  check('NIL named no', all.filter((c) => c.hasNIL === false).length, 61)
+  check('NIL not recorded', all.filter((c) => c.hasNIL === null).length, 5)
+  check('streaming not named', all.filter((c) => c.streamingNamed === 'Not named').length, 50)
+  check('per-school steal recorded', all.filter((c) => c.steal).length, 38)
+  check('hero copy recorded', all.filter((c) => c.heroCopy).length, 137)
+  check('headline recorded', all.filter((c) => c.headline).length, 146)
+  // No ranking prefixes or score lines in quoted copy. (The verb
+  // "scores" and live-score modules are sweep wording, not a score
+  // assigned to a school, so bare "score" is not banned.)
+  const quoted = all.flatMap((c) => [c.heroCopy, c.headline]).filter(Boolean).join(' ')
+  check('no ranking prefixes in quoted copy', /\bNo\.\s*\d|#\d|top-ranked/i.test(quoted), false)
+  check('getCurrentCapture returns null outside the 148', getCurrentCapture(149), null)
+  check('page wires the current capture section',
+    page.includes('Current capture') && page.includes('getCurrentCapture(school.id)'), true)
+  check('current capture saves carry a source block in the key',
+    page.includes('-current-capture'), true)
 }
 
 console.log(`\n${passed} passed, ${failed} failed`)
