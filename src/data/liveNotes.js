@@ -40,6 +40,7 @@
 export const LIVE_NOTES_DATE = '2026-11-14'
 export const CAPTURE_ONLY_DATE = '2026-11-20'
 export const CAPTURE_ONLY_DATE_NOV14 = '2026-11-14'
+export const CAPTURE_ONLY_DATE_D3 = '2026-12-16' // Wave 1: 2026-12-15, carried per-entry
 
 export const liveNotes = {
   // Ohio State Buckeyes — id 13
@@ -10319,6 +10320,7260 @@ export const liveNotes = {
         giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL is absent.',
       },
     steal: 'The athletics page is reachable only via the misspelled "desarollo-estudiantil" slug while the correctly spelled URL 404s — the clearest single fix in the group.',
+  },
+  // Carlow University — id 710 (homepage capture only, 2026-12-15)
+  710: {
+    schoolId: 710,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"RECENT VIDEOS" carousel, newest October 31, 2026.',
+        photos: 'none.',
+        social: 'header "Social Profiles" button; footer Facebook/Twitter/Instagram/YouTube icons; no embed.',
+      },
+    pillars: {
+        tickets: 'none visible.',
+        sportHub: 'Hero: story rotator, "Carlow Esports claims NECC Division IX Crossroads Championship with 4-1 victory over Wilkes" — December 11, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none visible.',
+      },
+    steal: 'Lead the rotator with a championship esports title dated on the card — a non-traditional sport can carry the hero when it wins something.',
+  },
+  // Hilbert College — id 711 (homepage capture only, 2026-12-15)
+  711: {
+    schoolId: 711,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'none.',
+        social: 'dedicated "Social Media" section, embedded Instagram cards @hilberthawks with "Load More"; no header icons.',
+      },
+    pillars: {
+        tickets: 'none visible.',
+        sportHub: 'Hero: star-led Top Stories, "Montgomery Named AMCC Men\'s Basketball Player of the Week" — no date displayed.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none visible.',
+      },
+    steal: 'Put the streaming brand in Quick Links verbatim ("Live Streaming on FloSports") so fans know the platform before clicking.',
+  },
+  // La Roche University — id 712 (homepage capture only, 2026-12-15)
+  712: {
+    schoolId: 712,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'none. Homepage sparse: Top Stories + December calendar ("No events today") + footer.',
+        social: 'footer only, single Facebook icon (alt "Facebook lobo").',
+      },
+    pillars: {
+        tickets: 'none visible.',
+        sportHub: 'Hero: effectively none visually — lead headline "Redhawks Earn First Victory of the Season in Overtime Thriller Against Kenyon" exists in tab/alt text, not visibly rendered; no date.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none visible.',
+      },
+    steal: 'Render the hero headline as text over the photo — alt-text-only headlines are invisible to fans.',
+  },
+  // Mount Aloysius College — id 713 (homepage capture only, 2026-12-15)
+  713: {
+    schoolId: 713,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'no dedicated section.',
+        photos: '"Mounties Photo Galleries", six cards.',
+        social: '"#MountiePride" Contentstream with All/Twitter/Instagram filters, posts to 12.14.26; no header icons.',
+      },
+    pillars: {
+        tickets: 'calendar "Buy tickets" icons on two away events only.',
+        sportHub: 'Hero: story rotator, "Mounties Fall to Division I Mercyhurst in Exhibition Contest" — 12.14.2026; rotation also Dec 15 all-sportsmanship teams.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Hashtag-branded Contentstream (#MountiePride) with network filters and current posts is a real social section, not an icon row.',
+  },
+  // Penn State Altoona — id 714 (homepage capture only, 2026-12-15)
+  714: {
+    schoolId: 714,
+    audited: '2026-12-15',
+    media: {
+        audio: 'Homepage blocked at capture — blank after passed human verification; nothing recorded.',
+        video: 'Homepage blocked at capture — nothing recorded.',
+        photos: 'Homepage blocked at capture — nothing recorded.',
+        social: 'Homepage blocked at capture — nothing recorded.',
+      },
+    pillars: {
+        tickets: 'Homepage blocked at capture — nothing recorded.',
+        sportHub: 'Homepage at psaltoonalions.com rendered blank after passed human verification on 2026-12-15; recorded blocked, nothing invented.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet.',
+      },
+    steal: 'No steal claimed — the homepage rendered blank at capture; a later retry is the remaining route.',
+  },
+  // Penn State Behrend — id 715 (homepage capture only, 2026-12-15)
+  715: {
+    schoolId: 715,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'no dedicated section.',
+        photos: 'none.',
+        social: 'header Facebook/Instagram/Twitter text links; near-footer "Social Stream" Instagram grid @psbathletics + Facebook panel; footer links again.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: story rotator with broken image — solid black rectangle; "Behrend Women\'s Basketball Falls at St. John Fisher", no hero date (related event December 9; rotation to December 11).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Three social placements (header, Social Stream, footer) is the right instinct — once the Facebook panel actually renders.',
+  },
+  // Pitt-Bradford — id 716 (homepage capture only, 2026-12-15)
+  716: {
+    schoolId: 716,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'per-event links only.',
+        photos: 'none.',
+        social: 'lower "#PANTHERSOCIAL" Twitter/Instagram tabs; no header icons.',
+      },
+    pillars: {
+        tickets: 'none found ("Support the Panthers" = Give + Team Stores).',
+        sportHub: 'Hero: rotator current but visually broken — "Panther Wrestling Wraps Up Fall Semester with Dual Against Muskingum" — December 12, 2026; slides Dec 5–12.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A recruit dialog with a persistent pill keeps the recruiting ask present without re-blocking the page — if the page underneath renders.',
+  },
+  // Pitt-Greensburg — id 717 (homepage capture only, 2026-12-15)
+  717: {
+    schoolId: 717,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'menu/per-event only.',
+        photos: 'present but featured tiles October and May.',
+        social: 'prominent and repeated — sticky scoreboard icons, Multimedia follow links, Content Stream follow/like tiles, per-sport links.',
+      },
+    pillars: {
+        tickets: 'none found (header CTA "Give Now").',
+        sportHub: 'Hero: fresh lead, stale tail — "Keffer Drops 36 as Bobcats Fall to Bethany" — December 14, then Nov 30/28/24 still in rotation.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Repeat social entry points (sticky bar, menu, content tiles, per-sport) so every scroll depth has a follow path.',
+  },
+  // Buena Vista University — id 718 (homepage capture only, 2026-12-15)
+  718: {
+    schoolId: 718,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'parallax background block only.',
+        photos: 'current, Dec 13/11/5 with photo counts.',
+        social: 'header icons + "@BVUATHLETICS ON INSTAGRAM" embed with "Load More Social Posts".',
+      },
+    pillars: {
+        tickets: 'none visible.',
+        sportHub: 'Hero: fresh Dec 15, "BVU Volleyball Lands a Trio of Players on CSC Academic All-District Team" ("2 hours ago") + performer of the week.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none visible.',
+      },
+    steal: 'Relative timestamps ("2 hours ago", "5 hours ago") on the hero prove same-day publishing at a glance.',
+  },
+  // Central College (Iowa) — id 719 (homepage capture only, 2026-12-15)
+  719: {
+    schoolId: 719,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'links only.',
+        photos: '"Photos" icon link only.',
+        social: 'mid-page Instagram embed @centralcollegedutch + lower icon row.',
+      },
+    pillars: {
+        tickets: 'footer text only, "Tickets: 641.628.5226".',
+        sportHub: 'Hero: fresh 12/15/26, "Four Dutch on Academic All-District volleyball team".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none visible.',
+      },
+    steal: 'A named school network (Central Dutch Network) plus a local radio partner (KNIA-KRLS) in one utility row covers watch/listen/stats.',
+  },
+  // Coe College — id 720 (homepage capture only, 2026-12-15)
+  720: {
+    schoolId: 720,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"COE ATHLETICS VIDEOS" rail.',
+        photos: 'grid, newest Dec 2.',
+        social: 'right-rail "FOLLOW US" block (X/Facebook/Instagram/RSS); no header icons.',
+      },
+    pillars: {
+        tickets: 'none visible.',
+        sportHub: 'Hero: fresh 12.15.26, "QUINCY DRUMMER NAMED SECOND-TEAM AFCA ALL-AMERICA".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none visible.',
+      },
+    steal: 'A labeled FOLLOW US rail with per-network lines is clearer than unlabeled icons.',
+  },
+  // Loras College — id 721 (homepage capture only, 2026-12-15)
+  721: {
+    schoolId: 721,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'broadcast link only.',
+        photos: 'menu link only.',
+        social: 'top utility icons only; no embed.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh Dec 15, "Ashley Leads Balanced Offensive Effort in Win Over Westminster", visually truncated to "…Win Over…"; Headlines list starts Dec 6.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu-only "Name, Image and Likeness".',
+      },
+    steal: 'Mascot-branded broadcast network name (Duhawk Broadcast Network) is ownable in a way "Live Video" never is.',
+  },
+  // Nebraska Wesleyan University — id 722 (homepage capture only, 2026-12-15)
+  722: {
+    schoolId: 722,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"PRAIRIE WOLVES / YOUTUBE", single item, half the section empty.',
+        photos: 'menu link only.',
+        social: 'menu links + gold "#NWUSPORTS / TWITTER" bar with no feed under it.',
+      },
+    pillars: {
+        tickets: 'menu-only "Ticket Information".',
+        sportHub: 'Hero: fresh 12.15.26 in Top Stories rail, "Four Earn CSC Academic All-District"; lead image carries no headline.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu-only "NIL Policy".',
+      },
+    steal: 'A community sponsor banner (TeamMates Mentoring) above the hero monetizes first paint without a splash gate.',
+  },
+  // Simpson College — id 723 (homepage capture only, 2026-12-15)
+  723: {
+    schoolId: 723,
+    audited: '2026-12-15',
+    media: {
+        audio: 'Homepage blocked at capture — blank after passed human verification; nothing recorded.',
+        video: 'Homepage blocked at capture — nothing recorded.',
+        photos: 'Homepage blocked at capture — nothing recorded.',
+        social: 'Homepage blocked at capture — nothing recorded.',
+      },
+    pillars: {
+        tickets: 'Homepage blocked at capture — nothing recorded.',
+        sportHub: 'Homepage at simpsonathletics.com rendered blank after passed human verification on 2026-12-15; recorded blocked, nothing invented.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet.',
+      },
+    steal: 'No steal claimed — the homepage rendered blank at capture; a later retry is the remaining route.',
+  },
+  // University of Dubuque — id 724 (homepage capture only, 2026-12-15)
+  724: {
+    schoolId: 724,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'none.',
+        social: 'per-team Facebook/X links in TEAMS menu only; no icons, no stream.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets Information".',
+        sportHub: 'Hero: undated, "Volleyball Earns Four College Sports Communicators Academic All-District Honors"; placement implies same-day, page never states it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu, first under Student-Athletes Resources.',
+      },
+    steal: 'Put NIL first in the student-athlete resources menu — recruits look there first.',
+  },
+  // Wartburg College — id 725 (homepage capture only, 2026-12-15)
+  725: {
+    schoolId: 725,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'inside social stream only.',
+        photos: 'none.',
+        social: 'large embedded "Social Media" stream @wartburgknights with filter dropdown; no header/footer icons.',
+      },
+    pillars: {
+        tickets: 'none ("All-Sport Passes" closest).',
+        sportHub: 'Hero: no true hero — "Recent Stories" equal-weight grid, lead Dec 15 "Walker Named AFCA First-Team All-American"; order non-chronological (Dec 15/14/14/15).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Knight Vision: a named network with its own domain is a destination, not a link.',
+  },
+  // East Texas Baptist University — id 726 (homepage capture only, 2026-12-15)
+  726: {
+    schoolId: 726,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'splash video blocks, "TIGERS #MOMENTS" WePlayed Dec 12, TOP VIDEOS led by Jan 2025/Jul 2022 items.',
+        photos: 'splash "PICS" + homepage gallery, newest Nov 17.',
+        social: 'header icons + "MEDIA WALL" stream.',
+      },
+    pillars: {
+        tickets: 'splash Tickets/Buy Tickets + "Ticket Info" menu.',
+        sportHub: 'Hero: splash event-led and same-day — "#ETBUGameDay / GAMEDAY / COUNTDOWN TO GAME", "Tuesday, December 15"; homepage promo hero undated "OWN THE MOMENT / ETBU TIGERS BASEBALL" with blank-slide fault; Latest News lags Nov 21–30.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: splash "NIL | OPENDORSE | ETBU MARKET PLACE".',
+      },
+    steal: 'A dated gameday surface with countdown, tickets, watch, pics, and NIL marketplace in one place is the wave\'s fullest conversion page.',
+  },
+  // Hardin-Simmons University — id 727 (homepage capture only, 2026-12-15)
+  727: {
+    schoolId: 727,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Latest Videos" rail, newest Dec 13.',
+        photos: 'newest Dec 11.',
+        social: 'lower "Social Media" section with tabs + footer Follow Us.',
+      },
+    pillars: {
+        tickets: 'prominent yellow nav "Tickets" button + Fan Zone.',
+        sportHub: 'Hero: fresh Dec 15, "Four Cowgirl Volleyball Players Named Academic All-District"; graphic bottom line cropped.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: buried "NIL Policy".',
+      },
+    steal: 'A yellow Tickets button in the top nav is the clearest ticket placement in the wave — steal the contrast.',
+  },
+  // Howard Payne University — id 728 (homepage capture only, 2026-12-15)
+  728: {
+    schoolId: 728,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"FEATURED VIDEOS" stale Nov 16–17.',
+        photos: 'counts per gallery, newest Dec 2.',
+        social: 'header icons + full "SOCIAL MEDIA" stream + footer Follow Us — strongest of the ASC batch.',
+      },
+    pillars: {
+        tickets: '"TICKETS" header bar + Fan Zone.',
+        sportHub: 'Hero: fresh "7 hours ago" Dec 15, "Ty Phillips: Athlete to Athletic Trainer"; image blank then badly cropped, heads cut off.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A feature-story hero ("Athlete to Athletic Trainer") with an hours-ago timestamp beats another awards release.',
+  },
+  // McMurry University — id 729 (homepage capture only, 2026-12-15)
+  729: {
+    schoolId: 729,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"WAR HAWKS #moments" WePlayed rail.',
+        photos: 'dedicated section, mixed stale items.',
+        social: '"#UNITEDASWARHAWKS" utility bar + "CONTENT STREAM" with filters.',
+      },
+    pillars: {
+        tickets: '"Buy Tickets" in Fan Zone dropdown.',
+        sportHub: 'Hero: fresh Dec 13 lead, rotation Dec 1–5.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: top-bar "Shop Official Gear | NIL Merch" + mid-page NIL banner.',
+      },
+    steal: 'Pair NIL merch with official gear in one top-bar link — NIL as commerce, not compliance.',
+  },
+  // Schreiner University — id 730 (homepage capture only, 2026-12-15)
+  730: {
+    schoolId: 730,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"LATEST VIDEOS" rail, thumbnails blank solid-red boxes.',
+        photos: '"PHOTOS" menu link only.',
+        social: 'header X/Facebook/Instagram icons + SOCIAL hero tab.',
+      },
+    pillars: {
+        tickets: 'menu-only "TICKETS".',
+        sportHub: 'Hero: empty — "TOP STORIES / SOCIAL / HEADLINES" tabs over a large empty black hero, confirmed on reload; calendar below current from Dec 16.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu-only "NIL OPPORTUNITIES".',
+      },
+    steal: 'Never ship an empty hero: one dated story card beats a black textured void with tabs.',
+  },
+  // University of Mary Hardin-Baylor — id 731 (homepage capture only, 2026-12-15)
+  731: {
+    schoolId: 731,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"CRU VIDEOS" verbatim "There are currently no videos".',
+        photos: 'menu link only.',
+        social: 'TWITTER/INSTAGRAM/FACEBOOK columns largely empty + sticky ticker icons.',
+      },
+    pillars: {
+        tickets: '"ATHLETIC TICKET SALES" in two menus.',
+        sportHub: 'Hero: undated, truncated headlines ("Nathan Fleming named ASC Men\'s Basketball Player of...").',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: strong but menu-buried — policy + "OPENDORSE" + "INFLUXER".',
+      },
+    steal: 'Offer both Opendorse and Influxer NIL doors — athletes pick their marketplace.',
+  },
+  // Centenary University (NJ) — id 732 (homepage capture only, 2026-12-15)
+  732: {
+    schoolId: 732,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'live links only.',
+        photos: '"PHOTO GALLERIES" section + Fan Zone gallery.',
+        social: 'header + sticky-bar icons; "SOCIAL ZONE" @CentCyclones stream with filters.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: undated rotator, "Women\'s Wrestling Competes at Golden Wolves Invite"; no dates on hero or Latest News.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Name the conference network in Fan Zone ("Atlantic East Network - Live Stream").',
+  },
+  // Gwynedd Mercy University — id 733 (homepage capture only, 2026-12-15)
+  733: {
+    schoolId: 733,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'links only.',
+        photos: 'dated albums.',
+        social: 'utility-bar icons + "#GOGRIFFINS" stream.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh Dec 14, "SCHICK NAMED AEC MEN\'S BASKETBALL DEFENSIVE PLAYER OF THE WEEK" (graphic misspells "DEFESNIVE").',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A dated player-of-the-week hero with a dated rail underneath is a clean freshness signal.',
+  },
+  // Immaculata University — id 734 (homepage capture only, 2026-12-15)
+  734: {
+    schoolId: 734,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'YouTube + "Tuesday Talk Podcast" links.',
+        photos: 'menu link only.',
+        social: 'header + sticky scoreboard icons; "#GOMACS" stream.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: same-day Dec 15, "Greppellini Named to Philly-SIDA Academic All-Area Men\'s Soccer Team", 6-slide rotator with SINGLE VIEW/GRID VIEW toggle.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: yes, "Name, Image, & Likeness" in nav.',
+      },
+    steal: 'A SINGLE VIEW/GRID VIEW toggle on the story rotator lets scanners and readers both win.',
+  },
+  // Marymount University — id 735 (homepage capture only, 2026-12-15)
+  735: {
+    schoolId: 735,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"VIDEOS" section, latest Nov 20 ("Made by Marymount, Ep. 65").',
+        photos: 'carousel, latest Dec 5.',
+        social: 'header/footer icons + "SAINTS SOCIAL" Instagram grid.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: undated Top Stories carousel, "MBB: Marymount Rolls Past Bridgewater".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A numbered episodic series ("Made by Marymount, Ep. 65") signals an ongoing content operation.',
+  },
+  // Pratt Institute — id 736 (homepage capture only, 2026-12-15)
+  736: {
+    schoolId: 736,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'none.',
+        social: 'fixed right-edge icon rail + footer icons; "Social Section" embed boxes empty white.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: undated awards rotator, kicker "ARCHIVES" on the lead story.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A fixed right-edge social rail is always visible without taking header space — once embeds render.',
+  },
+  // Saint Elizabeth University — id 737 (homepage capture only, 2026-12-15)
+  737: {
+    schoolId: 737,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'play-button cards inside social zone.',
+        photos: 'stale 2024/2024-25/2025.',
+        social: '"EAGLE SOCIAL ZONE" populated with 2022 video/gallery cards, all "0 views"; no header/footer icons.',
+      },
+    pillars: {
+        tickets: 'calendar "Buy tickets" link only.',
+        sportHub: 'Hero: mixed rotation — fresh Dec 14 volleyball records story alongside Oct 21 story (~55 days old).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A program-records season wrap ("SETS TWO PROGRAM RECORDS… IN 2026 SEASON") is a strong December hero.',
+  },
+  // Baruch College — id 738 (homepage capture only, 2026-12-15)
+  738: {
+    schoolId: 738,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"LATEST VIDEO" YouTube thumbnails.',
+        photos: '"RECENT GALLERIES", newest Nov 30.',
+        social: '"INSTAGRAM" section @BaruchAthletics + footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: none — leads with "LATEST NEWS" card grid, lead Dec 12.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A facility-closure alert with exact dates/reopen time is genuinely useful homepage information.',
+  },
+  // Brooklyn College — id 739 (homepage capture only, 2026-12-15)
+  739: {
+    schoolId: 739,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"BULLDOG VIDEOS" empty white box.',
+        photos: 'menu link only.',
+        social: 'header icons; "BULLDOG SOCIAL" heading over empty white area.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: 8-slide full-width carousel, undated, "Men\'s Basketball Rolls To Fifth Straight With Win Over CCNY In CUNYAC Opener".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Footer FloCollege logo at least names the platform — move it to the nav where fans look.',
+  },
+  // City College of New York — id 740 (homepage capture only, 2026-12-15)
+  740: {
+    schoolId: 740,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'none.',
+        social: 'header icons; "GET CONNECTED" heading over empty white space.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: 6-slide Top Stories, undated.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: yes — menu item + "ATHLETE\'S THREAD NIL APPAREL AVAILABLE NOW" promo.',
+      },
+    steal: 'NIL apparel promo on the homepage turns NIL into a product fans can buy.',
+  },
+  // Hunter College — id 741 (homepage capture only, 2026-12-15)
+  741: {
+    schoolId: 741,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'streaming promo only.',
+        photos: 'none.',
+        social: 'none visible anywhere.',
+      },
+    pillars: {
+        tickets: 'none visible.',
+        sportHub: 'Hero: stale Dec 6, "KAPLAN PLACES FIFTH AT SEASON OPENER", while MORE HAWK NEWS rail leads Dec 11.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none visible.',
+      },
+    steal: 'YouTube live streams are a legitimate zero-cost streaming home — label the destination.',
+  },
+  // John Jay College of Criminal Justice — id 742 (homepage capture only, 2026-12-15)
+  742: {
+    schoolId: 742,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Media Wall" heading, blank body.',
+        photos: 'nine cards + All Galleries.',
+        social: 'Fan Zone submenu + footer X/Instagram tiles; no header icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh but undated on page (link path Dec 14), player/rookie of the week honors; 8-slide rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image & Likeness (NIL)".',
+      },
+    steal: 'Mascot network branding (Bloodhounds Sports Network) with a clean /watch URL.',
+  },
+  // Lehman College — id 743 (homepage capture only, 2026-12-15)
+  743: {
+    schoolId: 743,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'four cards.',
+        social: 'Fan Zone submenu only (incl. "Youtube"); no icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: six-story mosaic, undated on page (link path Dec 13).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image And Likeness (NIL)".',
+      },
+    steal: 'A six-story mosaic hero shows breadth across sports in one screen.',
+  },
+  // Medgar Evers College — id 744 (homepage capture only, 2026-12-15)
+  744: {
+    schoolId: 744,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'YouTube column, Oct 24 item.',
+        photos: '"PHOTO ZONE", nine cards.',
+        social: '"SOCIAL MEDIA HUB" Facebook/Instagram/YouTube columns + footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: undated Top Stories rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A three-column Social Media Hub (Facebook/Instagram/YouTube) is a complete social block.',
+  },
+  // York College (CUNY) — id 745 (homepage capture only, 2026-12-15)
+  745: {
+    schoolId: 745,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"VIDEOS" section, latest Dec 13.',
+        photos: '"PHOTOS" counted cards (48, 72 photos).',
+        social: 'header icons only; no hub.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh Dec 15, "@yorkcardinals\' Joseph Repeats as CUNYAC Women\'s Indoor Track & Field Rookie of the Week", dated rail.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Same-day hero + dated rail is the CUNYAC freshness standard in this wave.',
+  },
+  // Alverno College — id 746 (homepage capture only, 2026-12-15)
+  746: {
+    schoolId: 746,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"FEATURED VIDEOS" three identical Hall of Fame items, Apr 27, no year.',
+        photos: 'Nov 19 card labeled "7 days ago" on Dec 15.',
+        social: 'header icons + Content Stream @alvernoinferno + footer Follow Us.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh, "Strong Inferno Second Half Falls Short at North Central" — "21 hours ago".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Relative hero timestamp ("21 hours ago") proves currency without a date line.',
+  },
+  // Christopher Newport University — id 747 (homepage capture only, 2026-12-15)
+  747: {
+    schoolId: 747,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"VIDEO ZONE" empty except SUBSCRIBE+.',
+        photos: 'CNUphotos.com link only.',
+        social: 'utility-bar icons; "SOCIAL MEDIA" heading, no posts, live placeholder link "test".',
+      },
+    pillars: {
+        tickets: 'prominent top-nav Tickets menu (Buy Tickets, Ticket Office Info, season-ticket interest form, group info, seating, policies) — best ticket placement of the batch.',
+        sportHub: 'Hero: strong rotator, undated — freshness unverifiable.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A full Tickets mega-menu (buy, office, group, seating, policies, interest form) is the wave\'s ticket-information standard.',
+  },
+  // Johnson & Wales University Charlotte — id 748 (homepage capture only, 2026-12-15)
+  748: {
+    schoolId: 748,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none (TV Timeout story in rotator).',
+        photos: 'stale trio Apr/Mar 2026 + Jul 2024.',
+        social: 'utility-bar icons + "JWU Wildcats on Instagram" section.',
+      },
+    pillars: {
+        tickets: 'icon-only to opponent\'s box office.',
+        sportHub: 'Hero: freshest of batch, Dec 15 player of the week + "TV Timeout Episode 9" story.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A named recurring series in the hero rotator ("TV Timeout Episode 9") builds appointment viewing.',
+  },
+  // Regent University — id 749 (homepage capture only, 2026-12-15)
+  749: {
+    schoolId: 749,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none named.',
+        photos: 'none.',
+        social: 'menu-only Instagram/Facebook; no icons, no feed.',
+      },
+    pillars: {
+        tickets: '"Ticketing" menu.',
+        sportHub: 'Hero: fresh Dec 12, last-second layup game story.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A last-second-win hero dated Dec 12 is exactly what a December homepage should lead with.',
+  },
+  // Salisbury University — id 750 (homepage capture only, 2026-12-15)
+  750: {
+    schoolId: 750,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Video Library" menu.',
+        photos: 'none named.',
+        social: '"Sea Gulls Social" embedded feed + bottom icons.',
+      },
+    pillars: {
+        tickets: 'none named.',
+        sportHub: 'Hero: same-day Dec 15 academic honors, text-heavy graphic lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL Information" menu.',
+      },
+    steal: 'Mascot network name (Sea Gull Sports Network) in Quick Links.',
+  },
+  // UC Santa Cruz — id 751 (homepage capture only, 2026-12-15)
+  751: {
+    schoolId: 751,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'watch links, no library section.',
+        photos: 'none named.',
+        social: 'header icons + Instagram grid with Load More.',
+      },
+    pillars: {
+        tickets: '"HOF Tickets" promo only.',
+        sportHub: 'Hero: same-day "4h ago" Dec 15 academic honors, graphic-only lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu + Influxer promo (blank text).',
+      },
+    steal: 'Header WATCH NOW pill + Banana Slugs Network brand is a strong watch stack.',
+  },
+  // University of Mary Washington — id 752 (homepage capture only, 2026-12-15)
+  752: {
+    schoolId: 752,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'links only.',
+        photos: 'Dec 2 tile + October tiles.',
+        social: 'left-rail Facebook-only box.',
+      },
+    pillars: {
+        tickets: 'prominent nav "Tickets" pill.',
+        sportHub: 'Hero: current Dec 14 milestone story (1,000th point), headline at fold edge.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: buried menu.',
+      },
+    steal: 'Nav Tickets pill next to Live Video pill — buy and watch side by side.',
+  },
+  // Warren Wilson College — id 753 (homepage capture only, 2026-12-15)
+  753: {
+    schoolId: 753,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none embedded.',
+        photos: 'Sep 2026 + May 2025 tiles, no captions.',
+        social: 'full-width "SOCIALMEDIA" Instagram section + footer icons.',
+      },
+    pillars: {
+        tickets: '"TicketSmarter - Official Ticket Resale Partner" only.',
+        sportHub: 'Hero: Dec 13, washed-out photo, headline below fold.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: buried menu.',
+      },
+    steal: 'Full-width Instagram section with Load More is a real social block — fix the heading spacing.',
+  },
+  // Augustana College (Illinois) — id 754 (homepage capture only, 2026-12-15)
+  754: {
+    schoolId: 754,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'YouTube icon only.',
+        photos: 'carousel, Nov 7/Oct 31 cards.',
+        social: 'header icons; "SOCIAL MEDIA" section empty white box.',
+      },
+    pillars: {
+        tickets: 'none visible.',
+        sportHub: 'Hero: fresh Dec 15 academic honors, legible single Top Story.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none visible.',
+      },
+    steal: 'One legible dated Top Story beats a cluttered rotator when the news is same-day.',
+  },
+  // Carroll University — id 755 (homepage capture only, 2026-12-15)
+  755: {
+    schoolId: 755,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'background-video hero + "PIO #moments" WePlayed playlists Dec 12.',
+        photos: 'four undated tiles.',
+        social: 'no header icons; SOCIAL MEDIA band mostly empty grey.',
+      },
+    pillars: {
+        tickets: 'none visible.',
+        sportHub: 'Hero: brand video hero, slogan only "FIRST. FOREMOST. FORWARD."; Top Stories below Dec 12 rotating to Dec 9.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none visible.',
+      },
+    steal: 'A background-video brand hero with a three-word slogan is a strong identity opener — pair it with a dated story above the fold.',
+  },
+  // Carthage College — id 756 (homepage capture only, 2026-12-15)
+  756: {
+    schoolId: 756,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'links only.',
+        photos: 'none named.',
+        social: 'top-bar icons + "#fiREDup" Content Stream with filters and embedded cards.',
+      },
+    pillars: {
+        tickets: '"Ticket Information" under GAME DAY.',
+        sportHub: 'Hero: fresh Dec 15 academic honors, photo + TOP HEADLINES rail, rotating to Dec 14.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none visible.',
+      },
+    steal: 'Hashtag content stream (#fiREDup) with network filters and real cards is the CCIW social standard.',
+  },
+  // Elmhurst University — id 757 (homepage capture only, 2026-12-15)
+  757: {
+    schoolId: 757,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'stale, newest May 23, 2026.',
+        social: 'header icons; "JAYS SOCIAL MEDIA / #FLYJAYSFLY" band empty.',
+      },
+    pillars: {
+        tickets: 'header "Tickets" pill to VBO Tickets + promo slide.',
+        sportHub: 'Hero: current Dec 14 wrestling story, rotator Dec 12–13.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: promo slide "ELMHURST ATHLETICS / POWERED BY INFLUXER" with QR code.',
+      },
+    steal: 'Header Tickets pill to a named vendor (VBO) plus a tickets promo slide — two paths to buy.',
+  },
+  // Illinois Wesleyan University — id 758 (homepage capture only, 2026-12-15)
+  758: {
+    schoolId: 758,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'VIDEO nav, MORE VIDEOS, "TITAN #MOMENTS" WePlayed Dec 5.',
+        photos: 'undated football "latest" in December.',
+        social: 'floating right-edge rail + populated "SOCIAL ZONE" Facebook cards + footer icons.',
+      },
+    pillars: {
+        tickets: 'per-event Hudl "Buy tickets" icon only.',
+        sportHub: 'Hero: freshest of batch, Dec 15 preview story; Dec 13 in rotation.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A populated SOCIAL ZONE plus floating rail plus footer icons is the wave\'s complete social stack.',
+  },
+  // Millikin University — id 759 (homepage capture only, 2026-12-15)
+  759: {
+    schoolId: 759,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'BIG BLUE VIDEO + "BIG BLUE #MOMENTS" WePlayed Dec 12.',
+        photos: 'none.',
+        social: 'header dropdown; "BIG BLUE SOCIAL / #GoBigBlue" band empty; footer icons.',
+      },
+    pillars: {
+        tickets: 'none found anywhere.',
+        sportHub: 'Hero: Dec 13 lead, first frame solid black void with headline below fold; later slide rendered normally.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Mascot-branded video section (BIG BLUE VIDEO) with Watch Live + Subscribe.',
+  },
+  // North Central College — id 760 (homepage capture only, 2026-12-15)
+  760: {
+    schoolId: 760,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'dated November items.',
+        photos: 'none.',
+        social: 'lower "STAY CONNECTED TO THE CARDINALS / FOLLOW US!" banner (incl. Snapchat) + "#WeAreNC" heading, no feed.',
+      },
+    pillars: {
+        tickets: 'none found anywhere.',
+        sportHub: 'Hero: fresh Dec 15 national player of the week honors.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image & Likeness".',
+      },
+    steal: 'National honors hero dated same-day is a prestige lead.',
+  },
+  // North Park University — id 761 (homepage capture only, 2026-12-15)
+  761: {
+    schoolId: 761,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'watch links/VSN only.',
+        photos: 'none.',
+        social: 'header icons + "Vikings Social" embedded feed.',
+      },
+    pillars: {
+        tickets: '"Ticketing" under Visitor Information + per-event Tickets links.',
+        sportHub: 'Hero: fresh Dec 15 center story flanked by Dec 14 stories.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: policy menu.',
+      },
+    steal: 'Three-story hero with today\'s story centered is a clean freshness hierarchy.',
+  },
+  // Wheaton College (Illinois) — id 762 (homepage capture only, 2026-12-15)
+  762: {
+    schoolId: 762,
+    audited: '2026-12-15',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Videos / ThunderVideos" empty ("There are currently no videos") with Load More; WePlayed ThunderMoments Dec 12.',
+        photos: 'ThunderPhotos.com link.',
+        social: 'menu-only links; no icons, no feed.',
+      },
+    pillars: {
+        tickets: 'Season Passes + Individual Game Ticket Info + scoreboard Buy tickets.',
+        sportHub: 'Hero: fresh Dec 15 All-America honors with dated sidebar.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: prominent — "NIL & Thunder Exchange" menu, large "NIL INFORMATION / THE THUNDER EXCHANGE" banner, promo tile.',
+      },
+    steal: 'The Thunder Exchange: a named NIL marketplace with banner + tile + menu is the wave\'s NIL standard.',
+  },
+  // Agnes Scott College — id 763 (homepage capture only, 2026-12-16)
+  763: {
+    schoolId: 763,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"SCOTTIES VIDEOS" YouTube, items March 14, 2024 and February 15, 2024.',
+        photos: '"SCOTTIES PHOTOS", mixed 2024–2026 albums.',
+        social: 'header X/Facebook/Instagram icons, "CONNECT WITH SCOTTIE ATHLETICS" section, footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: stale rotator, "Forbes Reaches 20 Point Milestone; Scotties Fall to Berry at Home" — NOVEMBER 16, rotating to November 9; image initially blank/black.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Name the network in the header (SCOTTIE NETWORK) beside LIVE STREAM and LIVE STATS — watch, listen, follow in one row.',
+  },
+  // Asbury University — id 764 (homepage capture only, 2026-12-16)
+  764: {
+    schoolId: 764,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'YouTube cards with Load More.',
+        photos: 'menu link only.',
+        social: 'header icons, mid-page "#TEAMAU" social wall with network filters, footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh full-bleed rotator, "Eagles Soar in Home Win, Lewis Fills Stat Sheet" — December 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL Store" in STORE menu only.',
+      },
+    steal: 'Hashtag social wall (#TEAMAU) with All/Facebook/Instagram/X filters mid-page, not just icons.',
+  },
+  // Belhaven University — id 765 (homepage capture only, 2026-12-16)
+  765: {
+    schoolId: 765,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'none.',
+        social: 'no header icons; lower "Blazers Social" section, single post tile; no footer social icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh but visually broken — "BEVERLY\'S TRIPLE DOUBLE LIFT BLAZERS OVER SOUTHEASTERN BAPTIST" — DECEMBER 15, over a large blank white image panel in both rotations observed.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A dated headline over a blank white panel is a broken hero, not a minimal one — fix the image pipeline.',
+  },
+  // Covenant College — id 766 (homepage capture only, 2026-12-16)
+  766: {
+    schoolId: 766,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Videos tab, April/May-dated items.',
+        photos: 'Photos tab, 2023-era albums.',
+        social: '"SCOTS UPDATES" module with Stories/Videos/Photos/Social tabs; no header/footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: slogan/recruiting-led, "CULTIVATING DISCIPLES PURSUING EXCELLENCE" / "BECOME A SCOT"; Top Stories below lead Dec 14, "Vanderwey Wins CCS Rookie of the Week".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A mission slogan hero with a recruiting CTA ("BECOME A SCOT") is a clear identity opener for a faith-based school — keep the dated Top Stories directly beneath it.',
+  },
+  // Huntingdon College — id 767 (homepage capture only, 2026-12-16)
+  767: {
+    schoolId: 767,
+    audited: '2026-12-16',
+    media: {
+        audio: 'Homepage blocked at capture — blank after passed human verification; nothing recorded.',
+        video: 'Homepage blocked at capture — nothing recorded.',
+        photos: 'Homepage blocked at capture — nothing recorded.',
+        social: 'Homepage blocked at capture — nothing recorded.',
+      },
+    pillars: {
+        tickets: 'Homepage blocked at capture — nothing recorded.',
+        sportHub: 'Homepage at huntingdonhawks.com rendered blank after passed human verification on 2026-12-16; recorded blocked, nothing invented.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet.',
+      },
+    steal: 'No steal claimed — the homepage rendered blank at capture; a later retry is the remaining route.',
+  },
+  // LaGrange College — id 768 (homepage capture only, 2026-12-16)
+  768: {
+    schoolId: 768,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'present but stale — Oct 22, Apr 10, Dec 1 2024 albums.',
+        social: 'footer Facebook/Instagram/Twitter/YouTube icons; per-story "Share On:" controls.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: recruiting/spotlight-led, "DO YOU HAVE WHAT IT TAKES?" / "WE ARE MORE" / "BECOME A LAGRANGE COLLEGE PANTHER"; Top Stories below lead Dec 15 CSC Academic All-District honors.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A named-athlete recruiting hero ("DO YOU HAVE WHAT IT TAKES?") with fresh news immediately below balances recruiting and fans.',
+  },
+  // Piedmont University — id 769 (homepage capture only, 2026-12-16)
+  769: {
+    schoolId: 769,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"LIONS VIDEOS" YouTube player with sport filter.',
+        photos: 'menu links only, incl. "Archived Photo Galleries (2010-2026)".',
+        social: 'utility-bar X/Facebook/Instagram/YouTube icons; "LIONS SOCIAL" section renders as an empty heading bar.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: graphic-only template hero ("WBB FINAL REPORT"), no date stamp on the hero itself; Latest Headlines below run Dec 15, 14, 11, 10, 6.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A dated Latest Headlines rail (Dec 15/14/11) proves currency — put the date on the hero card too.',
+  },
+  // Curry College — id 770 (homepage capture only, 2026-12-16)
+  770: {
+    schoolId: 770,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Facilities Video" banner.',
+        photos: 'none.',
+        social: 'header Instagram/X/Facebook icons, mid-page "Social Banners" ("FOLLOW US ON INSTAGRAM / TWITTER / FACEBOOK"), footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: dated but visually broken — "Scribner Drops 23 Points as Curry Roll Past Mitchell" — Dec 13, 2026; all hero/thumbnail images solid black boxes.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Labeled follow banners ("FOLLOW US ON INSTAGRAM") are clearer than bare icons.',
+  },
+  // Endicott College — id 771 (homepage capture only, 2026-12-16)
+  771: {
+    schoolId: 771,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'none. Page is hero + scoreboard + four promo banners + footer.',
+        social: 'none found in header, body, or footer.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh content, broken imagery — all slides December 15, 2026, lead men\'s ice hockey poll story; hero image area blank white on every slide.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Header WATCH LIVE is the right placement — name the network on the button, not only in the URL.',
+  },
+  // Gordon College — id 772 (homepage capture only, 2026-12-16)
+  772: {
+    schoolId: 772,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No video section recorded on the homepage.',
+        photos: 'No photo galleries recorded on the homepage.',
+        social: 'utility-bar Facebook/X/Instagram icons; lower "Instagram" section "@gordonathletics" rendered blank white. Video/galleries: rotating banner links above footer.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: healthy and current — "MEN\'S BASKETBALL COACH\'S CORNER: DECEMBER 14", 6-slide carousel Dec 9–14 with images rendering.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A coach\'s-corner hero dated Dec 14 is school-specific content no template supplies.',
+  },
+  // Johnson & Wales University Providence — id 773 (homepage capture only, 2026-12-16)
+  773: {
+    schoolId: 773,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"WILDCATS #moments" WePlayed highlights dated 2026/12/14.',
+        photos: 'present, Nov 17/12/11.',
+        social: 'header X/Facebook/Instagram/YouTube icons; embedded Instagram section "JWU Wildcats on Instagram".',
+      },
+    pillars: {
+        tickets: 'none found (header SHOP and DONATE instead).',
+        sportHub: 'Hero: fresh rotator, "Brea named to NFHCA Division III Senior Team" — December 15, 2026, cycling Dec 14/13.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: explicit "NIL" menu item.',
+      },
+    steal: 'Dated WePlayed #moments (Dec 14) is the wave\'s freshest highlights pattern.',
+  },
+  // Nichols College — id 774 (homepage capture only, 2026-12-16)
+  774: {
+    schoolId: 774,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"FEATURED VIDEOS" stale, "Mar 26"/"May 5"/"May 2" no year, out of order.',
+        photos: '"2 months ago"/"5 months ago", all showing identical count "121".',
+        social: 'header Facebook/Instagram/X/YouTube icons beside Tickets, footer "Follow Us:".',
+      },
+    pillars: {
+        tickets: 'prominent "Tickets" header button + "Ticket Information" menu.',
+        sportHub: 'Hero: fresh, "Bottone Earns CSC Academic All-District Honors" — "18 hours ago", following stories "3 days ago"/"4 days ago".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Tickets button in the header bar beside social icons is the placement to copy.',
+  },
+  // Roger Williams University — id 775 (homepage capture only, 2026-12-16)
+  775: {
+    schoolId: 775,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none, per-event links only.',
+        photos: 'none.',
+        social: 'icons hidden behind a "toggle social bar" grid icon; embedded "SOCIAL ZONE" feed lower.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: recent, "MEN\'S ICE HOCKEY: KWAK AND JASLOW PULL IN CNE WEEKLY NOD" — December 14, no year shown.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "OPENDORSE" under Student-Athletes menu.',
+      },
+    steal: 'An embedded SOCIAL ZONE feed carries the social job — don\'t also hide the icons behind a toggle.',
+  },
+  // Suffolk University — id 776 (homepage capture only, 2026-12-16)
+  776: {
+    schoolId: 776,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none embedded.',
+        photos: 'menu only ("Photo Gallery" vs footer "Photo Galleries").',
+        social: 'header icons, "#RAMNATION" band icons rendered as blank circles, footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh but visually broken — "Brennan, DeLucia Earn Academic All-District Honors" — December 15, 2026; hero and news images blank dark gradients.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Hashtag band branding (#RAMNATION) is right — blank-circle icons under it are not.',
+  },
+  // University of Hartford — id 777 (homepage capture only, 2026-12-16)
+  777: {
+    schoolId: 777,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Video tab player with six-item Watch list.',
+        photos: 'three cards incl. older "2025 Hartford Kickoff".',
+        social: '"Headlines / Social / Video" tabs above hero; full-width "SOCIAL MEDIA" promo; footer icons.',
+      },
+    pillars: {
+        tickets: 'prominent top "Tickets" menu ("BUY TICKETS NOW", "TICKETSMARTER (OFFICIAL RESELLER)", venue links) + event-card "Buy tickets".',
+        sportHub: 'Hero: intact auto-rotating Headlines hero, undated — "Pair of Hawks Garner Academic All-District Honors", no date on slide.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A Tickets mega-menu (buy now, official reseller, venues) plus event-card links is a complete ticket surface.',
+  },
+  // University of New England — id 778 (homepage capture only, 2026-12-16)
+  778: {
+    schoolId: 778,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'five YouTube cards in Social Zone, stale (titles ending "4/11/26", "1/24/26").',
+        photos: 'icon link only.',
+        social: '"SOCIAL ZONE" section with network icons, footer icons.',
+      },
+    pillars: {
+        tickets: 'event-card links only (Jan 2/3 hockey).',
+        sportHub: 'Hero: fresh and intact — "Eliot, Shumway collect Academic All-District® honors" — December 15, thumbnail rail Dec 12/11 with photos.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Intact dated hero with a dated photo rail is the CNE freshness standard in this wave.',
+  },
+  // Wentworth Institute of Technology — id 779 (homepage capture only, 2026-12-16)
+  779: {
+    schoolId: 779,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'links only.',
+        photos: 'none.',
+        social: 'header icons rendered blank black; "Social Banners" large black tiles; footer links.',
+      },
+    pillars: {
+        tickets: 'past-event link only (Dec 9 listing).',
+        sportHub: 'Hero: fresh content, broken imagery — 4-slide rotator all December 15, 2026; hero and thumbnails solid black/blank rectangles.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name, Image & Likeness" menu item.',
+      },
+    steal: 'Four same-day Dec 15 stories in one rotator shows publishing depth across sports.',
+  },
+  // Western New England University — id 780 (homepage capture only, 2026-12-16)
+  780: {
+    schoolId: 780,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'hero Top Video player with pause/fullscreen.',
+        photos: 'none.',
+        social: 'utility-bar icons, per-sport links, "Social Media Directory", embedded populated "Social Media" section with Load More.',
+      },
+    pillars: {
+        tickets: 'away-event scoreboard icon only.',
+        sportHub: 'Hero: fresh and functional — "Top Video" background behind rotating Top Stories, slides Dec 14–15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A video-background hero with pause/fullscreen controls makes the homepage move without a splash gate.',
+  },
+  // Alfred University — id 781 (homepage capture only, 2026-12-16)
+  781: {
+    schoolId: 781,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none embedded.',
+        photos: 'menu link only.',
+        social: 'header Facebook/X/Instagram/YouTube icons; "Social Media Central" menu; "#GoSaxons" Contentstream rendered as large blank white area.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh rotator, "Curran Earns Empire 8 Men\'s Basketball Co-Player of the Week" — DECEMBER 14, rotating Dec 12/11.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Name the conference network in the menu (Empire 8 Network) so fans know where streams live.',
+  },
+  // Elmira College — id 782 (homepage capture only, 2026-12-16)
+  782: {
+    schoolId: 782,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none embedded; "PODCAST" / "Inside the Nest" block "a month ago".',
+        photos: 'dated strip, Dec 5/5/3.',
+        social: 'header icons beside Tickets/Shop, footer "Follow Us:", "Follow Us On Socials!" quick link.',
+      },
+    pillars: {
+        tickets: 'prominent "Tickets" header button beside "Shop".',
+        sportHub: 'Hero: fresh, "Women\'s Volleyball Picks Up Three CSC Academic All-District Honors" — "19 hours ago", rail "a day ago"/"2 days ago"/"3 days ago".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Tickets and Shop buttons in the header beside social icons — commerce and community in one bar.',
+  },
+  // Hartwick College — id 783 (homepage capture only, 2026-12-16)
+  783: {
+    schoolId: 783,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Play of the Week cards in social stream.',
+        photos: 'dated, Nov 10/Nov 10/Nov 07.',
+        social: 'header Instagram/Facebook/X icons; large "Social" content stream of YouTube cards "@HartwickHawks".',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh rotator beside Schedule rail, "Hartwick Men\'s Basketball: Tyler Spencer Named Empire 8 Rookie of the Week" — Dec 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name, Image, and Likeness (NIL) Policy" menu item.',
+      },
+    steal: 'Play of the Week video cards inside the social stream merge highlights and social into one section.',
+  },
+  // Houghton University — id 784 (homepage capture only, 2026-12-16)
+  784: {
+    schoolId: 784,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none embedded.',
+        photos: 'menu link + bottom-bar Photos icon.',
+        social: 'mid-page "SOCIAL WALL" with network filters; fixed bottom icon bar.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: undated rotator, lead foregrounds an opponent win — "Penn State Behrend Wins Holiday Hoops Against Highlanders", no date displayed.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL Policy / Form" menu item.',
+      },
+    steal: 'A fixed bottom social bar keeps follow links present at every scroll depth.',
+  },
+  // Keuka College — id 785 (homepage capture only, 2026-12-16)
+  785: {
+    schoolId: 785,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Video Zone" May 2026 highlights.',
+        photos: 'none found.',
+        social: 'utility-bar icons; "Wolves Social Media" section empty green band; footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh dated Dec. 15, 2026, hero image large blank white area on load.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A deadline-dated merch splash (closes Dec 16) with a permanent-skip escape is commerce with manners.',
+  },
+  // Nazareth University — id 786 (homepage capture only, 2026-12-16)
+  786: {
+    schoolId: 786,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '2025-2026 team videos with ALL VIDEOS.',
+        photos: '"Action Photos For Sale" link.',
+        social: '"Social Media" tab beside Headlines/Calendar; footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: undated rotator, "Guay Named UCHC Rookie of the Week", no date shown; alt text suggests Dec 14 for a later slide.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: spelled-out "Name, Image And Likeness" menu item.',
+      },
+    steal: 'Social Media as a top tab beside Headlines puts the feed at hero level.',
+  },
+  // Russell Sage College — id 787 (homepage capture only, 2026-12-16)
+  787: {
+    schoolId: 787,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Recent Videos" Nov 24, 2026, blank/dark thumbnails.',
+        photos: 'none.',
+        social: 'header X/Instagram/Facebook/YouTube icons; "#SageNation" tab section; footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh date, broken presentation — "Four Gators Earn CSC Academic All-District Honors" — December 15, 2026; hero image black/blank, headline below fold partly obscured by cookie banner.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'E8 Network named on the schedule links themselves, at the moment of intent.',
+  },
+  // St. John Fisher University — id 788 (homepage capture only, 2026-12-16)
+  788: {
+    schoolId: 788,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'none.',
+        social: 'header Facebook/X/Instagram icons; "#GoFisher" Content Stream empty with large white gap.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh and functional — Dec. 15, 2026 men\'s ice hockey feature with clear photo, second Dec 15 slide in rotation.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A feature-story hero (special LATAM Cup experience) dated Dec 15 beats another awards release.',
+  },
+  // SUNY Polytechnic Institute — id 789 (homepage capture only, 2026-12-16)
+  789: {
+    schoolId: 789,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'stale/mixed — Apr 1 memorial first, then Sep 27/24.',
+        social: 'header Instagram/Facebook/X icons; "SOCIAL" section icons only, no feed.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh Dec 15 CSC honors, hero graphic text cropped at edges ("ALL DISTRICT" clipped).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL Information for Student-Athletes" menu item.',
+      },
+    steal: 'NIL information placed under Student-Athletes, where recruits actually look.',
+  },
+  // SUNY Brockport — id 790 (homepage capture only, 2026-12-16)
+  790: {
+    schoolId: 790,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Golden Eagles Videos", newest Nov 15.',
+        photos: 'three dated Dec 1.',
+        social: 'mid-page "Social Media" stream; Quick Links column with six networks incl. TikTok/Flickr; no header/footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh full-bleed rotator, "Golden Eagles Continue Holiday Giving Tradition for Ninth Consecutive Year" — Dec 14.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name, Image, Likeness Policy" menu item.',
+      },
+    steal: 'A community-giving tradition hero (ninth consecutive year) is December content with a heart.',
+  },
+  // SUNY Geneseo — id 791 (homepage capture only, 2026-12-16)
+  791: {
+    schoolId: 791,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'tab with future-dated "Dec 28" item, then Nov 21/15/7.',
+        social: 'header Instagram/Facebook/X icons only, no feed section.',
+      },
+    pillars: {
+        tickets: '"Ticket Information" menu item only.',
+        sportHub: 'Hero: fresh headlines tab, "Men\'s Basketball\'s Josh Garelle Named Empire 8 Rookie of the Week" — Dec 15, list Dec 15/13/10.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL Resources" menu item.',
+      },
+    steal: 'Headlines/Schedule/Galleries tabs compress the homepage into one scannable block.',
+  },
+  // Utica University — id 792 (homepage capture only, 2026-12-16)
+  792: {
+    schoolId: 792,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'menu-only highlight/interview links.',
+        photos: 'none.',
+        social: 'top banner icons, mid-page "SOCIAL MEDIA" stream with filters and Load More, footer icons.',
+      },
+    pillars: {
+        tickets: 'men\'s ice hockey season ticket menu item only.',
+        sportHub: 'Hero: fresh full-bleed rotator, AFCA First Team All-American story — DEC 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A labeled social banner above the nav plus a filtered stream plus footer icons is the complete stack.',
+  },
+  // Albertus Magnus College — id 793 (homepage capture only, 2026-12-16)
+  793: {
+    schoolId: 793,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"LATEST VIDEOS" heading, no items.',
+        photos: 'none.',
+        social: 'lower "Social" section with Twitter/Instagram/Facebook panels; no header icons.',
+      },
+    pillars: {
+        tickets: 'footer TicketSmarter sponsor logo only.',
+        sportHub: 'Hero: fresh but badly rendered — "Layup In Final Seconds From Velez Lifts Women\'s Basketball Over UMSV" — December 15, 2026, headline pushed below fold.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A last-seconds game-winner hero dated Dec 15 is exactly what a December homepage should lead with.',
+  },
+  // Colby-Sawyer College — id 794 (homepage capture only, 2026-12-16)
+  794: {
+    schoolId: 794,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"FEATURED VIDEOS" Nov 16 and January episodes.',
+        photos: 'all "a year ago".',
+        social: 'header icons beside Shop; "SOCIAL MEDIA" content stream; footer "Follow Us:".',
+      },
+    pillars: {
+        tickets: '"Tickets" in main navigation.',
+        sportHub: 'Hero: fresh, track semester-wrap lead — "3 days ago", rail "3 days ago"/"4 days ago"/"5 days ago".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Tickets in the main navigation, not buried in a fan menu.',
+  },
+  // Dean College — id 795 (homepage capture only, 2026-12-16)
+  795: {
+    schoolId: 795,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'photographer links in menu instead.',
+        social: 'top-bar X/Facebook/Instagram/YouTube icons; "#WEAREDEAN" stream empty white block with only controls.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh content, misordered rotator — Dec 6 cross country slide first, Dec 15 All-GNAC slide second.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Influxer" in three menus, not spelled out as NIL.',
+      },
+    steal: 'Influxer in three menus (Inside Athletics, Be a Bulldog, Fan Zone) — label it NIL so recruits recognize it.',
+  },
+  // Elms College — id 796 (homepage capture only, 2026-12-16)
+  796: {
+    schoolId: 796,
+    audited: '2026-12-16',
+    media: {
+        audio: 'Homepage blocked at capture — blank after passed human verification; nothing recorded.',
+        video: 'Homepage blocked at capture — nothing recorded.',
+        photos: 'Homepage blocked at capture — nothing recorded.',
+        social: 'Homepage blocked at capture — nothing recorded.',
+      },
+    pillars: {
+        tickets: 'Homepage blocked at capture — nothing recorded.',
+        sportHub: 'Homepage at athletics.elms.edu rendered blank after passed human verification on 2026-12-16; recorded blocked, nothing invented.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet.',
+      },
+    steal: 'No steal claimed — the homepage rendered blank at capture; a later retry is the remaining route.',
+  },
+  // Emmanuel College (Boston) — id 797 (homepage capture only, 2026-12-16)
+  797: {
+    schoolId: 797,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"SAINTS MEDIA" Photos/Videos tabs.',
+        photos: 'six dated with photo counts, newest Dec 6.',
+        social: 'left-rail Instagram/Facebook/X/YouTube icons, footer repeat, mid-page "#GOECSAINTS" Instagram feed.',
+      },
+    pillars: {
+        tickets: 'none found (SHOP and GIVE SAINTS instead).',
+        sportHub: 'Hero: fresh and functional — "Women\'s Volleyball Places Four on CSC Academic All-District Team" — Dec 15, secondary Dec 15/14/14.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Left-rail navigation with search and social icons is a distinctive, scannable layout.',
+  },
+  // Lasell University — id 798 (homepage capture only, 2026-12-16)
+  798: {
+    schoolId: 798,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'icon links only.',
+        photos: 'October soccer albums still fronted in December.',
+        social: 'top-nav icons, mid-page "SOCIAL ICONS" strip, footer repeat; no embedded feed.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: stale-ish and visually broken — Dec. 12, 2026 lead, hero image and thumbnails solid black rectangles.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Three social placements (nav, strip, footer) is the right instinct — add an embedded feed to complete it.',
+  },
+  // Mitchell College — id 799 (homepage capture only, 2026-12-16)
+  799: {
+    schoolId: 799,
+    audited: '2026-12-16',
+    media: {
+        audio: 'Homepage blocked at capture — blank after passed human verification; nothing recorded.',
+        video: 'Homepage blocked at capture — nothing recorded.',
+        photos: 'Homepage blocked at capture — nothing recorded.',
+        social: 'Homepage blocked at capture — nothing recorded.',
+      },
+    pillars: {
+        tickets: 'Homepage blocked at capture — nothing recorded.',
+        sportHub: 'Homepage at mitchellathletics.com rendered blank after passed human verification on 2026-12-16; recorded blocked, nothing invented.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet.',
+      },
+    steal: 'No steal claimed — the homepage rendered blank at capture; a later retry is the remaining route.',
+  },
+  // New England College — id 800 (homepage capture only, 2026-12-16)
+  800: {
+    schoolId: 800,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'full-bleed video band + YouTube section, items April 2026 stale.',
+        photos: 'none; Facilities carousel instead.',
+        social: 'menu network list; mid-page Contentstream "@NECAthletics" with filters; no header/footer icons.',
+      },
+    pillars: {
+        tickets: '"Football Ticketing and Parking" menu item only.',
+        sportHub: 'Hero: fresh rotator, "Gunnar Sibley Claims LEC Forward of the Week Honors" — December 14, right rail "Pilgrims of the Week".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Player-of-the-week hero plus a Pilgrims of the Week rail doubles the athlete spotlight.',
+  },
+  // Norwich University — id 801 (homepage capture only, 2026-12-16)
+  801: {
+    schoolId: 801,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Hudl items September stale.',
+        photos: 'menu link only.',
+        social: 'header "FOLLOW US //" icons; "#RollWick" content stream; lower follow band; footer icons.',
+      },
+    pillars: {
+        tickets: '"Ticket Information" menu item.',
+        sportHub: 'Hero: fresh Top Stories slider beside Schedule rail, Dec 14 women\'s ice hockey honors lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name, Image, and Likeness" menu item.',
+      },
+    steal: 'STREAMING as a main-nav item with per-sport platform notes (FloSports for football) is the wave\'s clearest watch surface.',
+  },
+  // Regis College (Massachusetts) — id 802 (homepage capture only, 2026-12-16)
+  802: {
+    schoolId: 802,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'menu link only.',
+        photos: 'menu link only.',
+        social: 'header Facebook/X/Instagram icons; large "Follow the Pride" cards; footer repeat.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: current headlines, broken imagery — "Regis Volleyball Places Four on CSC Academic All-District Team" — Dec. 15, 2026; hero photo blank dark-grey rectangle on every slide.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Large "Follow the Pride" cards are a stronger follow ask than icons alone.',
+  },
+  // Rivier University — id 803 (homepage capture only, 2026-12-16)
+  803: {
+    schoolId: 803,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'YouTube items inside stream, May stale.',
+        photos: 'none named.',
+        social: 'header Instagram/Facebook/X/YouTube icons; "#ROLL RAIDERS" content stream with filters.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: current and rendering correctly — Dec. 14, 2026 men\'s basketball lead with photo, three Dec 14 secondary cards.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: no explicit label; ambiguous "Raider Advantage" link.',
+      },
+    steal: 'A TV-branded nav item (RIVIER.TV) reinforced by a promo banner makes streaming a destination.',
+  },
+  // Saint Joseph's College of Maine — id 804 (homepage capture only, 2026-12-16)
+  804: {
+    schoolId: 804,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none embedded.',
+        photos: 'menu links only.',
+        social: 'header Email/YouTube/Instagram/Facebook icons; mid-page Content Stream; no footer icons, no X.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: current and rendering — "Four SJC Volleyball Players Earn CSC Academic All-District® Honors" — Dec 15, six-slide rotator Dec 15/14/12.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Mascot TV branding (GOMONKSTV) plus a Podcasts link covers watch and listen.',
+  },
+  // Simmons University — id 805 (homepage capture only, 2026-12-16)
+  805: {
+    schoolId: 805,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'SmugMug icon link only.',
+        social: 'header Instagram/SmugMug/Facebook/X icons; "Sharks IG" section beside "Shark of the Week"; footer repeat; per-sport Instagram icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: rotating Latest News carousel mixing Dec 15 with November 23/24 slides; first rendered center slide November 23.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Per-sport Instagram icons in the Sports menu serve sport-specific fans; SmugMug in the header names the photo home.',
+  },
+  // University of Saint Joseph (Connecticut) — id 806 (homepage capture only, 2026-12-16)
+  806: {
+    schoolId: 806,
+    audited: '2026-12-16',
+    media: {
+        audio: 'Homepage blocked at capture — blank after passed human verification; nothing recorded.',
+        video: 'Homepage blocked at capture — nothing recorded.',
+        photos: 'Homepage blocked at capture — nothing recorded.',
+        social: 'Homepage blocked at capture — nothing recorded.',
+      },
+    pillars: {
+        tickets: 'Homepage blocked at capture — nothing recorded.',
+        sportHub: 'Homepage at usjbluejays.com rendered blank after passed human verification on 2026-12-16; recorded blocked, nothing invented.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet.',
+      },
+    steal: 'No steal claimed — the homepage rendered blank at capture; a later retry is the remaining route.',
+  },
+  // Anderson University (Indiana) — id 807 (homepage capture only, 2026-12-16)
+  807: {
+    schoolId: 807,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none embedded.',
+        photos: 'menu link only.',
+        social: 'header icons; lower "Social Stream" panels blank white.',
+      },
+    pillars: {
+        tickets: '"Ticket Information" menu item.',
+        sportHub: 'Hero: current-dated, visually broken — "Raven Scoreboard" — DECEMBER 12, 2026 over a blank solid-orange panel; Next Event countdown all zeros.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Influxer NIL" menu item.',
+      },
+    steal: 'Name the platform in the menu ("Hudl Live Video") beside the school-branded AU Live Stream button.',
+  },
+  // Berea College — id 808 (homepage capture only, 2026-12-16)
+  808: {
+    schoolId: 808,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'inside social section, senior-day albums.',
+        social: 'no header icons; dedicated "Social Media" section with All/Facebook/Instagram/Photos filters.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh and working — Dec. 14, 2026 men\'s basketball lead, full-bleed photos, headline below image.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A filtered Social Media section with a Photos tab merges social and galleries into one block.',
+  },
+  // Bluffton University — id 809 (homepage capture only, 2026-12-16)
+  809: {
+    schoolId: 809,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated; large blank black/purple panel mid-page.',
+        photos: 'per-event Photos links only.',
+        social: 'no header icons; "TWITTER" section rendered empty.',
+      },
+    pillars: {
+        tickets: '"Hometown Ticketing" menu item plus per-event Tickets links.',
+        sportHub: 'Hero: fresh-dated, visually broken — "FOUR EARN ACADEMIC ALL-DISTRICT HONORS" — DECEMBER 15, 2026; hero black/blank on every slide, thumbnails alt text only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name Image and Likeness Policy" menu item.',
+      },
+    steal: 'Named ticketing platform (Hometown Ticketing) plus per-event links covers planners and impulse buyers.',
+  },
+  // Earlham College — id 810 (homepage capture only, 2026-12-16)
+  810: {
+    schoolId: 810,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'two tiles incl. "WSOC VS ANDERSON - OCT. 6, 2021".',
+        social: '"#FFIL" / "FIGHT FIGHT INNER LIGHT" content stream with no cards rendered; no header/footer icons.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh rotator, "AGUERO SCORES CAREER HIGH AGAINST MSJ" — December 12.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A career-high performance hero dated Dec 12 is athlete-first storytelling.',
+  },
+  // Franklin College — id 811 (homepage capture only, 2026-12-16)
+  811: {
+    schoolId: 811,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Grizzlies Media" Videos tab, championship highlights.',
+        photos: 'Photos tab.',
+        social: 'utility-bar Facebook/X/Instagram icons; "Stay Connected" section empty navy panel.',
+      },
+    pillars: {
+        tickets: 'large "PURCHASE HOME GAME TICKETS" banner with Purchase Tickets link, inside Awards carousel.',
+        sportHub: 'Hero: fresh full-bleed rotator, CSC Academic All-District lead — December 15, second Dec 15 story in rotation.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A full-width PURCHASE HOME GAME TICKETS banner is a clear conversion surface — give it its own slot, not the Awards carousel.',
+  },
+  // Hanover College — id 812 (homepage capture only, 2026-12-16)
+  812: {
+    schoolId: 812,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'live links only.',
+        photos: 'dated carousel, Dec 5/5, Oct 24.',
+        social: 'header icons; prominent mid-page "SOCIAL" stream with filters and loaded cards.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: fresh Stories mosaic, Dec 15 lead plus three more Dec 15 cards; headline text largely obscured by black bars in rendering.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'HOME EVENT LIVE STREAM in the main nav is unambiguous watch placement.',
+  },
+  // Manchester University — id 813 (homepage capture only, 2026-12-16)
+  813: {
+    schoolId: 813,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: '"Flickr Photo Galleries" menu item.',
+        social: 'no header/footer icons; lower "Social Media" band empty grey textured section.',
+      },
+    pillars: {
+        tickets: 'none found.',
+        sportHub: 'Hero: functional rotator, Dec 12 wrestling lead auto-advancing to Dec 12 basketball; headline below image.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Naming the photo home (Flickr Photo Galleries) sets expectations before the click.',
+  },
+  // Mount St. Joseph University — id 814 (homepage capture only, 2026-12-16)
+  814: {
+    schoolId: 814,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Lion Vision" module, Dec 5/5/3, Nov 22.',
+        photos: 'four, newest Dec 7.',
+        social: 'gold-bar X/Instagram/YouTube icons; "#DEFENDTHEMOUNT" stream filters with no posts.',
+      },
+    pillars: {
+        tickets: '"Get Tickets" menu item.',
+        sportHub: 'Hero: fresh rotator, Dec 14 basketball lead, Dec 15 AFCA All-America in rotation; right column beside hero blank.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'Mascot-branded video module (Lion Vision) with December-dated entries beside galleries.',
+  },
+  // Rose-Hulman Institute of Technology — id 815 (homepage capture only, 2026-12-16)
+  815: {
+    schoolId: 815,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"VIDEO CENTER", Dec 5/Nov 1/Oct 28.',
+        photos: 'menu Photos link.',
+        social: 'top-bar Facebook/Instagram/X/YouTube/newsletter icons; footer icons; "SOCIAL MEDIA" band empty grey space.',
+      },
+    pillars: {
+        tickets: 'buy-tickets icons on home-event cards.',
+        sportHub: 'Hero: static four-story mosaic, no dates or categories on tiles; lead undated.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'A free mobile app promo banner below the hero is a clear download ask.',
+  },
+  // Transylvania University — id 816 (homepage capture only, 2026-12-16)
+  816: {
+    schoolId: 816,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'April-dated items, no year shown.',
+        photos: 'October albums, first thumbnail broken.',
+        social: '"#WingsUp" Social Center empty white box, FACEBOOK/INSTAGRAM headings only; no header/footer icons.',
+      },
+    pillars: {
+        tickets: 'main-nav "BUY TICKETS" plus per-event link.',
+        sportHub: 'Hero: fresh rotator with NOW VIEWING story list, "Women\'s Basketball Rolls Past Hanover" — Dec 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: none found.',
+      },
+    steal: 'WATCH LIVE and BUY TICKETS side by side in the main nav — watch and buy in one glance.',
+  },
+  // Maranatha Baptist University — id 817 (homepage capture only, 2026-12-16)
+  817: {
+    schoolId: 817,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Watch live cards, all carrying identical Dec 15 date pills.',
+        photos: 'four cards, newest Dec 12; "Photos (1968-Present)" menu archive.',
+        social: 'header Instagram/Facebook/X/YouTube icons; lower Social Media feed section with filters and Load More.',
+      },
+    pillars: {
+        tickets: '"Tickets" menu item only, buried.',
+        sportHub: 'Hero: fresh 5-story rotator with pause control and story tabs, "Work Left on the Home Floor" — Dec 15, rail Dec 12/8/6/5.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'LIVE STREAM in the header plus an on-page Watch live section is prominent for a one-school independent — name the provider.',
+  },
+  // Catholic University of America — id 818 (homepage capture only, 2026-12-16)
+  818: {
+    schoolId: 818,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'postgame videos Dec 2 and Nov 21, 2026.',
+        photos: 'four, undated.',
+        social: 'header Facebook/X/Instagram/YouTube icons; embedded "Social Media" stream, @catholicu_cards.',
+      },
+    pillars: {
+        tickets: 'Gameday menu "Ticketing" only.',
+        sportHub: 'Hero: fresh rotator, "Cardinals Land Three on CSC All-District Team" — December 15, 2026; hero image initially blank white, then loaded.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: Inside Athletics menu, spelled out "Name, Image and Likeness".',
+      },
+    steal: 'Name the provider and the archive separately ("Watch Live On FloCollege" / "Archive Video Portal (BlueFrame)") so fans know live from replay.',
+  },
+  // Drew University — id 819 (homepage capture only, 2026-12-16)
+  819: {
+    schoolId: 819,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"DREW TUBE" stale — Oct 19, May 14, May 1; two thumbnails blank green.',
+        photos: 'menu link only.',
+        social: 'no header/footer icons; "#RANGERUP" wall, @godrewrangers.',
+      },
+    pillars: {
+        tickets: 'prominent banner above hero, "CLICK HERE FOR TICKETS", Palestra game Jan 10, 2027.',
+        sportHub: 'Hero: fresh, "Brown Selected as Landmark Conference Field Athlete of the Week" — DEC 15; hero image initially blank navy, then loaded.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A single-event tickets banner above the hero ("CLICK HERE FOR TICKETS") for the Palestra game is the wave\'s clearest event sell.',
+  },
+  // Elizabethtown College — id 820 (homepage capture only, 2026-12-16)
+  820: {
+    schoolId: 820,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"BLUE JAYS TV" mixed — newest Nov 24, 2026, another slide March 2025 press conferences.',
+        photos: 'menu link; social-wall gallery stale, "Men\'s Lacrosse vs. Arcadia 2.23.22".',
+        social: 'header icons; "FLY TOGETHER" stream with Twitter/Instagram/Galleries/Facebook/YouTube filters.',
+      },
+    pillars: {
+        tickets: 'splash TICKETS control plus per-event "Buy tickets" links.',
+        sportHub: 'Hero: fresh, "Dueling double-doubles power women\'s basketball over Widener" — 12.15.26; hero image initially black rectangle.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name, Image, Likeness Information" menu.',
+      },
+    steal: 'An event splash with a TICKETS control sells the Palestra game before the homepage — keep the "Continue To Home Page" escape obvious.',
+  },
+  // Goucher College — id 821 (homepage capture only, 2026-12-16)
+  821: {
+    schoolId: 821,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'no dedicated section.',
+        photos: 'SmugMug tiles, undated.',
+        social: '"Social Stream" with live Instagram embed @gouchergophers; Facebook embed blank white box; footer icons render as tofu glyph.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh headline, broken imagery — "Three Gophers Earn CSC Academic All-District Honors" — December 15, 2026, over blank blue/black gradient; Dec 10/9 slides same.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'An alumni-discount streaming banner ("EXCLUSIVE ALUMNI DISCOUNT OFFER / WATCH EVERY GAME") turns the conference deal into a membership pitch.',
+  },
+  // Juniata College — id 822 (homepage capture only, 2026-12-16)
+  822: {
+    schoolId: 822,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"RECENT VIDEOS" fresh, Dec 11 and Dec 6, thumbnails blank.',
+        photos: 'tiles undated, thumbnails blank.',
+        social: '"Social Stream" Instagram embed rendering; footer Instagram link only.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh headline, broken imagery — "Juniata Volleyball Honored with All-Region Selections" — December 12, 2026, over blank dark box; thumbnails blank.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name, Image, & Likeness" menu.',
+      },
+    steal: 'Put the streaming brand in the top nav ("FLO SPORTS INFO") where a first-time visitor can\'t miss it.',
+  },
+  // Lycoming College — id 823 (homepage capture only, 2026-12-16)
+  823: {
+    schoolId: 823,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'no dedicated section.',
+        photos: 'none.',
+        social: '"Social Media Wall" / "GET CONNECTED" with All/Facebook/Instagram/Twitter/YouTube filters, posts rendering @lycoathletics; footer icons incl. LinkedIn and Snapchat.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated — "Lycoming lands four on CSC Academic All-District Team", no date on hero; image renders.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A five-network Social Media Wall with rendering posts is the Landmark\'s working social section — copy the filter set.',
+  },
+  // Moravian University — id 824 (homepage capture only, 2026-12-16)
+  824: {
+    schoolId: 824,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"VIDEO GALLERY" fresh, Dec 12 and Dec 3, 2026.',
+        photos: 'stale, latest Sep 16, 2026, thumbnails alt-text boxes.',
+        social: 'header, "#HOUNDEM" section, and footer links (TikTok/Instagram/Facebook/Twitter/Youtube); no embedded posts visible.',
+      },
+    pillars: {
+        tickets: '"Tickets" links in hero/scoreboard event rows.',
+        sportHub: 'Hero: fresh headline, broken rendering — "Four Greyhounds Selected College Sports Communicators Women\'s Volleyball Academic All-District" — December 15, 2026; hero image blank white, nav and header social icons invisible bars.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A "WATCH ON FLO COLLEGE" sponsor-strip button names the provider even on a Presto template.',
+  },
+  // Susquehanna University — id 825 (homepage capture only, 2026-12-16)
+  825: {
+    schoolId: 825,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"river hawks spotlight", undated.',
+        photos: 'absent.',
+        social: '"hawks media" icon row (Video, WQSU, YouTube, Instagram, Twitter, Facebook) plus "Social Directory"; no embed.',
+      },
+    pillars: {
+        tickets: 'prominent as lead news story; no pricing, no nav item.',
+        sportHub: 'Hero: undated — no hero carousel; "LATEST NEWS" lead "Tickets on Sale for Men\'s Basketball\'s Palestra Game vs. Scranton", no date shown.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Lead the news rail with the ticket sale itself — the Palestra story is the promotion.',
+  },
+  // University of Scranton — id 826 (homepage capture only, 2026-12-16)
+  826: {
+    schoolId: 826,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Highlights", four videos, undated.',
+        photos: '"Slideshow" region empty, heading only.',
+        social: 'header icons; "#GOROYALS" content stream with no posts rendered.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "Three from Women\'s Volleyball Named to CSC Academic All-District Team; Quirk Advances to Academic All-America Ballot" — December 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'An empty #GOROYALS stream is a broken promise — populate it or cut the heading.',
+  },
+  // Wilkes University — id 827 (homepage capture only, 2026-12-16)
+  827: {
+    schoolId: 827,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'tiles inside social stream, undated.',
+        photos: 'none.',
+        social: 'no header/footer icons; menu social links; "COLONELS SOCIAL" / "#EarnYourRank" stream with YouTube/Instagram/Facebook filters, posts rendering.',
+      },
+    pillars: {
+        tickets: 'Fan Zone "Game Day Tickets" menu only.',
+        sportHub: 'Hero: fresh rotator, "Four Wilkes Women\'s Volleyball Colonels Named to CSC Academic All-District Team" — 12-15-26; Dec 15/13 slides behind it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL Guidelines" and "NIL Disclosure Form" menu.',
+      },
+    steal: 'Pair NIL guidelines with the disclosure form in one menu — policy and paperwork together.',
+  },
+  // Bard College — id 828 (homepage capture only, 2026-12-16)
+  828: {
+    schoolId: 828,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'fresh with counts — Dec 9 (72 photos), Dec 5 (63), Dec 1 (41), Nov 21 (67).',
+        social: 'mid-page "SOCIAL" section, Instagram-only embed, six tiles @bardathletics; per-sport Instagram links; no Facebook/X/YouTube icons.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "Kennedy Farrell named Liberty League Rookie of the Week" — Dec 14; image rendered.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Gallery cards with dates and photo counts (Dec 9, 72 photos) set expectations before the click — the wave\'s best gallery labeling.',
+  },
+  // Clarkson University — id 829 (homepage capture only, 2026-12-16)
+  829: {
+    schoolId: 829,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"GOLDEN KNIGHT VIDEOS" Dec 5/4, Nov 28/21.',
+        photos: 'no dated section.',
+        social: 'footer Instagram/Twitter/Youtube icons; per-team Facebook/X/Instagram links; no embed.',
+      },
+    pillars: {
+        tickets: 'top-nav "TICKETS" with purchase/season/group items.',
+        sportHub: 'Hero: fresh, "Four Clarkson Volleyball Players Named to CSC Academic All-District List" — DEC 15; Dec 14 slides behind it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Top-nav TICKETS with season, single-game, and group items is the Liberty League\'s fullest ticket surface.',
+  },
+  // Hobart College — id 830 (homepage capture only, 2026-12-16)
+  830: {
+    schoolId: 830,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Videos", three tiles, undated.',
+        photos: 'none; Fan Zone "Photography" menu item.',
+        social: 'no icons or embed; per-team Facebook/X/Instagram menu links plus Fan Zone "Social Media".',
+      },
+    pillars: {
+        tickets: 'buried "Buy tickets" on a Jan 2, 2027 hockey schedule item; no nav item.',
+        sportHub: 'Hero: fresh, "DIXON EARNS AFCA 1ST-TEAM ALL-AMERICA HONORS" — Dec 15 (Hobart Football); More Stories Dec 15/15/12/11 incl. William Smith volleyball.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL" menu item.',
+      },
+    steal: 'One shared homepage with both school names in the header serves two programs without splitting the audience — keep More Stories balanced across both.',
+  },
+  // Ithaca College — id 831 (homepage capture only, 2026-12-16)
+  831: {
+    schoolId: 831,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'no dedicated section; generic ticker links and YouTube icon only.',
+        photos: 'stale tiles — "Field Hockey | 21.10.2026", "Women\'s Soccer | 18.10.2026", older May tiles; DD.MM.YYYY format inconsistent with news-date style.',
+        social: '"SOCIAL ZONE" with Twitter/X, Instagram, Facebook, YouTube icons plus a Photo Galleries link; Instagram embeds under "BOMBER_SPORTS" with late-November tiles.',
+      },
+    pillars: {
+        tickets: 'absent, no label in nav, ticker, sections, or footer.',
+        sportHub: 'Hero: fresh, "CSC RELEASES ACADEMIC ALL-DISTRICT WOMEN\'S VOLLEYBALL TEAMS" — Volleyball | December 15 (no year in hero line).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: main-nav item "NIL" between INSIDE ATHLETICS and FAN ZONE — surfaced.',
+      },
+    steal: 'NIL as a main-nav item, not a policy submenu — one of only two surfaced NIL placements in the wave.',
+  },
+  // Rensselaer Polytechnic Institute (RPI) — id 832 (homepage capture only, 2026-12-16)
+  832: {
+    schoolId: 832,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'no dedicated section; YouTube icon only.',
+        photos: 'absent.',
+        social: '"Social Media" / "Follow the Engineers" block — Instagram, Facebook, Twitter/X, YouTube, "Newsletter/E-Mail", "Other Social Link"; no embeds.',
+      },
+    pillars: {
+        tickets: '"Ticket Information" in Quick Links; no pricing shown.',
+        sportHub: 'Hero: fresh rotating, "RPI Athletics Releases 2027 Baseball, Softball and Lacrosse Schedules" — December 15, 2026; older slides behind it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent on visible surface.',
+      },
+    steal: '"Ticket Information" in Quick Links is findable without a top-nav slot — one step from prominent.',
+  },
+  // Rochester Institute of Technology (RIT) — id 833 (homepage capture only, 2026-12-16)
+  833: {
+    schoolId: 833,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh inside RIT SPORTS NETWORK — December 12 and December 8, 2026, "See All Videos".',
+        photos: 'absent.',
+        social: 'top black-bar icons — App, Facebook, Twitter/X, Instagram, YouTube; no embeds.',
+      },
+    pillars: {
+        tickets: '"Tickets" in collapsed hamburger menu only; orange utility bar shows "Give", "Shop", "RIT.edu"; no pricing shown.',
+        sportHub: 'Hero: fresh, "Women\'s Volleyball duo lands CSC Academic All-District honors" — "Women\'s Volleyball-December 15, 2026".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent on visible surface.',
+      },
+    steal: 'A named network section (RIT SPORTS NETWORK) with Dec 12 video is the Liberty League\'s streaming counterexample — copy the branding.',
+  },
+  // Skidmore College — id 834 (homepage capture only, 2026-12-16)
+  834: {
+    schoolId: 834,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'one undated YouTube item in stream.',
+        photos: 'year-labeled only — "Raking for Seniors 2026!" (26 photos), "2026 FOSA Hall of Fame" (34), "Thoroughbred Cup 2025" (72).',
+        social: 'footer icons; "Skidmore Media" stream in narrow left column, large empty white space right.',
+      },
+    pillars: {
+        tickets: 'Fans menu "Ticket Central" plus event "Buy tickets" icons.',
+        sportHub: 'Hero: fresh, "Four Skidmore volleyball players earn CSC Academic All-District® honors" — Dec 15; Dec 14/9 slides behind it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"Ticket Central" naming in the Fans menu plus per-event buy icons covers browse and intent.',
+  },
+  // St. Lawrence University — id 835 (homepage capture only, 2026-12-16)
+  835: {
+    schoolId: 835,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Saints on YouTube" fresh — Dec 10, 5, 4, 2026; featured item "0 VIEWS".',
+        photos: 'absent; "Photo Store" menu item.',
+        social: 'top utility-bar Facebook/X/Instagram/YouTube/RSS icons, all five accessible-named "Test 1"; no embed, no footer icons.',
+      },
+    pillars: {
+        tickets: 'prominent top-nav "Tickets" plus Fans menu and event links.',
+        sportHub: 'Hero: fresh, "Chin, Ruggiero Headline ECAC Monthly Award Winners" — 12.15.2026; Dec 14 slides behind it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Top-nav Tickets plus per-event buy links is the complete ticket path — menu, nav, and moment of intent.',
+  },
+  // Union College — id 836 (homepage capture only, 2026-12-16)
+  836: {
+    schoolId: 836,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'stale/undated carousel — 2024 NCAA and 2023 championship titles, no dates displayed.',
+        social: '"THE STORY OF U" section with X/Instagram follow links, no feed rendered; "Social Media Directory" menu.',
+      },
+    pillars: {
+        tickets: 'top-nav "TICKETS" plus event link.',
+        sportHub: 'Hero: fresh headline pair, both Dec 15 — "FIVE GARNET CHARGERS EARN ACADEMIC ALL-DISTRICT HONORS" and "BELL NAMED LIBERTY LEAGUE PERFORMER OF THE WEEK"; Dec 14/12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Top-nav TICKETS beside a two-story Dec 15 headline pair pairs commerce with currency.',
+  },
+  // Vassar College — id 837 (homepage capture only, 2026-12-16)
+  837: {
+    schoolId: 837,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stream tiles, largely undated.',
+        photos: 'absent.',
+        social: 'no header/footer icons; "FOLLOW THE BREWERS" sponsor tile with icons; "#BREWERPRIDE" stream in narrow left column, large empty grey area right.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "Three Brewers Earn CSC Academic All-District Accolades" — Dec 15; Dec 15/9 slides behind it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Hashtag stream branding (#BREWERPRIDE) with network filters — widen the column so it doesn\'t strand grey space.',
+  },
+  // William Smith College — id 838 (homepage capture only, 2026-12-16)
+  838: {
+    schoolId: 838,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Videos", three tiles, undated.',
+        photos: 'absent.',
+        social: 'no icons or embed; menu-only per-team links.',
+      },
+    pillars: {
+        tickets: 'buried schedule "Buy tickets" link only.',
+        sportHub: 'Hero: fresh, "DIXON EARNS AFCA 1ST-TEAM ALL-AMERICA HONORS" — Dec 15 (Hobart Football); More Stories includes Dec 15 William Smith Volleyball.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL" menu item.',
+      },
+    steal: 'A Dec 15 William Smith volleyball story in More Stories keeps the shared hero honest for both programs.',
+  },
+  // Eastern Connecticut State University — id 839 (homepage capture only, 2026-12-16)
+  839: {
+    schoolId: 839,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"VIDEO HIGHLIGHTS" latest Dec 2, 2026.',
+        photos: 'present, undated titles.',
+        social: 'no header/footer icons; "#GoEast" content stream, tiles initially videos.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "Casondra Caldwell Earns LEC Field Athlete of the Week for Women\'s Indoor Track & Field" — December 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: dual naming — "Influxer/NIL" and "Name, Image, and Likeness (NIL)" menus.',
+      },
+    steal: 'Dual NIL naming ("Influxer/NIL" store plus spelled-out policy) covers commerce and compliance in two menus.',
+  },
+  // Keene State College — id 840 (homepage capture only, 2026-12-16)
+  840: {
+    schoolId: 840,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — Dec 15/14/13 plus "OWL #MOMENTS" WePlayed Dec 13.',
+        photos: 'absent as homepage section.',
+        social: 'no header/footer icons; "OWL SOCIAL" embed @keenestateowls.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets" plus event "Buy tickets" links.',
+        sportHub: 'Hero: fresh text, broken image — "URNEZIS NAMED LITTLE EAST CONFERENCE MEN\'S TRACK ATHLETE OF THE WEEK" — DECEMBER 15; hero image cropped to a thin top strip over blank white.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: standalone top-nav "NIL" link plus submission/policy menu items — surfaced.',
+      },
+    steal: 'A standalone top-nav NIL link with submission and policy items behind it is the wave\'s fullest NIL surface.',
+  },
+  // Plymouth State University — id 841 (homepage capture only, 2026-12-16)
+  841: {
+    schoolId: 841,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"PANTHERS #MOMENTS" WePlayed Dec 12, 2026.',
+        photos: 'fresh inside social section, Dec 12, 2026.',
+        social: 'header Facebook/X/Instagram/YouTube icons; "PANTHERS SOCIAL" embed with photo-galleries filter.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "VB: TWO PANTHERS RECOGNIZED BY COLLEGE SPORTS COMMUNICATORS FOR ACADEMIC EXCELLENCE" — December 15, 2026; Dec 14/12 slides behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NAME, IMAGE & LIKENESS POLICY" menu only.',
+      },
+    steal: 'WePlayed #moments dated Dec 12 keeps highlights current without a production staff.',
+  },
+  // Rhode Island College — id 842 (homepage capture only, 2026-12-16)
+  842: {
+    schoolId: 842,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent as section.',
+        photos: 'menu link only.',
+        social: 'no header/footer icons; "Social Media Zone" narrow left column, four Instagram cards each "No Instagram caption available", large empty gold area right.',
+      },
+    pillars: {
+        tickets: 'Fan Zone menu only.',
+        sportHub: 'Hero: fresh, "LAUREN SABIA NAMED TO WEEKLY NEWBA HONOR ROLL" — December 15; Dec 13–14 rail behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: policy menu.',
+      },
+    steal: 'Separate live from archive by name ("Watch Live on FloCollege" / "Anchormen Network (Archived Games)").',
+  },
+  // University of Massachusetts Boston — id 843 (homepage capture only, 2026-12-16)
+  843: {
+    schoolId: 843,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated, baseball home-run lead out of season in December.',
+        photos: 'undated, inside Beacons Media.',
+        social: 'no header/footer icons; menu text links; "Beacons Media" stream narrow left column, large empty white area right.',
+      },
+    pillars: {
+        tickets: 'absent, including Fan Zone.',
+        sportHub: 'Hero: fresh, Dec 15, 2026 women\'s basketball lead; Dec 14/8/6 slides behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name, Image, and Likeness Plan" menu.',
+      },
+    steal: 'A school network name (Beacons Broadcast Network) beside the conference provider covers live and archive.',
+  },
+  // University of Massachusetts Dartmouth — id 844 (homepage capture only, 2026-12-16)
+  844: {
+    schoolId: 844,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"CORSAIR VIDEO" undated recap items.',
+        photos: 'external photo links only, undated.',
+        social: 'header icons; "CORSAIR SOCIAL" Instagram/Facebook embeds blank white.',
+      },
+    pillars: {
+        tickets: 'Fan Zone menu only.',
+        sportHub: 'Hero: stale pinned lead — "Nominations for Corsair Hall of Fame Open Till January 4" — December 1, 2026, ahead of Dec 15 CSC All-District slide.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Dec 1 nominations post pinned ahead of Dec 15 news buries freshness — unpin or date-order the rotator.',
+  },
+  // University of Southern Maine — id 845 (homepage capture only, 2026-12-16)
+  845: {
+    schoolId: 845,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"HUSKY HIGHLIGHTS", undated.',
+        photos: 'present, undated.',
+        social: 'no header/footer icons; "#LEADTHEPACK" embed rendering @GoUSMHuskies.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, Dec 15, 2026 women\'s basketball lead; hero image intermittently blank white.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name, Image & Likeness Policy" menu plus "Influxer Store" in Shop.',
+      },
+    steal: 'NIL policy in resources plus Influxer Store in Shop covers compliance and commerce.',
+  },
+  // Vermont State University–Castleton — id 846 (homepage capture only, 2026-12-16)
+  846: {
+    schoolId: 846,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'no video section.',
+        photos: '2026 items plus stale "2023 Castleton Classic", no month/day dates.',
+        social: 'no header/footer icons; menu links; "SOCIAL ZONE" embeds blank large area.',
+      },
+    pillars: {
+        tickets: '"Football Tickets" and "Ticket Information" menu.',
+        sportHub: 'Hero: fresh, "Four Volleyball Student-Athletes Named to Academic All-District Team" — December 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Your own logo labeled "Connecticut College Logo" is the wave\'s clearest wrong-school chrome — audit every alt.',
+  },
+  // Western Connecticut State University — id 847 (homepage capture only, 2026-12-16)
+  847: {
+    schoolId: 847,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"WOLVES #moments" WePlayed fresh, Dec 12, 2026.',
+        photos: 'Flickr menu link only.',
+        social: 'icon rail right of hero (Facebook/X/Instagram/YouTube); no embed section.',
+      },
+    pillars: {
+        tickets: 'single event-card "Buy tickets" link only.',
+        sportHub: 'Hero: undated rotator, lead "WestConn Men\'s Baskeball Clips CCNY" [sic], no dates shown; hero image intermittently blank dark.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL Information" menu.',
+      },
+    steal: 'Fresh WePlayed #moments (Dec 12) beside a named FloSports menu covers highlights and live.',
+  },
+  // Albright College — id 848 (homepage capture only, 2026-12-16)
+  848: {
+    schoolId: 848,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'hero video only, undated.',
+        photos: 'undated fall-sport cards.',
+        social: 'no header icons; "Social Media Zone" embed blank black panel.',
+      },
+    pillars: {
+        tickets: '"Digital Tickets" and "Tailgating and Ticket Prices" menu.',
+        sportHub: 'Hero: undated full-width stadium hero video, no headline/date overlay; "LIONS NEWS" cards undated.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL (Name, Image, and Likeness)" menu.',
+      },
+    steal: 'A full-width stadium hero video is a strong identity opener — add a dated headline overlay so it also proves currency.',
+  },
+  // Alvernia University — id 849 (homepage capture only, 2026-12-16)
+  849: {
+    schoolId: 849,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — latest Aug 27, 2023.',
+        photos: 'stale — newest Dec 1, 2021.',
+        social: '"STAY CONNECTED" stream with network filters @ALVERNIAATHLETICS.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "Three Golden Wolves Honored by CSC on All-District Team" — December 15, 2026; story panels black/illegible on first render.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name, Image, Likeness (NIL)" menu.',
+      },
+    steal: 'Name the conference network in the menu ("Alvernia Athletics on MACtv") beside a LIVE COVERAGE header.',
+  },
+  // Eastern University — id 850 (homepage capture only, 2026-12-16)
+  850: {
+    schoolId: 850,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh, Dec 9, 2026; every duration reads "00:00".',
+        photos: 'menu Photos link, undated.',
+        social: '"#FlyWithUs" link cards (Facebook/Twitter/Instagram handles), no embed, no header icons.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "Eastern Football Places 11 on CSC Academic All-District Team" — December 15, 2026; hero image initially black.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Labeled follow cards ("LIKE ON FACEBOOK @EUEagles") are clearer than bare icons when there\'s no embed.',
+  },
+  // Hood College — id 851 (homepage capture only, 2026-12-16)
+  851: {
+    schoolId: 851,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'no dedicated section.',
+        photos: 'menu Photos link only.',
+        social: 'no header/footer icon row; "Social Zone" embed with filters.',
+      },
+    pillars: {
+        tickets: '"Tickets" plus "TicketSmarter – Official Ticket Resale Marketplace" menu.',
+        sportHub: 'Hero: fresh rotator, Dec 15 men\'s basketball lead; Dec 15 slides behind it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Compliance/NIL" menu.',
+      },
+    steal: 'Pairing primary Tickets with a named resale marketplace covers sold-out and secondary demand.',
+  },
+  // Messiah University — id 852 (homepage capture only, 2026-12-16)
+  852: {
+    schoolId: 852,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Messiah Videos" three tiles, undated.',
+        photos: 'link only, undated.',
+        social: 'utility-bar icons; "@MessiahSports" embed with Follow Us.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "Mia Libby Named IWSOC / USC National Player of the Year" — December 15, 2026; adjacent tiles Dec 15; images initially solid blue.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A school-branded stream button (GoMessiah.tv) directly under Top Stories is findable without a menu.',
+  },
+  // Neumann University — id 853 (homepage capture only, 2026-12-16)
+  853: {
+    schoolId: 853,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Knight Vision" stale — Nov 7, Nov 6, Oct 30, 2026.',
+        photos: 'absent.',
+        social: 'no header/footer icons; "Knight Media" embed @NeumannKnights.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "CSC Names Four Knights to Women\'s Volleyball Academic All-District Team" — December 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A holiday-sale splash is timely commerce — proof it ("YETI\'S") and keep the continue path obvious.',
+  },
+  // Stevenson University — id 854 (homepage capture only, 2026-12-16)
+  854: {
+    schoolId: 854,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"LATEST VIDEOS" Dec 5, 2026.',
+        photos: 'stale, latest Nov 14, 2026.',
+        social: 'header icons incl. TikTok and "SU Pixieset", no X icon; "#STANGNATION" stream with blank/white cards.',
+      },
+    pillars: {
+        tickets: 'prominent top-nav "TICKETING" plus event "Buy tickets" icons.',
+        sportHub: 'Hero: fresh rotator, Dec 15, 2026 men\'s basketball lead; Dec 15 coaching announcement slide behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: spelled out menu, "STEVENSON UNIVERSITY NAME, IMAGE AND LIKENESS".',
+      },
+    steal: 'Top-nav TICKETING plus per-event buy icons is the Commonwealth\'s fullest ticket path.',
+  },
+  // Widener University — id 855 (homepage capture only, 2026-12-16)
+  855: {
+    schoolId: 855,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated "Hard Cuts" basketball videos.',
+        photos: 'fresh — Dec 14, 12, 5, 2026.',
+        social: 'header icon buttons; "Widener Social Media" embed Dec 15/14, 2026.',
+      },
+    pillars: {
+        tickets: '"Digital Tickets" menu only.',
+        sportHub: 'Hero: fresh date, broken image — "Shaeffer Named AFCA All-American" — DEC 15, 2026, over solid black hero area.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Widener Name Image Likeness Policy (NIL)" menu.',
+      },
+    steal: 'Name the network in Fan Zone ("Widener Athletics on MACtv") beside Live Stats and YouTube.',
+  },
+  // York College of Pennsylvania — id 856 (homepage capture only, 2026-12-16)
+  856: {
+    schoolId: 856,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"SPARTAN SPORTS VIDEO" stale — Nov 11, 2026, then May 2026.',
+        photos: 'menu only, "Spartan Photo Gallaries" [sic].',
+        social: 'no header/footer icons; "#LETSGOYORK" stream @YCPathletics/@ycpspartans; footer newsletter signup.',
+      },
+    pillars: {
+        tickets: '"Ticketing Policy" menu only.',
+        sportHub: 'Hero: fresh, "Spartans Split with Lock Haven, Felician on Senior Day" — DECEMBER 13; lead photo badly cropped with black lower portion.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent; unexplained top-nav "SPARTAN ADVANCE".',
+      },
+    steal: 'A footer newsletter signup ("GET THE LATEST UPDATES") is a direct audience ask most peers skip.',
+  },
+  // Arcadia University — id 857 (homepage capture only, 2026-12-16)
+  857: {
+    schoolId: 857,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh, Dec 10, 2026 lead.',
+        photos: 'link only, undated.',
+        social: 'no icon row; "Instagram / Follow @arcadia_knights" embed with blank white tiles.',
+      },
+    pillars: {
+        tickets: 'Fan Zone "Ticketing" plus schedule links.',
+        sportHub: 'Hero: fresh, "Three Knights Named To CSC Academic All-District® Women\'s Volleyball Team" — December 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL" menu plus spelled-out information label.',
+      },
+    steal: 'Fresh Dec 10 video with a named YouTube home ("Arcadia on YouTube") keeps the rail current.',
+  },
+  // DeSales University — id 858 (homepage capture only, 2026-12-16)
+  858: {
+    schoolId: 858,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"DSU Bulldogs Video Zone" stale — May 12, 2026 lead, April 2024 behind.',
+        photos: 'promo links, undated.',
+        social: 'header and footer icons; "Content Stream" embed @DSUBulldogs.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, CSC Academic All-District lead truncated on page — DECEMBER 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Header-plus-footer icons with a filtered content stream is complete social placement.',
+  },
+  // Delaware Valley University — id 859 (homepage capture only, 2026-12-16)
+  859: {
+    schoolId: 859,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"FEATURED VIDEOS" fresh, Dec 14, 2026.',
+        photos: 'menu link, undated.',
+        social: 'no icon row; social promo banners; "Social Media Directory" menu.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh men\'s wrestling lead — "DEC 15,2026" [sic spacing].',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Fresh Dec 14 featured videos with an ALL VIDEOS path is a current rail.',
+  },
+  // FDU Florham — id 860 (homepage capture only, 2026-12-16)
+  860: {
+    schoolId: 860,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'undated spring-sport tiles.',
+        social: 'header Facebook/Instagram/TikTok icons; "SOCIAL MEDIA / #HornsUp #HeatsRising" embed blank/empty.',
+      },
+    pillars: {
+        tickets: 'event-card "Buy tickets" icons only.',
+        sportHub: 'Hero: fresh, "Four Women\'s Volleyball Student-Athletes Named to CSC Academic All-District Team" — December 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent; unlabeled "DESTINATION ATHLETE" sponsor logo.',
+      },
+    steal: 'TikTok in the header icon row meets student-athletes where they are — populate the blank embed beneath it.',
+  },
+  // King's College — id 861 (homepage capture only, 2026-12-16)
+  861: {
+    schoolId: 861,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'menu only.',
+        social: 'large icon bar (Facebook/X/Instagram/YouTube); no embed.',
+      },
+    pillars: {
+        tickets: '"Ticket Prices" menu.',
+        sportHub: 'Hero: undated Top Stories tile, men\'s basketball lead; scoreboard shows 12.15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "Name, Image, And Likeness Resources" menu.',
+      },
+    steal: 'A team-store alert bar is timely commerce — stop it overlapping the masthead wordmark.',
+  },
+  // Lebanon Valley College — id 862 (homepage capture only, 2026-12-16)
+  862: {
+    schoolId: 862,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'stale — "a month ago", "2 months ago".',
+        social: 'header and footer icons; "SOCIAL MEDIA" stream populated.',
+      },
+    pillars: {
+        tickets: '"Ticket Information" menu.',
+        sportHub: 'Hero: fresh, relative-dated "13 hours ago" men\'s basketball lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Live and archive named separately (MACtv / LVCtv Archived games) sets expectations before the click.',
+  },
+  // Marywood University — id 863 (homepage capture only, 2026-12-16)
+  863: {
+    schoolId: 863,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'link only, undated.',
+        social: '"PACERS SOCIAL" embeds blank green/wave area; gold footer bar icons.',
+      },
+    pillars: {
+        tickets: 'prominent — hero story plus "Hudl Ticketing" menu.',
+        sportHub: 'Hero: stale pinned lead — "Marywood Athletics To Move to Cashless Ticketing with Hudl" — November 12, 2026, ahead of Dec 15 news; rotator also carries Oct 2, 2025 campaign item.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu policy naming.',
+      },
+    steal: 'Cashless ticketing with a named provider (Hudl) in hero and menu is a clear conversion story — unpin it once it\'s no longer news.',
+  },
+  // Misericordia University — id 864 (homepage capture only, 2026-12-16)
+  864: {
+    schoolId: 864,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: '"Cougars Social" stream populated; "#RollCougs" header hashtag.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "Misericordia Women\'s Basketball Rallies Past FDU-Florham" — December 13, 2026; Dec 12/11/10 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu plus "NIL Reporting Form".',
+      },
+    steal: 'MACtv in the top navigation, not a menu, is the Freedom\'s most prominent streaming placement.',
+  },
+  // Stevens Institute of Technology — id 865 (homepage capture only, 2026-12-16)
+  865: {
+    schoolId: 865,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: '"DUCKS SOCIAL" stream populated; sticky bottom icon bar.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated rotator, lead "FLYNN REPEATS AS REGION IV PLAYER OF THE YEAR", no dates on any slide.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: "NIL Marketplace" menu, provider unnamed.',
+      },
+    steal: 'A school-branded stream name (StevensDucks.TV) beside a LIVE VIDEO event bar covers brand and intent.',
+  },
+  // Bridgewater State University — id 866 (homepage capture only, 2026-12-16)
+  866: {
+    schoolId: 866,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'none.',
+        social: 'header and footer X/Facebook/Instagram/YouTube icons; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: fresh headline, broken imagery — "Clare Carroll Makes Fast Splash at Bridgewater State" — Dec 16, 2026, beside a large blank black hero panel.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu — "NCAA Cycle of NIL Activities", "BSU NIL Disclosure Form", "BSU NIL Policy".',
+      },
+    steal: 'Pair the NIL policy with the disclosure form and an activities calendar in one menu — compliance as a workflow.',
+  },
+  // Fitchburg State University — id 867 (homepage capture only, 2026-12-16)
+  867: {
+    schoolId: 867,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — newest Sep 4, 2026 hype video.',
+        photos: '"PHOTOS" tab panel blank.',
+        social: 'header/footer icon cells rendered largely blank; "Social Stream" region empty.',
+      },
+    pillars: {
+        tickets: 'prominent header "Tickets" link plus menu and event links.',
+        sportHub: 'Hero: dated Dec 12, 2026 lead over a solid blank green hero panel; Dec 11/9 slides behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A branded watch label in the primary nav ("Falcons Live") beats a generic menu item — name the conference network beside it.',
+  },
+  // Framingham State University — id 868 (homepage capture only, 2026-12-16)
+  868: {
+    schoolId: 868,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'banner button only, undated.',
+        social: '"socials" grid button; footer icons; Instagram embed in Social Stream.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh Dec 15, 2026 lead (truncated mid-sentence, "…Tom Kelley Announces ") over a blank dark hero panel.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"Home Video Broadcasts" is honest labeling — add the mascac.tv name so fans know where they land.',
+  },
+  // Massachusetts College of Liberal Arts — id 869 (homepage capture only, 2026-12-16)
+  869: {
+    schoolId: 869,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'stale — freshest Sep 15, 2026.',
+        social: '"socials" button and footer icons; Social Stream Instagram embed, Facebook pane blank white.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 12, 2026 lead with black/blank hero media; Dec 11/12 slides behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent (INFLUXER sponsor logo, unlabeled).',
+      },
+    steal: 'If the stream is paid, say so with a price: "Video (Paywall)" warns without informing.',
+  },
+  // Massachusetts Maritime Academy — id 870 (homepage capture only, 2026-12-16)
+  870: {
+    schoolId: 870,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'stale — Sep 14, 2026.',
+        social: 'header, SOCIAL LINKS, and footer icons; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 9, 2026 lead; hero media a light watermark pattern with no photo; primary nav bar visually blank.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Disclosure Form" and "NIL Policy".',
+      },
+    steal: 'NIL disclosure form plus policy in the menu is the compliance pair — surface it beyond the dropdown.',
+  },
+  // Salem State University — id 871 (homepage capture only, 2026-12-16)
+  871: {
+    schoolId: 871,
+    audited: '2026-12-16',
+    media: {
+        audio: 'Homepage blocked at capture — blank after passed human verification; nothing recorded.',
+        video: 'Homepage blocked at capture — nothing recorded.',
+        photos: 'Homepage blocked at capture — nothing recorded.',
+        social: 'Homepage blocked at capture — nothing recorded.',
+      },
+    pillars: {
+        tickets: 'Homepage blocked at capture — nothing recorded.',
+        sportHub: 'Homepage at salemstatevikings.com rendered blank after passed human verification on 2026-12-16; recorded blocked, nothing invented.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet.',
+      },
+    steal: 'No steal claimed — the homepage rendered blank at capture; a later retry is the remaining route.',
+  },
+  // Westfield State University — id 872 (homepage capture only, 2026-12-16)
+  872: {
+    schoolId: 872,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — July 17, 2026 newest.',
+        photos: 'Nov 3, 2026 newest.',
+        social: 'header/footer text links; Social Stream Instagram embed.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Prices".',
+        sportHub: 'Hero: fresh Dec 15, 2026 lead, hero image failed — white/gray gradient with alt "Men\'s Basketball action shot".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"Ticket Prices" as the menu label answers the first fan question before the click.',
+  },
+  // Worcester State University — id 873 (homepage capture only, 2026-12-16)
+  873: {
+    schoolId: 873,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Nov 9, 2026 newest, then May.',
+        photos: 'absent as section.',
+        social: 'footer icons; Social Stream Instagram/Facebook placement.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets" plus "Buy A Seat"; ticket slug references 2024-25.',
+        sportHub: 'Hero: fresh Dec 15, 2026 lead, hero image dark/blank.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image, & Likeness (NIL)".',
+      },
+    steal: 'A school-branded TV label in Fan Zone (Worcester State Athletics TV) is findable without a provider name.',
+  },
+  // Adrian College — id 874 (homepage capture only, 2026-12-16)
+  874: {
+    schoolId: 874,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — Dec 15, 2026 game and postgame interview, Dec 12/11 behind.',
+        photos: 'stale/undated, 2023-24 titles.',
+        social: 'fixed right-edge icon rail; "#GODAWGS" content stream rendered empty/black.',
+      },
+    pillars: {
+        tickets: 'menu only.',
+        sportHub: 'Hero: fresh, Dec 15 men\'s basketball lead in a 10-slide rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named TV brand with same-day game and postgame video (Dec 15) is the conference\'s freshest video operation.',
+  },
+  // Albion College — id 875 (homepage capture only, 2026-12-16)
+  875: {
+    schoolId: 875,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'menu Photos link only.',
+        social: 'header icons incl. TikTok; "Social Media" section links with blank/white embed below.',
+      },
+    pillars: {
+        tickets: 'menu.',
+        sportHub: 'Hero: fresh, "Brits Fall to Heidelberg" — Dec 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu, plainly "NIL".',
+      },
+    steal: 'TikTok in the header and quick links meets recruits where they are — fix the blank embed beneath it.',
+  },
+  // Alma College — id 876 (homepage capture only, 2026-12-16)
+  876: {
+    schoolId: 876,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — coaches shows Nov 19, 2025 and older.',
+        photos: 'absent.',
+        social: 'header utility icons; "Scots Media" stream populated but all visible tiles YouTube despite Instagram/Facebook filters.',
+      },
+    pillars: {
+        tickets: 'prominent top-nav "Tickets" plus event buy links.',
+        sportHub: 'Hero: undated rotator, no dates on slides.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Top-nav Tickets plus per-event buy links is the complete ticket path.',
+  },
+  // Calvin University — id 877 (homepage capture only, 2026-12-16)
+  877: {
+    schoolId: 877,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'present, undated.',
+        photos: 'present, undated.',
+        social: 'no header/footer icons; menu social links; "SOCIAL" stream empty between filters and LOAD MORE.',
+      },
+    pillars: {
+        tickets: 'menu "Buy Tickets" and box-office items.',
+        sportHub: 'Hero: fresh, Dec 15, 2026 CSC Academic All-District lead; Dec 15/14 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Calvin NIL Policy".',
+      },
+    steal: 'Box-office naming ("Calvin Box Office/Ticket Information") tells local fans where to go, not just what to click.',
+  },
+  // Hope College — id 878 (homepage capture only, 2026-12-16)
+  878: {
+    schoolId: 878,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'dated Dec 9/6/3.',
+        photos: 'absent.',
+        social: 'utility-bar icons beside "#BeStrongBeTrue"; Instagram embed, undated tiles.',
+      },
+    pillars: {
+        tickets: 'prominent slideshow "BUY TICKETS" plus Dec 11 story "SPECIAL HOPE BASKETBALL TICKET DEAL OFFERED FOR THE HOLIDAYS" / "See three games for $20" — pricing shown.',
+        sportHub: 'Hero: fresh Dec 15 Academic All-America lead; Dec 16 schedule story second.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Likeness and Image Policy" (that word order).',
+      },
+    steal: 'A priced holiday ticket deal in the news rail ("three games for $20") is the wave\'s only homepage pricing — copy it.',
+  },
+  // Kalamazoo College — id 879 (homepage capture only, 2026-12-16)
+  879: {
+    schoolId: 879,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'absent.',
+        social: 'header icons; "#GoHornets" Instagram embed, undated tiles.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets/Game Day Info".',
+        sportHub: 'Hero: fresh, Dec 15 women\'s basketball lead; Dec 15/13/12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Hashtag embed branding (#GoHornets) with current captions carries the social surface without a stream section.',
+  },
+  // Saint Mary's College (IN) — id 880 (homepage capture only, 2026-12-16)
+  880: {
+    schoolId: 880,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'absent (empty Slideshow heading).',
+        social: 'header icons beside "#GoBelles"; Instagram embed @belles_athletics, undated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, "Belles Come Up Short Against Brits" — Dec 15; Dec 11–6 slides behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Promote the MIAA Sports Network name from sponsor spot to the Watch links where fans click.',
+  },
+  // Trine University — id 881 (homepage capture only, 2026-12-16)
+  881: {
+    schoolId: 881,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'absent.',
+        social: 'header icons; per-sport social icons in menus; no embed.',
+      },
+    pillars: {
+        tickets: 'schedule-card links on Dec 21/22/29 events.',
+        sportHub: 'Hero: fresh, Dec 15 award leads in a 6-slide rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Portal".',
+      },
+    steal: '"NIL Portal" naming treats NIL as a destination for athletes, not just a policy.',
+  },
+  // University of Olivet — id 882 (homepage capture only, 2026-12-16)
+  882: {
+    schoolId: 882,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'absent.',
+        social: 'header, #GoCOMETS, and footer links; no embed.',
+      },
+    pillars: {
+        tickets: 'event links plus "Buy Home Event Tickets" banner.',
+        sportHub: 'Hero: Dec 15 CSC Academic All-District lead and Dec 16 game-program item; hero image blank white, nav labels invisible, ad bar overlays headline area.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: banner image "The Official Influxer NIL Merch Store".',
+      },
+    steal: 'An NIL merch store banner is commerce-first NIL — pair it with a policy link for compliance.',
+  },
+  // Beloit College — id 883 (homepage capture only, 2026-12-16)
+  883: {
+    schoolId: 883,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'present, undated tiles (alt dates Oct 31/Oct 6, 2026).',
+        social: 'header and footer icons; Instagram grid @beloitathletics.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, Dec 15, 2026 women\'s basketball lead; Dec 13/12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'An Instagram photo grid with a follow handle is a working social section without a stream widget.',
+  },
+  // Cornell College — id 884 (homepage capture only, 2026-12-16)
+  884: {
+    schoolId: 884,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dated; podcast banner "HILLTOP SPORTS REPORT" undated.',
+        photos: 'link/tile only.',
+        social: 'header icons; labeled follow tiles; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Ticketing".',
+        sportHub: 'Hero: fresh, "Meredith named Academic All-District" — December 15, 2026; Dec 14/13 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named in-house network in the slideshow (RAMS SPORTS NETWORK) brands streaming without a provider deal.',
+  },
+  // Grinnell College — id 885 (homepage capture only, 2026-12-16)
+  885: {
+    schoolId: 885,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'absent.',
+        social: 'no header icons; footer labeled links; "Social Media Content Stream" with populated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated on display — CSC Academic All-District lead, no date shown (story link indicates Dec 15).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Conference-branded watch naming (WATCH MWC SPORTS/ARCHIVES) covers live and archive in one menu item.',
+  },
+  // Illinois College — id 886 (homepage capture only, 2026-12-16)
+  886: {
+    schoolId: 886,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent as section.',
+        photos: 'absent.',
+        social: 'utility-bar icons; "IC ATHLETICS SOCIAL" embed populated, undated tiles.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, Dec 15 Academic All-District lead; Dec 14/12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL POLICY" and "NIL ACTIVITY FORM".',
+      },
+    steal: 'NIL policy plus activity form in one menu — rules and paperwork together.',
+  },
+  // Knox College — id 887 (homepage capture only, 2026-12-16)
+  887: {
+    schoolId: 887,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — "PRAIRIE FIRE VIDEOS" lead dated (2022).',
+        photos: 'menu link only.',
+        social: 'nav icons; "FOLLOW THE FIRE" embeds blank on re-observation.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, Dec 15 men\'s basketball lead; Dec 10 slide behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent in rendered menus (RECRUITING dropdown broken, see breakage).',
+      },
+    steal: '"WATCH GAMES LIVE" as menu and promo language is plain-spoken — name the provider behind it.',
+  },
+  // Lake Forest College — id 888 (homepage capture only, 2026-12-16)
+  888: {
+    schoolId: 888,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent as section.',
+        photos: 'present, Nov 20, 2026 newest.',
+        social: 'top-strip icons; "Social Media" section an empty band.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, Dec 15 All-America lead; Dec 15 CSC slide behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Policy".',
+      },
+    steal: 'Dated galleries (Nov 20) beside a Dec 15 hero show the gap honestly — close it.',
+  },
+  // Lawrence University — id 889 (homepage capture only, 2026-12-16)
+  889: {
+    schoolId: 889,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'menu only.',
+        photos: 'menu only.',
+        social: '"VIKINGS SOCIAL" Facebook-only embed, undated cards; no header/footer icons.',
+      },
+    pillars: {
+        tickets: 'menu "Ticketing Information".',
+        sportHub: 'Hero: undated lead slide; MORE STORIES dated Dec 15/13/10/9 beside it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Date the hero lead; Dec 15 stories beside an undated slide don\'t transfer freshness.',
+  },
+  // Luther College — id 890 (homepage capture only, 2026-12-16)
+  890: {
+    schoolId: 890,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'menu only.',
+        social: '"#GONORSE" rail icons; no embed.',
+      },
+    pillars: {
+        tickets: 'absent (membership/community pass items only, unpriced).',
+        sportHub: 'Hero: Dec 12 lead, lagging Dec 15 MORE STORIES beside it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Lead with the newest story: a Dec 12 hero beside Dec 15 headlines buries freshness.',
+  },
+  // Monmouth College — id 891 (homepage capture only, 2026-12-16)
+  891: {
+    schoolId: 891,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'tile, undated.',
+        social: '"SOCIAL MEDIA" section containing only a "#ROLLSCOTS" banner — no icons, links, or feed.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Info".',
+        sportHub: 'Hero: undated lead slide; MORE STORIES Dec 15/13/12/10 beside it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Policy".',
+      },
+    steal: 'A WEBCAST menu naming the action plainly — add the provider behind "Watch Here".',
+  },
+  // Ripon College — id 892 (homepage capture only, 2026-12-16)
+  892: {
+    schoolId: 892,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'utility-bar icons only; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, Dec 15 CSC Academic All-District lead; Dec 12/6 slides behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "RIPON COLLEGE NIL MARKETPLACE POWERED BY OPENDORSE" plus policy.',
+      },
+    steal: 'A named NIL marketplace provider (Opendorse) beside the policy is the Midwest\'s fullest NIL surface.',
+  },
+  // Augsburg University — id 893 (homepage capture only, 2026-12-16)
+  893: {
+    schoolId: 893,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dated.',
+        photos: 'menu only.',
+        social: 'menu handle links; "Media Wall" heading with no visible embeds.',
+      },
+    pillars: {
+        tickets: 'menu.',
+        sportHub: 'Hero: stale pinned lead — Nov 19, 2026 obituary lead over Dec 11/12 rotator items.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Unpin the November lead once December stories exist; date-order the rotator.',
+  },
+  // Bethel University — id 894 (homepage capture only, 2026-12-16)
+  894: {
+    schoolId: 894,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'inside stream, March-dated.',
+        photos: 'menu only.',
+        social: 'menu links; "Social Media Stream" with Dec 15/14/12 cards interleaved with stale March video cards.',
+      },
+    pillars: {
+        tickets: 'prominent highlighted top-nav "TICKETS".',
+        sportHub: 'Hero: fresh, Dec 15 volleyball coaching lead; Dec 12/11 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: top-nav "NIL" between CAMPS and TICKETS — surfaced.',
+      },
+    steal: 'NIL and TICKETS side by side in the top nav is the wave\'s clearest commerce pairing.',
+  },
+  // Carleton College — id 895 (homepage capture only, 2026-12-16)
+  895: {
+    schoolId: 895,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'empty section — "There are currently no videos" with Load More still shown.',
+        photos: 'present, Nov 30 newest.',
+        social: 'panel and footer icons; "Knights Social" embed, undated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, Dec 15 tennis staff lead; Dec 15–8 slides behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Conference network plus school broadcasts named separately (MIAC Sports Network / Live Carleton Broadcasts) covers both homes.',
+  },
+  // College of Saint Benedict — id 896 (homepage capture only, 2026-12-16)
+  896: {
+    schoolId: 896,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'inside stream, spring-dated.',
+        photos: 'menu link and undated slideshow.',
+        social: 'header icons; "#GoBennies" stream stale — newest card Apr 25, spring content in December.',
+      },
+    pillars: {
+        tickets: 'prominent header pill plus menu and "TICKETS ONLINE" promo tile.',
+        sportHub: 'Hero: fresh, Dec 15, 2026 CSC Academic All-District lead; Dec 15–11 side list.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Policy".',
+      },
+    steal: 'Header ticket pill plus a TICKETS ONLINE promo tile is prominent commerce on a SIDEARM template.',
+  },
+  // Concordia College (Moorhead) — id 897 (homepage capture only, 2026-12-16)
+  897: {
+    schoolId: 897,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"FEATURED VIDEOS" empty blank box.',
+        photos: 'fresh — Dec 12, 2026 newest.',
+        social: 'header/footer icons; "#HASHTAG" section with Curator.io credit.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Information".',
+        sportHub: 'Hero: fresh Dec 15, 2026 lead; all four hero tile images broken/blank.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Fresh Dec 12 galleries prove the photo operation works; broken hero tiles hide it — fix the image pipeline.',
+  },
+  // Gustavus Adolphus College — id 898 (homepage capture only, 2026-12-16)
+  898: {
+    schoolId: 898,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'header icon only, image failed.',
+        social: 'header/footer icons; "#GoGusties" stream an empty black band.',
+      },
+    pillars: {
+        tickets: 'menu.',
+        sportHub: 'Hero: fresh, Dec 15, 2026 CSC Academic All-American lead; Dec 14 behind; headline below the fold.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A national All-American lead is the school-specific hero — raise the headline above the fold.',
+  },
+  // Hamline University — id 899 (homepage capture only, 2026-12-16)
+  899: {
+    schoolId: 899,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'undated slideshow band.',
+        social: 'top-right icons; "Social Media" embed @huathletics, undated.',
+      },
+    pillars: {
+        tickets: 'prominent top-right "Tickets" pill.',
+        sportHub: 'Hero: fresh, Dec 15 AVCA All-Americans lead; Dec 15/14 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Tickets pill in the header utility row is prominent without a nav slot.',
+  },
+  // Macalester College — id 900 (homepage capture only, 2026-12-16)
+  900: {
+    schoolId: 900,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — "VIDEO ZONE" newest Aug 9.',
+        photos: 'menu link only.',
+        social: 'no top-bar icons; "Social Media" embed @macalesterscots; footer follow icons.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, Dec 15 AVCA Team Academic Award lead; Dec 15–11 side stories.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'WATCH LIVE in the top utility row is prominent — name the MIAC Sports Network behind it.',
+  },
+  // Saint John's University — id 901 (homepage capture only, 2026-12-16)
+  901: {
+    schoolId: 901,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — Dec 14/10/9 press conferences.',
+        photos: 'stale — all "2 months ago".',
+        social: 'header icons, quick links, footer follow, "SOCIAL MEDIA" stream @johnnieathletics.',
+      },
+    pillars: {
+        tickets: 'prominent top-right pill.',
+        sportHub: 'Hero: fresh, relative-dated "16 hours ago" lead; 19h/21h/2d behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — top-nav "NIL" button (SJU NIL, NIL Hub, Disclosure, FAQs, International guidance) plus homepage "Name, Image & Likeness" band.',
+      },
+    steal: 'Top-nav NIL with hub, disclosure, FAQs, and international guidance plus a homepage band is the fullest NIL surface of the run — copy the structure.',
+  },
+  // Saint Mary's University of Minnesota — id 902 (homepage capture only, 2026-12-16)
+  902: {
+    schoolId: 902,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none distinct.',
+        photos: 'menu plus undated stream tile.',
+        social: 'header icons (one labeled "Twiiter" [sic]); "#PROTECTTHENEST" stream populated, undated tiles.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Information".',
+        sportHub: 'Hero: fresh, Dec 15, 2026 CSC Academic All-District lead; Dec 14–11 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Guidelines".',
+      },
+    steal: 'Hashtag stream branding (#PROTECTTHENEST) with current honors tiles ties social to the hero story.',
+  },
+  // St. Catherine University — id 903 (homepage capture only, 2026-12-16)
+  903: {
+    schoolId: 903,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — Jan 2024 and 2023 items.',
+        photos: 'stale — 2024 tiles.',
+        social: 'header icons; "LATEST TWEETS" section with no visible content.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 12, 2026 track lead, four days before capture.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Conference network named in Fan Zone (MIAC SPORTS NETWORK) beside generic coverage labels.',
+  },
+  // St. Olaf College — id 904 (homepage capture only, 2026-12-16)
+  904: {
+    schoolId: 904,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none distinct.',
+        photos: 'fresh — Dec 4 (15 photos), Nov 28, Nov 15 with counts.',
+        social: 'header/footer icons; "Social Media" stream @stolafathletics, undated.',
+      },
+    pillars: {
+        tickets: 'prominent top-nav "Tickets" with Buy Tickets menu and tile.',
+        sportHub: 'Hero: fresh, Dec 15 CSC Academic All-American lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu, spelled out "Name, Image, and Likeness (NIL)".',
+      },
+    steal: 'Top-nav Tickets with Buy Tickets in menu and quick links is the complete ticket path.',
+  },
+  // The College of St. Scholastica — id 905 (homepage capture only, 2026-12-16)
+  905: {
+    schoolId: 905,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'blank panel, no dates.',
+        photos: 'menu/tab, undated.',
+        social: 'right-edge icon rail; "Saints Connect" tabbed section, selected YouTube panel blank white.',
+      },
+    pillars: {
+        tickets: 'menu "Athletics Ticket Prices".',
+        sportHub: 'Hero: fresh, Dec 15, 2026 CSC Academic All-District lead; Dec 14/12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Conference network named in Fan Zone — fix the blank video panel beneath the social tabs.',
+  },
+  // Amherst College — id 906 (homepage capture only, 2026-12-16)
+  906: {
+    schoolId: 906,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated; undated play buttons and podcast promo.',
+        photos: 'absent.',
+        social: 'edge icon rail and connect strip; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "TICKET INFORMATION".',
+        sportHub: 'Hero: undated graphic cards, no dates on hero or Recent Stories.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NAME, IMAGE, LIKENESS" (no acronym).',
+      },
+    steal: 'Spelled-out NIL menu naming serves parents and recruits who don\'t know the acronym.',
+  },
+  // Bates College — id 907 (homepage capture only, 2026-12-16)
+  907: {
+    schoolId: 907,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'podcast section undated (latest headline Dec 8).',
+        photos: 'menu link only.',
+        social: 'header icons; "Bobcat Social" embed, undated posts.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 9, 2026 lead, a week old; headlines Dec 12–8 beside it.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Move the NSN name from the sponsor strip to the Watch Live button.',
+  },
+  // Bowdoin College — id 908 (homepage capture only, 2026-12-16)
+  908: {
+    schoolId: 908,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed Nov 28; highlights tail to Sep 21.',
+        photos: 'present, Dec 8/5.',
+        social: 'header icons (no X); no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Information".',
+        sportHub: 'Hero: fresh, Dec 15 CSC Academic All-America lead; Dec 15/14/12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image & Likeness".',
+      },
+    steal: 'WePlayed #moments beside dated galleries keeps media current — refresh the September highlights tail.',
+  },
+  // Colby College — id 909 (homepage capture only, 2026-12-16)
+  909: {
+    schoolId: 909,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'fresh — Dec 14, 2026 newest, Dec 7/Nov 30 behind.',
+        social: 'header icons; "FOLLOW THE MULES" stream empty, no posts rendered.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, Dec 14, 2026 weekly recap lead; December stories behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A streaming brand in the header icon row (NSN) is always visible — label it Watch for first-time visitors.',
+  },
+  // Connecticut College — id 910 (homepage capture only, 2026-12-16)
+  910: {
+    schoolId: 910,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'menu link only.',
+        social: 'header icons; "SOCIAL ZONE" empty, no posts rendered.',
+      },
+    pillars: {
+        tickets: 'away-event schedule card only.',
+        sportHub: 'Hero: fresh, Dec 15, 2026 CSC Academic All-America lead; Dec 14 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Provider in the menu label ("Live Video (NSN)") names the destination before the click.',
+  },
+  // Hamilton College — id 911 (homepage capture only, 2026-12-16)
+  911: {
+    schoolId: 911,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated full-game highlights in connect section.',
+        photos: 'absent.',
+        social: 'header icons; "CONNECT WITH THE CONTINENTALS" tabs.',
+      },
+    pillars: {
+        tickets: 'away-event schedule card only.',
+        sportHub: 'Hero: fresh, Dec 14, 2026 NESCAC honor lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Naming the network and the squash platform separately (Northeast Sports Network / Playsight) sets expectations per sport.',
+  },
+  // Middlebury College — id 912 (homepage capture only, 2026-12-16)
+  912: {
+    schoolId: 912,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'present, undated slides.',
+        photos: 'present, Dec 3 newest.',
+        social: 'none visible — no icons, links, or embed in header, body, or footer.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, Dec 15 storytelling-award lead; Dec 15 stories below.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A top-nav streaming brand (PANTHER+) beside the NSN menu label is the NESCAC\'s most prominent watch surface.',
+  },
+  // Trinity College — id 913 (homepage capture only, 2026-12-16)
+  913: {
+    schoolId: 913,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments fresh Dec 14; "BANTAM VIDEOS" stale, September items.',
+        photos: 'menu only.',
+        social: 'header icons; "BANTAM SOCIAL" section whose visible content is a Flickr banner labeled "Hevko Flickr Banner 2022".',
+      },
+    pillars: {
+        tickets: 'menu "Trinity Athletics Ticket Office".',
+        sportHub: 'Hero: undated six-slide rotator, no dates on slides.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Fresh WePlayed highlights (Dec 14) prove the operation; refresh the September video section beside them.',
+  },
+  // Tufts University — id 914 (homepage capture only, 2026-12-16)
+  914: {
+    schoolId: 914,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'menu only.',
+        social: 'header icons only; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated rotator, Academic All-America and All-District leads, no dates shown.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A school-branded stream name (JumboCast) in Fan Zone brands the watch destination.',
+  },
+  // Wesleyan University — id 915 (homepage capture only, 2026-12-16)
+  915: {
+    schoolId: 915,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'undated cards inside social zone.',
+        social: '"SOCIAL ZONE" stream in narrow left column against large empty black area.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 12 lead, four days before capture; Dec 12/9 slides behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL AT WESLEYAN" plus reporting form.',
+      },
+    steal: 'Branded NIL naming ("NIL AT WESLEYAN") plus a reporting form covers identity and compliance.',
+  },
+  // Williams College — id 916 (homepage capture only, 2026-12-16)
+  916: {
+    schoolId: 916,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Dec 9/5 highlights inside stream.',
+        photos: 'promo/menu link, undated.',
+        social: 'right-edge icon rail; "SOCIAL STREAM" populated.',
+      },
+    pillars: {
+        tickets: 'menu "TICKET INFORMATION".',
+        sportHub: 'Hero: fresh, Dec 15 Eph of the Week lead; Dec 15/14 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu, spelled out "WILLIAMS COLLEGE NAME, IMAGE AND LIKENESS POLICY".',
+      },
+    steal: 'Icon rail plus populated stream is the complete social surface — date the stream cards.',
+  },
+  // Babson College — id 917 (homepage capture only, 2026-12-16)
+  917: {
+    schoolId: 917,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — newest Nov 17, 2026, a month behind the hero and #moments.',
+        photos: 'absent.',
+        social: 'header icons; "Beavers Social" embed, undated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Baroni Named NFHCA Region I Player of the Year", Dec 15, 2026, rotating Top Stories with schedule rail.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'WePlayed #moments dated Dec 12 beside a Nov 17 Videos section: merge the rails or retire the stale one.',
+  },
+  // Clark University — id 918 (homepage capture only, 2026-12-16)
+  918: {
+    schoolId: 918,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'absent.',
+        social: 'header icons; "#RollCougs" embed showing an undated Thanksgiving card on Dec 16.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: stale-leaning — lead "Women\'s Basketball Tops UNE Behind Shipley Double-Double" dated 12-08-26, eight days before capture; Dec 7/6 slides behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'An eight-day-old lead in mid-December reads dormant; the schedule rail cannot carry freshness alone.',
+  },
+  // Emerson College — id 919 (homepage capture only, 2026-12-16)
+  919: {
+    schoolId: 919,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — VIDEO ZONE highlights Dec 14/11/8.',
+        photos: 'absent.',
+        social: 'no header/footer icons; lone "Instagram" heading with no embed rendered beneath it.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Women\'s Cross Country Places Three on NEWMAC Academic All-Conference Team", Dec 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A provider name as a main-nav item (FLOSPORTS) is the cleanest streaming surface in the wave — copy it.',
+  },
+  // Massachusetts Institute of Technology — id 920 (homepage capture only, 2026-12-16)
+  920: {
+    schoolId: 920,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'VIDEOS tab, six tiles, no dates shown, stale/undated mix.',
+        photos: 'absent.',
+        social: 'header icons; Content Stream embed in narrow column.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "May Named to CSC Academic All-District Volleyball Team", Dec 15, headlines grid with HEADLINES/SCHEDULE/VIDEOS tabs.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image & Likeness (NIL)".',
+      },
+    steal: '"Exclusively on FloCollege" plus a subscription-pricing menu item sells the stream before the click.',
+  },
+  // Mount Holyoke College — id 921 (homepage capture only, 2026-12-16)
+  921: {
+    schoolId: 921,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'No video section recorded on the homepage.',
+        photos: 'absent.',
+        social: '"Social Media Directory" menu item; "LYONS SOCIAL MEDIA" heading with no embed items. Video (DOM): "LYONS VIDEO CENTRAL" heading, empty. Galleries: absent.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: "VOLLEYBALL\'S MCFADDEN, ROMERO, AND STAPLES WIN CSC ACADEMIC ALL-DISTRICT HONORS", Dec 15, 2026. Placement/layout not visually verified.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A homepage that renders blank below the nav is broken no matter how fresh the DOM is — QA the visual render, not the markup.',
+  },
+  // Salve Regina University — id 922 (homepage capture only, 2026-12-16)
+  922: {
+    schoolId: 922,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — Video Zone newest Jun 23, roughly six months old.',
+        photos: 'fresh — Dec 12 and Dec 9 inside Seahawks Media.',
+        social: 'header icons; "Seahawks Media" stream dated Dec 9/8/1.',
+      },
+    pillars: {
+        tickets: 'away-event schedule links only (Dec 29/30).',
+        sportHub: 'Hero: Dec 12 lead in Top Stories grid; empty "Slideshow a" region above it, no working hero carousel.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Provider icon first in the header icon row puts the stream one glance from the logo.',
+  },
+  // Smith College — id 923 (homepage capture only, 2026-12-16)
+  923: {
+    schoolId: 923,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'stale — 2023-titled galleries, roughly three years old.',
+        social: 'header icons; Content Stream embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Four Bears named CSC Academic All-District", Dec 15, six-slide carousel.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Provider name in the header (FLOCOLLEGE) is visible without opening a menu — the placement to copy.',
+  },
+  // Springfield College — id 924 (homepage capture only, 2026-12-16)
+  924: {
+    schoolId: 924,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'undated slideshow; "2026-27 Photos" menu link.',
+        social: 'no header icons; menu social links; "Pride Social Stream" section rendered empty white space.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Information" in two menus.',
+        sportHub: 'Hero: fresh — football awards lead, Dec 15, working carousel.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Named menu item plus generic nav label covers both search behaviors — keep both, name the provider in the nav too.',
+  },
+  // United States Coast Guard Academy — id 925 (homepage capture only, 2026-12-16)
+  925: {
+    schoolId: 925,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'footer icons only; no embed.',
+      },
+    pillars: {
+        tickets: 'event "Buy tickets" icons.',
+        sportHub: 'Hero: fresh — "Four from Volleyball named to CSC Academic All-District team", Dec 15, six-slide carousel.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A merch splash a month after the event is a toll booth selling yesterday — date-limit every splash.',
+  },
+  // Wellesley College — id 926 (homepage capture only, 2026-12-16)
+  926: {
+    schoolId: 926,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'present, undated.',
+        social: 'no header/footer icons; mid-page Instagram section, six undated embedded posts.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 10 lead ("Wellesley Softball Releases 2027 Schedule"), Dec 9/7 slides behind — six days old at capture.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Dec 10 schedule-release lead on Dec 16 wastes the hero; lead with the freshest result or feature.',
+  },
+  // Wheaton College (MA) — id 927 (homepage capture only, 2026-12-16)
+  927: {
+    schoolId: 927,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — all four items Feb 9, 2026, roughly ten months old.',
+        photos: 'Oct 10, 2026 newest.',
+        social: 'header/footer icons; "Lyons Media" stream dated Dec 11/10/9.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 9 lead, Dec 7/6/5 slides behind — a week old at capture.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Lyons Media dated Dec 11 with platform filters is a working social surface — date the hero to match.',
+  },
+  // Worcester Polytechnic Institute — id 928 (homepage capture only, 2026-12-16)
+  928: {
+    schoolId: 928,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — Dec 7/6 Gompei Invitational items.',
+        photos: 'Nov 7, 2026 newest.',
+        social: 'header icons; "#GOATNATION / SOCIAL FEED" stream, undated posts.',
+      },
+    pillars: {
+        tickets: 'header ticket icon plus event "Buy tickets" links.',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 15/14 adjacent.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "WPI NIL Policy".',
+      },
+    steal: 'Header ticket icon plus per-event buy links covers browse and intent.',
+  },
+  // Kean University — id 929 (homepage capture only, 2026-12-16)
+  929: {
+    schoolId: 929,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — highlights dated Dec 12/10/6 in stream.',
+        photos: 'absent.',
+        social: 'header icons; "#KEAN ATHLETICS" content stream.',
+      },
+    pillars: {
+        tickets: 'event "Buy tickets" icons plus menu "Ticket and Pet Policy".',
+        sportHub: 'Hero: fresh — Dec 15 lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A gameday splash with broken logo bars taxes the exact fans it targets — QA the splash render.',
+  },
+  // Montclair State University — id 930 (homepage capture only, 2026-12-16)
+  930: {
+    schoolId: 930,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Dec 15-dated baseball replays surfacing in mid-December.',
+        photos: 'absent.',
+        social: '"FOLLOW US ON" block; Social Media directory menu; no embed.',
+      },
+    pillars: {
+        tickets: 'prominent sticky-bar TICKETS tile.',
+        sportHub: 'Hero: undated — CSC Academic All-District lead with no date on the slide; hero image slow over pink gradient.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu, first item, spelled out "Name, Image, Likeness (NIL)".',
+      },
+    steal: 'A sticky tile bar (SHOP/TICKETS/CALENDAR/RHSN/DONATE) keeps every revenue surface one tap away — copy the pattern.',
+  },
+  // Ramapo College — id 931 (homepage capture only, 2026-12-16)
+  931: {
+    schoolId: 931,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'single undated field hockey gallery.',
+        social: 'header icons; "RAMAPO SOCIAL" section rendered blank, no cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: stale lead pinned — "HONORING NICK "DEEBO" DANBROWNEY" dated Oct 10, 2026 ahead of Dec 15/12 slides.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'An Oct 10 tribute pinned over Dec 15 news buries the current season — rotate or date-limit pinned slides.',
+  },
+  // Rowan University — id 932 (homepage capture only, 2026-12-16)
+  932: {
+    schoolId: 932,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'video zone present, latest items undated.',
+        photos: 'Nov 30, 2026 dated item.',
+        social: 'top-bar icons; "ROWAN PROFS ON SOCIAL" heading with no feed beneath it.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets" in two menus.',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead, rotating.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A markup heading naming Smith College on Rowan\'s homepage is wrong-school chrome — audit template leftovers.',
+  },
+  // Rutgers University–Camden — id 933 (homepage capture only, 2026-12-16)
+  933: {
+    schoolId: 933,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'empty — panel states "There are currently no videos".',
+        photos: 'menu link only.',
+        social: 'top-bar icons; no embed.',
+      },
+    pillars: {
+        tickets: 'prominent top-nav "TICKETING".',
+        sportHub: 'Hero: fresh — Dec 15 leads, Dec 12/9 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'TICKETING in the top nav is the placement every peer menu-buries — copy it.',
+  },
+  // Rutgers University–Newark — id 934 (homepage capture only, 2026-12-16)
+  934: {
+    schoolId: 934,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'SmugMug menu link only.',
+        social: 'nav icons; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: stale featured story pinned — "Golden Dome Holiday Hours" dated Nov 20 over Dec 12/10/9 news below.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Nov 20 facility-hours notice as the featured story wastes the hero in mid-December.',
+  },
+  // State University of New York at New Paltz — id 935 (homepage capture only, 2026-12-16)
+  935: {
+    schoolId: 935,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated season-outro/awards titles featured in December.',
+        photos: 'Oct 31, 2026 newest.',
+        social: 'utility-bar icons; "#NPHawks" content stream.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated tiles — CSC Academic All-District lead with no date; dated headlines below run Dec 12/11/9.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "SUNY NIL Policy".',
+      },
+    steal: 'HAWKS NETWORK in the menu brands the stream; put the name on the scoreboard watch links too.',
+  },
+  // Stockton University — id 936 (homepage capture only, 2026-12-16)
+  936: {
+    schoolId: 936,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'utility-bar icons; Instagram feed embed.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets" plus event pill.',
+        sportHub: 'Hero: fresh — "Four Ospreys Earn Academic All-District Recognition", Dec 15; Dec 15/14/12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Menu Tickets plus per-event pill covers planners and impulse buyers.',
+  },
+  // The College of New Jersey — id 937 (homepage capture only, 2026-12-16)
+  937: {
+    schoolId: 937,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'stale — newest May 16, 2026, rest 2025; tiles rendered black boxes.',
+        social: 'utility-bar icons; "Lions Social Media" embed rendered empty.',
+      },
+    pillars: {
+        tickets: 'prominent splash plus menu "TCNJ Box Office - Purchase Tickets" and "Ticket Prices", plus event links.',
+        sportHub: 'Hero: undated — Top Story and More News carry no dates; events strip shows Dec 12 final, Dec 16 upcoming.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Box Office plus Ticket Prices menu items answer where and how much before the click — add the amounts.',
+  },
+  // William Paterson University — id 938 (homepage capture only, 2026-12-16)
+  938: {
+    schoolId: 938,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Dec 10, 2026 newest, Nov items behind.',
+        photos: 'absent.',
+        social: 'header icons; Social Media Directory menu and promo tile; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: fresh — CSC Academic All-District lead dated 12.15.26.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu, spelled out "Name, Image and Likeness (NIL)".',
+      },
+    steal: 'A same-day gameday splash is the toll booth done right — current, specific, skippable.',
+  },
+  // Husson University — id 939 (homepage capture only, 2026-12-16)
+  939: {
+    schoolId: 939,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — Dec 13/12/5/3/2, 2026.',
+        photos: 'Dec 8/4.',
+        social: 'header/footer icons; no embed.',
+      },
+    pillars: {
+        tickets: 'resale menu item plus event links.',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 14 behind; hero image heavily darkened.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named network (HESN) with videos dated Dec 13/12 is a working broadcast operation — surface the name in the nav.',
+  },
+  // Lesley University — id 940 (homepage capture only, 2026-12-16)
+  940: {
+    schoolId: 940,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'header/footer links; "Lynx on Social Media" embed with Dec 15/8 posts.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: "JESSICA RUSSO STEPS DOWN AS HEAD COACH OF LESLEY WOMEN\'S TENNIS", Dec 10, 2026; Dec 6/4 behind. Hero imagery not visually verified.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A homepage blank below the nav in the browser is broken for fans regardless of DOM content — QA the visual render.',
+  },
+  // Maine Maritime Academy — id 941 (homepage capture only, 2026-12-16)
+  941: {
+    schoolId: 941,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'menu link only.',
+        social: 'footer icons; Content Stream with blank/white card images.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 14 lead; Dec 10/9 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A parallax motto splash ("PROGRESS THROUGH PERSEVERANCE") brands the arrival — keep it fast.',
+  },
+  // Thomas College — id 942 (homepage capture only, 2026-12-16)
+  942: {
+    schoolId: 942,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'TERRIERS.TV talk show, newest dated Dec 3, 2026.',
+        photos: 'absent.',
+        social: 'menu social links; "#WEARETHOMAS" embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: static facility promo (Sukeforth Family Sports Center image, no headline, no date); Latest News lead undated CSC Academic All-District item, freshness only inferable from headline references.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "THOMAS COLLEGE NIL".',
+      },
+    steal: 'A named event-streaming partner (WHOU) plus a TERRIERS.TV talk show is two video products — date the episodes.',
+  },
+  // University of Maine at Farmington — id 943 (homepage capture only, 2026-12-16)
+  943: {
+    schoolId: 943,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'Flickr link and promo, undated.',
+        social: 'header icons; "#UMFBeaverPride" embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 14/13/12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Dated headlines six deep (Dec 15–12) beside the hero prove a working news operation.',
+  },
+  // University of Maine at Presque Isle — id 944 (homepage capture only, 2026-12-16)
+  944: {
+    schoolId: 944,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh inside stream — highlights Dec 15/13/11.',
+        photos: 'stale inside stream — newest Oct 29, 2026.',
+        social: 'header icons; "Social Media" stream with video/gallery cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead, Dec 12–15 rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Same-day highlights (Dec 15) in the social stream prove video capacity; add a named watch surface for live games.',
+  },
+  // Vermont State University–Johnson — id 945 (homepage capture only, 2026-12-16)
+  945: {
+    schoolId: 945,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"FEATURED VIDEOS" section effectively empty, blank area plus More Videos button.',
+        photos: 'Nov 13, 2026 newest, a month stale.',
+        social: 'header/footer icons; "#PROTECTTHEDEN" embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 14, 2026 lead with broken hero images — dark/blue panels showing alt text and raw entities ("Women&rsquo;s Soccer…").',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Alt-text panels where hero photos belong, plus "Test" banners, read unfinished — QA the Presto render.',
+  },
+  // Vermont State University–Lyndon — id 946 (homepage capture only, 2026-12-16)
+  946: {
+    schoolId: 946,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'Dec 11, 2026 newest, dates mismatched with titles.',
+        social: 'footer icons; "HORNET VISION" social stream, undated posts.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 12, 2026 lead; Dec 9/8 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'The conference network hides in a misspelled URL slug ("live-steam") — name Northeast Sports Network in visible copy.',
+  },
+  // College of Wooster — id 947 (homepage capture only, 2026-12-16)
+  947: {
+    schoolId: 947,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'Nov 27, 2026 newest.',
+        social: 'header icons only; no embed.',
+      },
+    pillars: {
+        tickets: 'absent (closest menu item "Spectator Information").',
+        sportHub: 'Hero: fresh — Dec 15 leads, rotating.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Two Dec 15 leads in rotation prove a working news operation; date the galleries to match.',
+  },
+  // DePauw University — id 948 (homepage capture only, 2026-12-16)
+  948: {
+    schoolId: 948,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'undated season titles.',
+        social: 'header overflow icons; "#TEAMDEPAUW" band, no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: stale lead pinned — Oct 6 athletics gift announcement ahead of December slides including Dec 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL".',
+      },
+    steal: 'An Oct 6 gift announcement pinned over Dec 15 results buries the season; move capital news to a banner.',
+  },
+  // Denison University — id 949 (homepage capture only, 2026-12-16)
+  949: {
+    schoolId: 949,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'present, undated tournament items.',
+        photos: 'menu links only.',
+        social: 'menu social links only; "#DENISONPROUD" text with no feed beneath it.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15 lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named sports network with subscribe links treats video as a channel, not a label — date the items.',
+  },
+  // John Carroll University — id 950 (homepage capture only, 2026-12-16)
+  950: {
+    schoolId: 950,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'menu follow links; "BLUE STREAKS SOCIAL" embed rendered empty navy strip.',
+      },
+    pillars: {
+        tickets: 'menu "TICKET INFORMATION" plus away-event icon.',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 12/10 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu stack — "NIL MARKETPLACE: OPENDORSE", "JCU NIL POLICY", "NIL REPORTING FORM".',
+      },
+    steal: 'Marketplace plus policy plus reporting form in one menu is the complete NIL stack — surface it in the nav.',
+  },
+  // Kenyon College — id 951 (homepage capture only, 2026-12-16)
+  951: {
+    schoolId: 951,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — newest "a day ago", then "8 days ago".',
+        photos: '"11 days ago" newest.',
+        social: 'header icons incl. TikTok; "Social Media" section rendered empty purple band.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket/Credential Info" plus away-event icons.',
+        sportHub: 'Hero: undated — lead and Latest Headlines carry no dates; schedule rail current to Dec 19.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Reporting".',
+      },
+    steal: 'Relative-dated video ("a day ago") and galleries ("11 days ago") prove currency without a calendar — date the headlines the same way.',
+  },
+  // Oberlin College — id 952 (homepage capture only, 2026-12-16)
+  952: {
+    schoolId: 952,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated season-preview titles.',
+        photos: 'promo tile rendered blank black.',
+        social: 'header icons only; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15 lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL POLICY & INFORMATION".',
+      },
+    steal: 'Fresh Dec 15 hero proves the news operation; refresh the two-year-old Athlete Spotlight beside it.',
+  },
+  // Ohio Wesleyan University — id 953 (homepage capture only, 2026-12-16)
+  953: {
+    schoolId: 953,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — Nov 18, then May 6.',
+        photos: 'stale — "8 months ago", "a year ago"; thumbnails blank grey gradients.',
+        social: 'footer icons; Social Media stream.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Information" plus event icons.',
+        sportHub: 'Hero: fresh — lead "21 hours ago", "19 hours ago"/"a day ago" behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Information".',
+      },
+    steal: 'Relative timestamps ("21 hours ago") on the hero prove freshness at a glance — copy the dating style.',
+  },
+  // Wabash College — id 954 (homepage capture only, 2026-12-16)
+  954: {
+    schoolId: 954,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — Aug 17/Mar 23.',
+        photos: 'menu links only.',
+        social: 'footer icons; menu social link; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets" under Tickets & Fanzone plus event icons.',
+        sportHub: 'Hero: Dec 12 leads in rotator over black background.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — top-level main-nav "NIL" link (Opendorse destination).',
+      },
+    steal: 'NIL as a top-level main-nav link is the surfaced placement peers bury in menus — copy it.',
+  },
+  // Wittenberg University — id 955 (homepage capture only, 2026-12-16)
+  955: {
+    schoolId: 955,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated full-width hero video, no dated list.',
+        photos: 'absent (Photo Store menu only).',
+        social: 'icon banner section; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: brand banner "TIGER UP®"; lead news below dated Dec 15, Dec 14/10 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL (Name, Image & Likeness)".',
+      },
+    steal: 'A brand-banner hero ("TIGER UP®") over dated news sells identity and currency together — fix the black news images beneath it.',
+  },
+  // Aurora University — id 956 (homepage capture only, 2026-12-16)
+  956: {
+    schoolId: 956,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'menu link only.',
+        social: 'no header/footer icons; "Stay Connected" Instagram stream, undated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 12 behind, five-slide rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu, spelled out "AU Name, Image and Likeness (NIL)".',
+      },
+    steal: 'A motto splash ("IT\'S A GREAT DAY TO BE A SPARTAN") brands the wait — keep it brief.',
+  },
+  // Benedictine University — id 957 (homepage capture only, 2026-12-16)
+  957: {
+    schoolId: 957,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'header icons; Social stream cards linking to Mar 2025/Jul 2024/Jun 2024 items.',
+      },
+    pillars: {
+        tickets: 'homepage Quick Links "Tickets" plus menu "TICKETING".',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead; Dec 9/5 headlines behind. Hero image oversized, pushing headline below first screen.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Tickets in homepage Quick Links beside Watch Live/Donate/Shop is commerce at a glance.',
+  },
+  // Concordia University Chicago — id 958 (homepage capture only, 2026-12-16)
+  958: {
+    schoolId: 958,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — three Dec 14 highlight videos.',
+        photos: 'fresh — Dec 12 gallery with photo count.',
+        social: 'no header/footer icons; "Cougar Digital" embed rendered blank white.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15 leads rotating.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "CUC\'s Name, Image and Likeness Policy".',
+      },
+    steal: 'A named network with three Dec 14 highlights and photo-count galleries is a complete media operation — copy the stack.',
+  },
+  // Concordia University Wisconsin — id 959 (homepage capture only, 2026-12-16)
+  959: {
+    schoolId: 959,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — May/June dates, "00:00" durations, "0 Views".',
+        photos: 'Nov 2026 titles.',
+        social: 'no header/footer icons; per-sport menu links; "FALCONS MEDIA" stream showing photo cards.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets" plus event links.',
+        sportHub: 'Hero: fresh — Dec 15 lead, six-slide rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Disclosure Form" and "NIL Policy".',
+      },
+    steal: 'NIL disclosure form plus policy plus menu tickets covers compliance and commerce together.',
+  },
+  // Dominican University (IL) — id 960 (homepage capture only, 2026-12-16)
+  960: {
+    schoolId: 960,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'stale — Oct 2025 titles, over a year old.',
+        social: 'no header/footer icons, no embed; per-sport menu links only.',
+      },
+    pillars: {
+        tickets: 'resale menu item.',
+        sportHub: 'Hero: fresh — Dec 15 lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — standalone top-nav "NIL POLICY".',
+      },
+    steal: 'NIL POLICY as a standalone top-nav item is surfaced placement — copy it, then add a marketplace behind it.',
+  },
+  // Edgewood University — id 961 (homepage capture only, 2026-12-16)
+  961: {
+    schoolId: 961,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Dec 2/Nov 18/17 items.',
+        photos: 'Nov 18, 2026 newest.',
+        social: 'header icons; content stream headed "FOLLOWTHE EAGLES" [sic].',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Home Page".',
+        sportHub: 'Hero: fresh — Dec 15 lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Header icons plus a populated stream is the complete social surface — fix the "FOLLOWTHE" heading above it.',
+  },
+  // Illinois Institute of Technology — id 962 (homepage capture only, 2026-12-16)
+  962: {
+    schoolId: 962,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Dec 5, 2026 newest, Nov items behind.',
+        photos: 'absent.',
+        social: 'header/footer icons; Instagram embed, undated.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: Dec 12/13 lead (same headline dated both ways across renders), Dec 10/9 behind; Dec 16 event listed.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A branded video section (HAWK VIEW) with dated items brands the rail — name the live-stream provider too.',
+  },
+  // Lakeland University — id 963 (homepage capture only, 2026-12-16)
+  963: {
+    schoolId: 963,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated preseason interview tile, stale framing in December.',
+        photos: 'absent.',
+        social: 'sticky right-rail icons; "Media Zone" embeds across platforms.',
+      },
+    pillars: {
+        tickets: 'event links only.',
+        sportHub: 'Hero: fresh — Dec 15 leads, Dec 12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"Muskies Live" in the fan menu brands the stream; refresh the preseason video tile beside it.',
+  },
+  // Marian University — id 964 (homepage capture only, 2026-12-16)
+  964: {
+    schoolId: 964,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'hero play modal only, no rail.',
+        photos: 'absent.',
+        social: '"#FIGHTBLUEFIGHT" stream with blank/black embed images; footer icons.',
+      },
+    pillars: {
+        tickets: 'away-event link only.',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 12 frame; Dec 16 schedule.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named sports network in menu and promo tile brands the destination twice.',
+  },
+  // Milwaukee School of Engineering — id 965 (homepage capture only, 2026-12-16)
+  965: {
+    schoolId: 965,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Nov 18/12/6/5, 2026.',
+        photos: 'stale — Jan 2022 and 2018-19 items.',
+        social: 'no header/footer icons; "SOCIAL" stream with blank middle column, no live social cards in All view.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: fresh — Dec 15 lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named Raiders Network in the menu brands the stream; date-order the November rail toward December.',
+  },
+  // Rockford University — id 966 (homepage capture only, 2026-12-16)
+  966: {
+    schoolId: 966,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Nov 20/19/18, 2026 inside stream.',
+        photos: 'undated cards in stream.',
+        social: 'header icons; "REGENTS SOCIAL MEDIA" stream.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15 lead, rotating.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A gameday splash with blank opponent logos taxes fans at the door; QA the splash assets.',
+  },
+  // St. Norbert College — id 967 (homepage capture only, 2026-12-16)
+  967: {
+    schoolId: 967,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated "Knight Vision" episodes.',
+        photos: 'absent.',
+        social: 'no header/footer icons; "Follow the Green Knights" section rendered empty white space; directory menu item.',
+      },
+    pillars: {
+        tickets: 'menu "Ticketing".',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named show (Knight Vision, episode 16) implies a series — date the episodes to prove cadence.',
+  },
+  // Wisconsin Lutheran College — id 968 (homepage capture only, 2026-12-16)
+  968: {
+    schoolId: 968,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh inside stream — Dec 12, 2026 postgame interviews.',
+        photos: 'menu link only.',
+        social: 'header icons; filterable content stream with dated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 12/9/8 behind; Dec 16 schedule strip.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL MARKETPLACE" (Opendorse destination).',
+      },
+    steal: 'Dated postgame interviews (Dec 12) in the content stream prove a working video habit; name the conference network at the portal link.',
+  },
+  // Baldwin Wallace University — id 969 (homepage capture only, 2026-12-16)
+  969: {
+    schoolId: 969,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'Quick Links X follow; "#BWGRIT" content stream rendered empty/white, no posts or icons.',
+      },
+    pillars: {
+        tickets: 'prominent — splash "Purchase Tickets", homepage Quick Links "Purchase Tickets", Fan Zone "Ticket Information".',
+        sportHub: 'Hero: fresh — "Women\'s Volleyball Garners Four College Sports Communicators Academic All-District", Dec 15, 2026, rotating Top Stories; headline visually truncated.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A playoff splash that sells tickets, parking, and game notes before the homepage is the toll booth done right — copy the bundle.',
+  },
+  // Capital University — id 970 (homepage capture only, 2026-12-16)
+  970: {
+    schoolId: 970,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated; menu links only.',
+        photos: 'absent.',
+        social: '"#CapFam | #POTP" Instagram stream dated Dec 15/12/9/7.',
+      },
+    pillars: {
+        tickets: 'top-nav Tickets menu, Dec 16 next-event countdown with "Buy Tickets", resale menu item.',
+        sportHub: 'Hero: branding slideshow "PRIDE OF THE PURPLE", undated; Top Stories lead "Three From Capital Volleyball Earn Academic All-District" with no date on tiles (same item dated Dec 15 in the social stream).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — standalone top-nav "NIL Marketplace" link, plus menu Opendorse Marketplace, policy, and student-athlete agreement.',
+      },
+    steal: 'NIL Marketplace as a standalone top-nav link, backed by policy and agreement in the menu — the fullest NIL surface in the wave.',
+  },
+  // Heidelberg University — id 971 (homepage capture only, 2026-12-16)
+  971: {
+    schoolId: 971,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: '"Social Media" / "#BERGPRIDE" embed rendered as an empty bordered box.',
+      },
+    pillars: {
+        tickets: 'menu "TICKETS" and "HOME EVENT TICKETS", event Buy Tickets links.',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead, Dec 14 tiles behind, Top Stories grid.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL POLICY".',
+      },
+    steal: '"LIVE VIDEO | FLOSPORTS" names the provider inside the watch label itself — no guessing where the stream lives.',
+  },
+  // Marietta College — id 972 (homepage capture only, 2026-12-16)
+  972: {
+    schoolId: 972,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'inside stream, newest Nov 6.',
+        photos: 'Oct 28 newest, no December gallery.',
+        social: 'footer icons; Content Stream with dated cards, large blank white gaps between cards.',
+      },
+    pillars: {
+        tickets: 'top-right "Tickets" pill to Hometown Ticketing, menu Ticket Information.',
+        sportHub: 'Hero: slogan slideshow "Made for Champions", then Top Stories — Dec 14 lead first seen rotating to Dec 15; hero image dark/blank on first render.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — top-right pill button "NIL" beside Tickets and Donate (On3 destination).',
+      },
+    steal: 'NIL, Tickets, and Donate as three pills in the header: the revenue row, always visible.',
+  },
+  // Muskingum University — id 973 (homepage capture only, 2026-12-16)
+  973: {
+    schoolId: 973,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Videos tab rendered completely empty.',
+        photos: 'absent.',
+        social: 'Social Tabs embed (Instagram panel, tiles initially blank grey); footer icons.',
+      },
+    pillars: {
+        tickets: 'main-nav "TICKETS".',
+        sportHub: 'Hero: fresh headlines — Dec 15, 2026 lead, Dec 15/12/10 behind; imagery blank.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Tickets in the main nav is the right placement; give NIL the same treatment.',
+  },
+  // Ohio Northern University — id 974 (homepage capture only, 2026-12-16)
+  974: {
+    schoolId: 974,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'generic links only.',
+        photos: 'two undated galleries.',
+        social: '"Socials" side tab rendering as a blank white vertical tab; footer icons; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated lead card; linked event dated 12/12 in the schedule strip; Recent News stale — Dec 7 newest.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — main-nav "NIL MARKETPLACE" plus menu NIL Policy.',
+      },
+    steal: 'NIL MARKETPLACE and FLOCOLLEGE.COM in the main nav: commerce and streaming named where fans look first.',
+  },
+  // Otterbein University — id 975 (homepage capture only, 2026-12-16)
+  975: {
+    schoolId: 975,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'icon link and Photo Store only.',
+        social: 'header and footer icons; SOCIAL MEDIA embed, undated cards.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead (head football coach announcement), older Dec 5 stories still in rotation; headline visually truncated at the right edge.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Provider named in the fan menu and sponsor strip; put it in the nav beside the schedule.',
+  },
+  // University of Mount Union — id 976 (homepage capture only, 2026-12-16)
+  976: {
+    schoolId: 976,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Raiders Video Zone", undated, two of four items archival full games (1985, 1988-89).',
+        photos: 'menu link only.',
+        social: 'top-bar icons; Content Stream with filters, no post text/dates verified.',
+      },
+    pillars: {
+        tickets: 'Quick Links Buy Tickets, menu Tickets, homepage slideshow Tickets tile.',
+        sportHub: 'Hero: stale lead pinned — Dec 10 athletic-director announcement ahead of a Dec 15 story in the same rotation; lead image blank white on first renders.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — top-nav "GIVE/NIL" plus main-nav "NIL MARKETPLACE".',
+      },
+    steal: '"WATCH LIVE ON FLO SPORTS" in the top nav is the clearest streaming label in the wave — copy it verbatim.',
+  },
+  // Wilmington College (OH) — id 977 (homepage capture only, 2026-12-16)
+  977: {
+    schoolId: 977,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'absent.',
+        social: 'header and footer icons; no embed, short homepage.',
+      },
+    pillars: {
+        tickets: 'menu "Digital Tickets".',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 11 in rotation.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL".',
+      },
+    steal: 'Provider named in the top nav (WATCH ON FLO COLLEGE) — visible without opening a menu.',
+  },
+  // Averett University — id 978 (homepage capture only, 2026-12-16)
+  978: {
+    schoolId: 978,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — Oct 5, Jun 15, Apr 30.',
+        photos: 'stale — 8–10 months ago.',
+        social: 'header and footer icons; SOCIAL MEDIA embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — CSC Academic All-District lead, "19 hours ago" relative date.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"Watch on FloCollege" as a main-nav item names the destination before the click.',
+  },
+  // Batten University — id 979 (homepage capture only, 2026-12-16)
+  979: {
+    schoolId: 979,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'menu link only.',
+        social: 'no header/footer icons; "MARLINS SOCIAL" photo rotator, no verifiable post embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated stories rotator — "Deck the Halls: Batten Athletics Celebrates Academic Success", no dates shown.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A wrong-school page heading ("Amherst College Athletics") is the template leftover every screen reader announces first — audit the chrome.',
+  },
+  // Bridgewater College (VA) — id 980 (homepage capture only, 2026-12-16)
+  980: {
+    schoolId: 980,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Nov 12 newest, then April awards entry repeated three times.',
+        photos: 'stale — May items in December, no year shown.',
+        social: 'header icons; "EAGLES SOCIAL" section rendered as an empty pale band.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Packages" and "Facility Policies and Ticket Prices", no pricing shown.',
+        sportHub: 'Hero: fresh — "Alford and Backover Named CSC Academic All-District", Dec 15; hero image pale/washed-out behind headline.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image and Likeness Policy".',
+      },
+    steal: '"Home Live Events on FloCollege" scopes the deal honestly — home events, named provider.',
+  },
+  // Eastern Mennonite University — id 981 (homepage capture only, 2026-12-16)
+  981: {
+    schoolId: 981,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'Oct 13 newest, then August.',
+        social: 'top and footer icons; Social Media embed with no cards visible.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated five-slide rotator, apparently fresh, no dates on slides; one slide\'s image blank/white.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu policy and activity reporting form, spelled out.',
+      },
+    steal: 'Provider named in the fans menu; add it to the schedule links too.',
+  },
+  // Guilford College — id 982 (homepage capture only, 2026-12-16)
+  982: {
+    schoolId: 982,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'VIDEO ZONE, undated.',
+        photos: 'absent.',
+        social: 'no header/footer icons; Content Stream rendered as empty white/dark columns.',
+      },
+    pillars: {
+        tickets: 'menu "THE BOX OFFICE".',
+        sportHub: 'Hero: fresh — Dec 15 lead, headline truncated with "Stun …".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: spelled-out menu label, policy, and reporting form.',
+      },
+    steal: '"THE QUAKERS ON FLOCOLLEGE" brands the conference deal with the school name — copy the formula.',
+  },
+  // Hampden-Sydney College — id 983 (homepage capture only, 2026-12-16)
+  983: {
+    schoolId: 983,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated highlights.',
+        photos: 'absent.',
+        social: 'menu text links; "#ROLLTIGERS" embed populated, undated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15 lead in Top Stories card grid, Dec 15/9/5/4 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL POLICY (PDF)".',
+      },
+    steal: 'Provider logo in the top nav is visible without opening a menu — the placement to copy.',
+  },
+  // Hollins University — id 984 (homepage capture only, 2026-12-16)
+  984: {
+    schoolId: 984,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — Dec 11/2, Nov 30/18.',
+        photos: 'absent.',
+        social: 'menu links incl. "You Tube" [sic]; "HOLLINS SOCIAL" section rendered blank white.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — CSC Academic All-District lead, 12.15.26.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NCAA Division III Compliance and NIL Information".',
+      },
+    steal: 'Live and on-demand FloCollege menu items side by side cover both viewing habits.',
+  },
+  // Randolph College — id 985 (homepage capture only, 2026-12-16)
+  985: {
+    schoolId: 985,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Dec 5 newest, then April 29.',
+        photos: 'absent.',
+        social: 'no header/footer icons; "TRACK THE CATS" embed rendered blank/black with only a Load More button.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead, five-slide carousel.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"WATCH ON FLOCOLLEGE" in fan central names the destination; add it to the nav.',
+  },
+  // Randolph-Macon College — id 986 (homepage capture only, 2026-12-16)
+  986: {
+    schoolId: 986,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'empty — "There are currently no photos" despite Photo Galleries menu link.',
+        social: 'header and footer icons; populated SOCIAL rail embed, undated cards.',
+      },
+    pillars: {
+        tickets: 'top utility icon, Fans menu Buy Tickets, footer Buy Tickets.',
+        sportHub: 'Hero: same-day fresh — Dec 16, 2026 lead with Latest Headlines rail.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu policy, collective guidelines, and philosophy.',
+      },
+    steal: 'A same-day Dec 16 lead is the freshness standard for the wave — match it.',
+  },
+  // Roanoke College — id 987 (homepage capture only, 2026-12-16)
+  987: {
+    schoolId: 987,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'fresh — Dec 5/4/3/2.',
+        social: 'no icons anywhere; "Contentstream" section rendered empty/blank.',
+      },
+    pillars: {
+        tickets: 'top-level main-nav "TICKETS".',
+        sportHub: 'Hero: fresh — CSC Academic All-District lead, Dec 15, 2026; Dec 12/11/10 side headlines.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Tickets as a top-level nav item is the placement every school should copy.',
+  },
+  // Shenandoah University — id 988 (homepage capture only, 2026-12-16)
+  988: {
+    schoolId: 988,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'rail Play Video overlays, undated.',
+        photos: 'menu link only.',
+        social: 'utility links and directory menu item; no embed.',
+      },
+    pillars: {
+        tickets: 'menu Tickets and Football Tickets, event Buy Tickets links.',
+        sportHub: 'Hero: fresh — Dec 14, 2026 lead; undated right-rail headlines.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"LIVE on FloCollege" plus an on-demand label covers live and replay in one menu.',
+  },
+  // Sweet Briar College — id 989 (homepage capture only, 2026-12-16)
+  989: {
+    schoolId: 989,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Nov 11 newest, then Nov 6, Oct 25.',
+        photos: 'stale — a year ago, 3 years ago, 3 years ago.',
+        social: 'header and footer icons; SOCIAL MEDIA Instagram stream.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh lead, "21 hours ago" CSC Academic All-District; next stories 12 and 13 days ago — sharp drop-off.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named Vixen Sports Network across menu, quick links, and footer brands the watch destination.',
+  },
+  // University of Lynchburg — id 990 (homepage capture only, 2026-12-16)
+  990: {
+    schoolId: 990,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — Dec 14 podcast, Dec 10 recap, Dec 7 podcast.',
+        photos: 'absent; championship-banner slideshow instead.',
+        social: 'header icons; per-team menu icons; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 15/14/14/13 secondary stories.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A dated podcast-and-recap video rail (Dec 14/10/7) is a working content operation — keep the cadence.',
+  },
+  // Washington and Lee University — id 991 (homepage capture only, 2026-12-16)
+  991: {
+    schoolId: 991,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — Dec 15 rewind, Dec 14 recaps.',
+        photos: '15 and 25 days ago, staler than news/video.',
+        social: 'nav icons; Content Stream embed with large blank white gaps.',
+      },
+    pillars: {
+        tickets: 'menu "ODAC Tickets" only.',
+        sportHub: 'Hero: fresh — "21 hours ago" lead, 19 hours and 1 day behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Guidelines".',
+      },
+    steal: 'A Dec 15 "Generals Rewind" plus dated season recaps is a named, dated video habit.',
+  },
+  // Allegheny College — id 992 (homepage capture only, 2026-12-16)
+  992: {
+    schoolId: 992,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments, Dec 2 newest.',
+        photos: 'fresh — Dec 4/4/2/1.',
+        social: 'footer icons; GATORS SOCIAL embed dated Dec 15/14.',
+      },
+    pillars: {
+        tickets: 'resale menu item only.',
+        sportHub: 'Hero: fresh — Academic All-America lead, Dec 15; Featured rail older (Nov 14, Nov 7, Oct 24).',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu NIL Marketplace (Opendorse destination).',
+      },
+    steal: 'A named Gators-TV quick link brands the stream; print the PAC Digital Network name beside it.',
+  },
+  // Bethany College (WV) — id 993 (homepage capture only, 2026-12-16)
+  993: {
+    schoolId: 993,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'absent; undated Awards/quote sections instead.',
+        social: 'header icons only; no embed, no footer icons.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: current — Dec 14 lead card, Dec 15 card adjacent in rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: spelled-out menu label.',
+      },
+    steal: 'School network plus conference network named in the same menu — both destinations findable.',
+  },
+  // Chatham University — id 994 (homepage capture only, 2026-12-16)
+  994: {
+    schoolId: 994,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments, Dec 12 newest.',
+        photos: 'absent.',
+        social: 'COUGARS SOCIAL stream stale — 2025 episode cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: current — Dec 14 lead, Dec 15 card in rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — top-level nav "NIL" opening to About NIL and NIL Marketplace.',
+      },
+    steal: 'NIL as a top-level nav item with marketplace behind it — the placement to copy.',
+  },
+  // Franciscan University of Steubenville — id 995 (homepage capture only, 2026-12-16)
+  995: {
+    schoolId: 995,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed Game Digest dated Dec 15, 2026; media tiles "Views: 0", undated.',
+        photos: 'fresh — Dec 15, Dec 7, Nov 24.',
+        social: 'utility and footer icons; BARONS MEDIA filterable tiles.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated lead; adjacent hero list undated, one headline typo "WesBanco Areana" [sic].',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Dec 15 WePlayed Game Digest and Dec 15 galleries prove a same-week operation.',
+  },
+  // Geneva College — id 996 (homepage capture only, 2026-12-16)
+  996: {
+    schoolId: 996,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated story-tile play buttons.',
+        photos: 'stale — March dates, no year.',
+        social: 'top icons with generic accessible names; GET CONNECTED stream tiles.',
+      },
+    pillars: {
+        tickets: 'hall of fame dinner tickets only, no game tickets.',
+        sportHub: 'Hero: undated CSC Academic All-District lead.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu policy and disclosure form.',
+      },
+    steal: 'NIL policy plus disclosure form is findable compliance; add game tickets beside the dinner tickets.',
+  },
+  // Grove City College — id 997 (homepage capture only, 2026-12-16)
+  997: {
+    schoolId: 997,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments Dec 12 fresh; YouTube tab stale — Apr 2021 newest.',
+        photos: 'stale — Jan 2022 newest.',
+        social: 'top icons; All-Access YouTube tab, no social embed stream.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Academic All-America lead, Dec 15; Dec 15 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — top-nav "NIL" item.',
+      },
+    steal: 'NIL in the top nav beside Recruits puts it in the recruiting conversation.',
+  },
+  // Hiram College — id 998 (homepage capture only, 2026-12-16)
+  998: {
+    schoolId: 998,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'fresh — 4 and 5 days ago, then a month ago.',
+        social: 'no header/footer icons; SOCIAL MEDIA embed with Facebook tiles.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: fresh — CSC All-District lead, Dec 15; Dec 12/11 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named Hiram College Network in the fan menu brands the stream.',
+  },
+  // Saint Francis University (PA) — id 999 (homepage capture only, 2026-12-16)
+  999: {
+    schoolId: 999,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — Oct 22/21/14 newest.',
+        photos: '13 days ago.',
+        social: 'header and footer icons; Content Stream region heading with no visible posts.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: stale ordering — "4 days ago" lead ahead of an "a day ago" story.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'PAC Digital Network named in the fans menu — the conference brand printed, unlike most of the PAC.',
+  },
+  // Saint Vincent College — id 1000 (homepage capture only, 2026-12-16)
+  1000: {
+    schoolId: 1000,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments Dec 12 fresh.',
+        photos: 'inside social stream, Oct/Nov tiles, five to six weeks old.',
+        social: 'no header/footer icons; BEARCAT SOCIAL stream with mixed tiles.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — CSC Academic All-District lead, Dec 15, 2026; Dec 13/12/11/9 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: spelled-out policy menu item.',
+      },
+    steal: 'Dated Dec 12 WePlayed highlights prove a working rail; name the live provider beside them.',
+  },
+  // Thiel College — id 1001 (homepage capture only, 2026-12-16)
+  1001: {
+    schoolId: 1001,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'inside stream, Dec 6 and Dec 3.',
+        photos: 'Dec 12 cards, duplicated in stream.',
+        social: 'header icons; TOMCAT MEDIA mixed stream.',
+      },
+    pillars: {
+        tickets: 'menu Buy Tickets.',
+        sportHub: 'Hero: current — Dec 15, 2026 lead; Dec 14/13 in rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu NIL Policy.',
+      },
+    steal: 'A Black Friday splash on Dec 16 advertises last month — date-check every splash.',
+  },
+  // Washington & Jefferson College — id 1002 (homepage capture only, 2026-12-16)
+  1002: {
+    schoolId: 1002,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments Dec 15 fresh.',
+        photos: 'absent.',
+        social: 'no header icons; PRESIDENTS SOCIAL stream dated Dec 15.',
+      },
+    pillars: {
+        tickets: 'prominent — top main-nav "TICKETS".',
+        sportHub: 'Hero: current — Dec 15 lead, eight stories Dec 8–15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Tickets in the top main nav is the placement to copy; add NIL beside it.',
+  },
+  // Waynesburg University — id 1003 (homepage capture only, 2026-12-16)
+  1003: {
+    schoolId: 1003,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'fresh — Dec 11/10/7.',
+        photos: 'stale — 2 months ago.',
+        social: 'header and footer icons; Content Stream region rendered empty.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: current date, weak lead — "2 days ago" schedule-change item with generic basketball-logo graphic; 3 and 7 days behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Dated December videos (Dec 11/10/7) prove a working rail; name the live provider.',
+  },
+  // Westminster College (PA) — id 1004 (homepage capture only, 2026-12-16)
+  1004: {
+    schoolId: 1004,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments Dec 15, 2026, multiple dated items.',
+        photos: 'undated tiles, spring-sport galleries featured in December.',
+        social: 'utility and footer icons; "#TITAN PRIDE" columns — Instagram populated, Facebook near-blank, Twitter blank white.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead, six slides Dec 15/14.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — main-nav "NIL" with exchange, policy, disclosure form, and FAQ menu.',
+      },
+    steal: 'Main-nav NIL with exchange, policy, form, and FAQ behind it — the deepest NIL surface in the wave.',
+  },
+  // Farmingdale State College — id 1005 (homepage capture only, 2026-12-16)
+  1005: {
+    schoolId: 1005,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'four undated galleries.',
+        social: 'SOCIAL MEDIA icon bar below hero; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 15 behind, rotating Top Stories.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A LIVE pill in the nav is the right instinct; name the provider on it.',
+  },
+  // Manhattanville University — id 1006 (homepage capture only, 2026-12-16)
+  1006: {
+    schoolId: 1006,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — Nov 7/4, Oct 21.',
+        photos: 'menu item only.',
+        social: 'no icon bar or embed; directory menu item, per-sport menu icons.',
+      },
+    pillars: {
+        tickets: 'away-event scoreboard link only.',
+        sportHub: 'Hero: fresh — CSC Academic All-District lead, Dec 15; Dec 15/15/14/14 list behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — top alert banner "Name, Image and Likeness Resources | Click here for more details.".',
+      },
+    steal: 'An NIL resources alert banner is impossible to miss — the surfaced placement Skyline otherwise lacks.',
+  },
+  // Mount Saint Mary College — id 1007 (homepage capture only, 2026-12-16)
+  1007: {
+    schoolId: 1007,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'absent.',
+        social: 'header icons; KNIGHTS SOCIAL bar; per-sport menu icons; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — CSC Academic All-District lead, Dec 15; Dec 12 behind; side list undated.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — top alert banner plus menu item.',
+      },
+    steal: 'NIL banner plus menu item surfaces the policy twice; add tickets beside it.',
+  },
+  // Sarah Lawrence College — id 1008 (homepage capture only, 2026-12-16)
+  1008: {
+    schoolId: 1008,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'menu item only.',
+        social: 'header icons; "#GoGryphons" columns — Instagram/Facebook rendered, Twitter column blank white.',
+      },
+    pillars: {
+        tickets: 'away-event schedule link only.',
+        sportHub: 'Hero: fresh — Dec 15 lead; Dec 15/15/14 headlines behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Three Dec 15 headlines deep is a current news operation; keep the cadence.',
+  },
+  // St. Joseph's University (Brooklyn) — id 1009 (homepage capture only, 2026-12-16)
+  1009: {
+    schoolId: 1009,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'menu item only.',
+        photos: 'undated tiles, several 2026 media-day titles.',
+        social: 'header icons; SJBK ATHLETICS ON SOCIAL stream.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: current — Dec 12 lead; Dec 12/9/9/5/2 rail behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A populated social stream with filters is the section working; date the gallery tiles beside it.',
+  },
+  // St. Joseph's University (Long Island) — id 1010 (homepage capture only, 2026-12-16)
+  1010: {
+    schoolId: 1010,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'Nov 24, 2026 newest.',
+        social: 'header icons; Instagram-only content stream.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead; Dec 14/12 in rotator.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Dated Dec 15/14/12 rotation is a current hero; keep the cadence.',
+  },
+  // SUNY Maritime College — id 1011 (homepage capture only, 2026-12-16)
+  1011: {
+    schoolId: 1011,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'menu link only.',
+        social: 'icons near hero; directory menu item; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: current — Dec 12, 2026 lead; Dec 13 story also shown.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A "Bobcat Events" region name on a Privateers site is another school\'s template showing through.',
+  },
+  // SUNY Old Westbury — id 1012 (homepage capture only, 2026-12-16)
+  1012: {
+    schoolId: 1012,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'menu link only.',
+        social: 'top icons; "#PawsUp" embed, undated cards, raw URL shown as a handle.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: stale — Nov 17, 2026 lead; November stories throughout the rotator despite December schedule items.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Nov 17 lead in mid-December reads dormant no matter how fresh the schedule is.',
+  },
+  // SUNY Purchase — id 1013 (homepage capture only, 2026-12-16)
+  1013: {
+    schoolId: 1013,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — April 2026 senior-day items, roughly eight months old.',
+        photos: 'menu link only.',
+        social: 'no header icons; Panthers Social embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated lead and rotator headlines, no dates or categories shown.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Date the hero headlines; undated stories cannot prove the program is alive.',
+  },
+  // United States Merchant Marine Academy — id 1014 (homepage capture only, 2026-12-16)
+  1014: {
+    schoolId: 1014,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'Nov 12 YouTube card in stream.',
+        photos: 'Oct 25, 2026 newest, date/title run together.',
+        social: 'top icons; MARINERS SOCIAL stream dated Dec 10/Nov 12.',
+      },
+    pillars: {
+        tickets: 'absent; splash promoted gear, not tickets.',
+        sportHub: 'Hero: fresh — Dec 12, 2026 swimming lead; Dec 10/8 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A gear splash collects at the door; add tickets or giving beside the merch.',
+  },
+  // University of Mount Saint Vincent — id 1015 (homepage capture only, 2026-12-16)
+  1015: {
+    schoolId: 1015,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'absent.',
+        social: 'SOCIAL ZONE stream, undated cards; no top icons.',
+      },
+    pillars: {
+        tickets: 'splash season packages only, no nav item, no pricing.',
+        sportHub: 'Hero: fresh — Dec 15 lead; Dec 13/10 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A season-ticket splash is the toll booth collecting — carry the offer onto the homepage too.',
+  },
+  // Yeshiva University — id 1016 (homepage capture only, 2026-12-16)
+  1016: {
+    schoolId: 1016,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'absent; empty Maccabees Spotlight region.',
+        social: 'utility icons; MACCABEES SOCIAL embed rendered blank white, no cards.',
+      },
+    pillars: {
+        tickets: 'absent in homepage/nav scope.',
+        sportHub: 'Hero: fresh — Dec 15 lead with Latest Headlines rail.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent in homepage/nav scope.',
+      },
+    steal: 'A Dec 15 lead with a headlines rail is a current front page; keep the cadence.',
+  },
+  // Berry College — id 1017 (homepage capture only, 2026-12-16)
+  1017: {
+    schoolId: 1017,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'nav-only, no section.',
+        photos: 'present, freshest "04.12.2026" in DD.MM.YYYY format.',
+        social: 'top utility icons; footer hashtag "#BattleBerry"; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Purchase Tickets".',
+        sportHub: 'Hero: undated lead — "Four Vikings Earn CSC Academic All-District Honors", no date beside the lead; secondary stories dated Dec 15/13/11/10, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image, Likeness Information (NIL)".',
+      },
+    steal: '"FloSports Live" in the gameday menu names the provider where fans plan the trip.',
+  },
+  // Centre College — id 1018 (homepage capture only, 2026-12-16)
+  1018: {
+    schoolId: 1018,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'absent.',
+        social: 'no top/footer icons; per-sport links in mega-menu; hashtag "#ROLLKERNS"; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: fresh — "CENTRE TRACK TAKES HOME TWO WEEKLY AWARDS FROM SAA TO CLOSE 2026", December 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named house network ("Centre Sports Network") brands the stream even without a provider logo.',
+  },
+  // Maryville College (TN) — id 1019 (homepage capture only, 2026-12-16)
+  1019: {
+    schoolId: 1019,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'menu link only.',
+        social: 'embed dated Dec 15, "@mcscots"; menu social links.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: fresh — "Four Volleyball Scots Earn CSC Academic All-District Honors", Dec 15, rotating carousel.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu policy plus "NIL Activity Reporting Form".',
+      },
+    steal: '"Watch the Scots on FloCollege" names school and provider in one menu line.',
+  },
+  // Millsaps College — id 1020 (homepage capture only, 2026-12-16)
+  1020: {
+    schoolId: 1020,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"MAJORS MEDIA", newest Oct 6, 2026.',
+        photos: 'stale — 2021 dates ("Volleyball vs. Centenary 9-3-21").',
+        social: 'top utility icons; "SOCIAL MEDIA" / "#GoMajors" embed rendered blank.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated lead — CSC Academic All-District volleyball card with no calendar date; rotation showed Dec 13.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'An M-Club splash collects members at the door; add tickets beside the join ask.',
+  },
+  // Oglethorpe University — id 1021 (homepage capture only, 2026-12-16)
+  1021: {
+    schoolId: 1021,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'inside stream, "Sep 12" newest dated title.',
+        photos: 'menu link and stream filter, undated.',
+        social: 'top icons; populated filtered stream (All/Instagram/Facebook/Twitter/Galleries/YouTube), undated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated card — "PETRELS WRAP UP TEXAS TRIP", no date on the hero card (same headline dated Dec 15, 2026 in More Headlines); hero image black/blank on load and re-observe.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image, Likeness" spelled out.',
+      },
+    steal: '"Watch on FloCollege" in the fan menu names the provider plainly.',
+  },
+  // Rhodes College — id 1022 (homepage capture only, 2026-12-16)
+  1022: {
+    schoolId: 1022,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"VIDEOS" all dated "Sep 14", duplicate titles.',
+        photos: 'all "5 months ago", duplicate titles.',
+        social: 'top and footer icons; no embed.',
+      },
+    pillars: {
+        tickets: 'absent as a labelled item ("Game Day" present, no Tickets label).',
+        sportHub: 'Hero: fresh — "Volleyball Earn Four CSC Academic All-District Honors", "21 hours ago".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A relative-dated lead ("21 hours ago") proves the program is alive today.',
+  },
+  // Southwestern University — id 1023 (homepage capture only, 2026-12-16)
+  1023: {
+    schoolId: 1023,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'menu link only.',
+        social: 'footer icons; "STAY CONNECTED" stream empty despite "Load More".',
+      },
+    pillars: {
+        tickets: 'menu "Football Tickets", listed twice.',
+        sportHub: 'Hero: fresh — parallax photo hero with no headline overlay; Top Stories lead "VB Places Four on CSC Academic All-District Team", Dec 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — top-level nav "NIL" with "NIL Reporting Form" and "NIL Attestation Form", plus menu "Texas NIL FAQ".',
+      },
+    steal: 'NIL as a top-level nav item with reporting and attestation forms is the wave\'s fullest NIL surface — copy it.',
+  },
+  // Trinity University (TX) — id 1024 (homepage capture only, 2026-12-16)
+  1024: {
+    schoolId: 1024,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Tiger Videos" — "There are currently no videos".',
+        photos: 'newest November 26, about three weeks stale.',
+        social: 'header icons; "SOCIAL ZONE" Twitter panel rendered empty.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "TJ Scannell Selected to AFCA All-America Team", DEC 15, 2026, card grid.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NAME, IMAGE, LIKENESS (NIL)".',
+      },
+    steal: 'A named Tiger Network brands the stream; an empty Tiger Videos rail unbrands it.',
+  },
+  // University of the South (Sewanee) — id 1025 (homepage capture only, 2026-12-16)
+  1025: {
+    schoolId: 1025,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments stale — September 18–20, 2026.',
+        photos: 'absent.',
+        social: 'left-rail icons; "Social Media Wall" / "#GoTigers" rendered with no posts.',
+      },
+    pillars: {
+        tickets: 'absent in homepage scope.',
+        sportHub: 'Hero: fresh — "VOLLEYBALL GARNERS FOUR CSC ACADEMIC ALL-DISTRICT HONORS", dec 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Sewanee Marketplace via Opendorse" (acronym not used).',
+      },
+    steal: '"FloCollege Information and Discount" is a sales surface; put the price beside it.',
+  },
+  // Azusa Pacific University — id 1026 (homepage capture only, 2026-12-16)
+  1026: {
+    schoolId: 1026,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"LATEST VIDEOS" stale — 2024 dates, over two years old.',
+        photos: 'absent; blank slideshow bands.',
+        social: 'Instagram handle only, empty area beneath; no header/footer icons.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: fresh — "Barnett Joins National Hall of Fame", 12-15-26.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A championship splash collects pride at the door; add tickets beside the trophy.',
+  },
+  // California Institute of Technology — id 1027 (homepage capture only, 2026-12-16)
+  1027: {
+    schoolId: 1027,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'none.',
+        social: 'footer icons; "BEAVERS SOCIAL" heading with no content beneath.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: slightly stale — December 12 lead while the same homepage\'s schedule already shows Dec 14 and upcoming Dec 17.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"FloSports (Live Streaming)" in the menu names provider and purpose in one line.',
+  },
+  // California Lutheran University — id 1028 (homepage capture only, 2026-12-16)
+  1028: {
+    schoolId: 1028,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Video Zone" — "There are currently no videos".',
+        photos: 'present, mostly undated; one Nov 7 item mislabeled "Cheerleading".',
+        social: '"#OwnTheThrone" Instagram section body an empty white box; no icons.',
+      },
+    pillars: {
+        tickets: 'menu "Events & Tickets".',
+        sportHub: 'Hero: fresh — "Syd Swats Slugs, Regals Stretch Streak to Six", Dec 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"Watch Live on FloCollege" is the clear label; an empty Video Zone undoes it.',
+  },
+  // Chapman University — id 1029 (homepage capture only, 2026-12-16)
+  1029: {
+    schoolId: 1029,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'menu/sponsor tile only, undated.',
+        social: '"#PAWSUP" Instagram embed, undated tiles; no other icons.',
+      },
+    pillars: {
+        tickets: 'prominent — top-bar "TICKETS" beside Donate, plus menu item.',
+        sportHub: 'Hero: fresh — "Nakaji Named First Team Academic All-District", December 15, 2026, auto-rotating to older stories.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Policy/Disclosure".',
+      },
+    steal: 'TICKETS in the top bar beside Donate: the revenue row, always visible.',
+  },
+  // Claremont-Mudd-Scripps — id 1030 (homepage capture only, 2026-12-16)
+  1030: {
+    schoolId: 1030,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Videos" newest December 10, 2026.',
+        photos: 'fresh — December 12/11/7/7, 2026.',
+        social: 'header and footer icons; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Riley Capuano Selected to D3football.com Second-Team All-American Team", December 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Dated hero, dated video, dated galleries — the wave\'s most consistently current front page.',
+  },
+  // Occidental College — id 1031 (homepage capture only, 2026-12-16)
+  1031: {
+    schoolId: 1031,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments fresh — all five items December 13, 2026.',
+        photos: 'menu "Buy Photos" only.',
+        social: 'header and footer icons; Social tab in the news strip; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: undated — rotating preview headlines with no dates; newest dated news November 30, 2026, sixteen days old at capture.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Policy" and "NIL Marketplace".',
+      },
+    steal: 'Five WePlayed clips all dated Dec 13 is a highlights rail doing its job.',
+  },
+  // Pomona-Pitzer — id 1032 (homepage capture only, 2026-12-16)
+  1032: {
+    schoolId: 1032,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'no header/footer icons; "Content Stream" / "#GOSAGEHENS" embed, undated posts.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Men\'s Basketball Defeats UC Santa Cruz", DECEMBER 12, rotating six slides, month/day dates only.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named Sagehen Network in the nav brands the stream before the click.',
+  },
+  // University of La Verne — id 1033 (homepage capture only, 2026-12-16)
+  1033: {
+    schoolId: 1033,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Leopard Network Videos", undated, October 2025 titles.',
+        photos: 'stale — February 2026 dated items.',
+        social: 'footer links; "Leos Social" embed panel blank white under its tabs.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Information".',
+        sportHub: 'Hero: fresh — "Cabuyadao Named SCIAC Athlete of the Week", December 14.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"WATCH ON FLO|COLLEGE" in the header names the provider where fans look first.',
+  },
+  // University of Redlands — id 1034 (homepage capture only, 2026-12-16)
+  1034: {
+    schoolId: 1034,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed clips dated Dec 15/14/12/11, 2026, fresh; YouTube rail undated.',
+        photos: 'present, undated, fall subjects.',
+        social: 'footer links; "We\'re Not Anti-Social" Instagram embed, undated.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Information".',
+        sportHub: 'Hero: fresh — December 15 lead, rotating to older slides; headline below the fold at desktop size.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image & Likeness", "Redlands NIL Marketplace powered by Opendorse", "NIL Policy".',
+      },
+    steal: 'WePlayed clips dated Dec 15 beside a Dec 15 hero: the freshness engine working.',
+  },
+  // Whittier College — id 1035 (homepage capture only, 2026-12-16)
+  1035: {
+    schoolId: 1035,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"WHITTIER COLLEGE SPORTS NETWORK" — "There are currently no videos".',
+        photos: 'absent.',
+        social: 'none — no icons, links, or embeds anywhere on the homepage.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Four Poets Earn CSC Academic All-District Honors, D\'Amato Advances to National Ballot", Dec 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"FLOSPORTS LIVE STREAM" in the top nav is the clearest streaming label in the wave — copy it.',
+  },
+  // Austin College — id 1036 (homepage capture only, 2026-12-16)
+  1036: {
+    schoolId: 1036,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #Moments newest 2026/12/05.',
+        photos: 'absent.',
+        social: 'header icons render as empty glyph boxes; "Social Stream" three blank red tiles.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated — rotating headlines with no dates; newest dated news December 4, 2026, twelve days old.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A conference network in the top nav ("SCAC NETWORK") brands every stream at once.',
+  },
+  // Centenary College of Louisiana — id 1037 (homepage capture only, 2026-12-16)
+  1037: {
+    schoolId: 1037,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #Moments newest 2026/12/11; "FEATURED VIDEOS" empty red banner.',
+        photos: 'absent.',
+        social: 'header and footer icons; no embed.',
+      },
+    pillars: {
+        tickets: 'prominent — top-nav "TICKETS", hero story link, homepage card.',
+        sportHub: 'Hero: stale — lead dated December 11, 2026, five days before capture, imagery broken.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Tickets in the top nav, the hero story, and a homepage card: three doors to the same sale.',
+  },
+  // Colorado College — id 1038 (homepage capture only, 2026-12-16)
+  1038: {
+    schoolId: 1038,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments all five items 2026/12/12.',
+        photos: 'absent as a labeled section.',
+        social: '"#TIGERPRIDE" content stream, undated posts; no icon row.',
+      },
+    pillars: {
+        tickets: 'prominent — top-nav "Tickets/Watch" with hockey, women\'s soccer, and Division III ticket menu items.',
+        sportHub: 'Hero: fresh — "OPLER TABBED FIRST TEAM ACADEMIC ALL-AMERICAN", December 15, 2026, large rendered photo.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image & Likeness" spelled out.',
+      },
+    steal: 'Three networks in one watch menu (MW+, NCHC.tv, SCAC on Flo College) is the wave\'s fullest streaming shelf — copy the structure.',
+  },
+  // Concordia University Texas — id 1039 (homepage capture only, 2026-12-16)
+  1039: {
+    schoolId: 1039,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments newest 2026/12/14.',
+        photos: 'absent.',
+        social: 'header icons; "Social Media" / "#TornadoNation" heading, no verified embed.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets" plus event Buy tickets links and TicketSmarter sponsor.',
+        sportHub: 'Hero: undated lead — "Concordia University Texas Announces 2027 Hall of Fame Class", no date on the slide; More News dated Dec 5/4.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Fresh WePlayed clips (Dec 14) carry the page; name the live provider beside them.',
+  },
+  // Hendrix College — id 1040 (homepage capture only, 2026-12-16)
+  1040: {
+    schoolId: 1040,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'media section newest Dec 14, 2026; WePlayed newest 2026/12/12.',
+        photos: 'empty — "There are currently no photos".',
+        social: 'no header icons; content stream dated Dec 15/14/8.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Brady Named SCAC Offensive Player of the Week", Dec 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"Warrior Sports Network on Flo College" names school network and provider in one menu line.',
+  },
+  // LeTourneau University — id 1041 (homepage capture only, 2026-12-16)
+  1041: {
+    schoolId: 1041,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'media wall newest Dec 15; WePlayed newest 2026/12/11.',
+        photos: 'media wall Dec 5/1, then November.',
+        social: 'footer icons only; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Martinez Nabs SCAC Defensive Player of the Week", DEC 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image and Likeness" spelled out.',
+      },
+    steal: 'A Dec 15 video atop the media wall is current; name FloCollege at the WATCH label too.',
+  },
+  // Texas Lutheran University — id 1042 (homepage capture only, 2026-12-16)
+  1042: {
+    schoolId: 1042,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"BULLDOGS ALL ACCESS" newest Nov 30, 2026, no December episode.',
+        photos: 'dated Oct 2 and Sept 13, 2026, others undated.',
+        social: 'header icons; embedded social section; WePlayed #moments newest 2026/12/14.',
+      },
+    pillars: {
+        tickets: 'prominent — top-nav "Tickets".',
+        sportHub: 'Hero: fresh — lead "a day ago" (Dec 15), rotating weekly-honor stories.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"FloCollege is the Home for SCAC Sports, watch now!" sells the conference package in one banner.',
+  },
+  // University of Dallas — id 1043 (homepage capture only, 2026-12-16)
+  1043: {
+    schoolId: 1043,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"CRUSADERS ALL ACCESS" undated.',
+        photos: '11 days ago newest, initially empty then populated.',
+        social: 'header icons; "@udallassports" section; WePlayed items Dec 5/Nov 22.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — lead "21h ago", headline visually truncated in the hero.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL".',
+      },
+    steal: 'A 21-hour-old lead is current; stop truncating its headline in the hero.',
+  },
+  // University of St. Thomas (TX) — id 1044 (homepage capture only, 2026-12-16)
+  1044: {
+    schoolId: 1044,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'media-day items, undated.',
+        photos: 'undated, photographer-credited titles.',
+        social: 'scoreboard-bar icons; no embed; WePlayed single item 2026/12/11.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated — rotating Top Stories with no dates; More Headlines Dec 11/10/9.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL".',
+      },
+    steal: 'A provider logo in the main nav brands the stream before the click.',
+  },
+  // University of the Ozarks — id 1045 (homepage capture only, 2026-12-16)
+  1045: {
+    schoolId: 1045,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'WePlayed #moments dated 2026/12/11, fresh.',
+        photos: 'absent.',
+        social: '"Eagles Social" embed, undated cards, duplicated card; no icon row.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — lead dated 12.12.2026, December rotation behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Compliance/NIL".',
+      },
+    steal: 'Dated WePlayed clips (Dec 11) carry freshness; name FloCollege at the Live Streams label.',
+  },
+  // Blackburn College — id 1046 (homepage capture only, 2026-12-16)
+  1046: {
+    schoolId: 1046,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'Nov 19 newest, about four weeks old.',
+        social: 'socials button icon invisible; footer icons; Instagram stream.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated — rotating Top Stories, no date shown; newest dated news Dec 2, fourteen days old.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Date the hero and refresh the news rail; Dec 2 under undated slides reads dormant.',
+  },
+  // Eureka College — id 1047 (homepage capture only, 2026-12-16)
+  1047: {
+    schoolId: 1047,
+    audited: '2026-12-16',
+    media: {
+        audio: 'Homepage blocked at capture — blank after passed human verification; nothing recorded.',
+        video: 'Homepage blocked at capture — nothing recorded.',
+        photos: 'Homepage blocked at capture — nothing recorded.',
+        social: 'Homepage blocked at capture — nothing recorded.',
+      },
+    pillars: {
+        tickets: 'Homepage blocked at capture — nothing recorded.',
+        sportHub: 'Homepage at eurekareddevils.com rendered blank after passed human verification on 2026-12-16; recorded blocked, nothing invented.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet.',
+      },
+    steal: 'No steal claimed — the homepage rendered blank at capture; a later retry is the remaining route.',
+  },
+  // Greenville University — id 1048 (homepage capture only, 2026-12-16)
+  1048: {
+    schoolId: 1048,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent; podcasts rail stale at Aug 26.',
+        photos: 'absent.',
+        social: 'top-nav icons; "Load More Social Posts" button with no visible feed.',
+      },
+    pillars: {
+        tickets: 'absent (store merchandise priced, not tickets).',
+        sportHub: 'Hero: fresh — Dec 15 lead, Dec 12/9 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Dec 15 hero is current; bring the Dec 5 news rail up with it.',
+  },
+  // Lyon College — id 1049 (homepage capture only, 2026-12-16)
+  1049: {
+    schoolId: 1049,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"FEATURED VIDEOS" newest Dec 4.',
+        photos: 'menu links only, undated.',
+        social: 'header icons only; no embed.',
+      },
+    pillars: {
+        tickets: 'prominent — top-nav "TICKETS" plus event links.',
+        sportHub: 'Hero: fresh — December 15 lead and secondary, Dec 12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Policy" plus top-nav "INFLUXER SHOP" surfaced.',
+      },
+    steal: 'INFLUXER SHOP and TICKETS in the top nav: NIL commerce and tickets where fans look first.',
+  },
+  // Mississippi University for Women — id 1050 (homepage capture only, 2026-12-16)
+  1050: {
+    schoolId: 1050,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'one undated play item in Top Stories.',
+        photos: 'menu link only.',
+        social: 'footer icons; menu social links; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead; other top-story cards undated.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Policy".',
+      },
+    steal: 'A Dec 15 lead is current; date the rest of the story grid.',
+  },
+  // Principia College — id 1051 (homepage capture only, 2026-12-16)
+  1051: {
+    schoolId: 1051,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'banner and menu only, undated.',
+        photos: 'SmugMug external link, undated.',
+        social: '"SOCIAL MEDIA ZONE" icon links (Like Us/Follow Us/Subscribe); no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: stale — Dec 7 lead, nine days before capture, schedule forward-looking to January.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"Watch Principia Home Games Live" as a homepage banner is a clear watch surface.',
+  },
+  // Spalding University — id 1052 (homepage capture only, 2026-12-16)
+  1052: {
+    schoolId: 1052,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'fresh — Dec 15/11/10, one labelled "2027 Track and Field Media Day".',
+        social: 'header icons; Instagram content stream, undated.',
+      },
+    pillars: {
+        tickets: 'menu "TICKETS".',
+        sportHub: 'Hero: stale — Dec 7 lead, nine days old, despite Dec 15 gallery content below.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NAME, IMAGE, LIKENESS".',
+      },
+    steal: 'A yellow WATCH LIVE header button is the clearest watch surface in the conference.',
+  },
+  // Webster University — id 1053 (homepage capture only, 2026-12-16)
+  1053: {
+    schoolId: 1053,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none populated.',
+        photos: 'absent.',
+        social: 'header icons; "Media Wall" and "Social Center" headings over blank white space.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Nelson Named SLIAC Player of the Week", Dec 14, auto-rotating to older items.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Dec 14 player-of-the-week lead is a current front page; keep the cadence.',
+  },
+  // Westminster College (MO) — id 1054 (homepage capture only, 2026-12-16)
+  1054: {
+    schoolId: 1054,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'top-nav link only, undated.',
+        social: 'header icons; "#GOBLUEJAYS ON INSTAGRAM" stream in a single narrow column, duplicated post.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: stale — Dec 9 lead, Dec 7 in rotation.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A dated Instagram stream carries freshness the Dec 9 hero lacks — fix its broken column layout.',
+  },
+  // Alfred State College — id 1055 (homepage capture only, 2026-12-16)
+  1055: {
+    schoolId: 1055,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'YouTube cards in stream, one stale April title.',
+        photos: 'fresh — Dec 12 newest, 72 photos.',
+        social: 'no icons; "Social Media" embed with Instagram/YouTube filters, undated cards.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets" plus TicketSmarter resale.',
+        sportHub: 'Hero: fresh — "Three Pioneers Named to CSC Academic All-District Team", Dec 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL".',
+      },
+    steal: 'A yellow Pioneer Sports Network header button brands the stream where fans look first.',
+  },
+  // Buffalo State University — id 1056 (homepage capture only, 2026-12-16)
+  1056: {
+    schoolId: 1056,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'all "15 days ago".',
+        social: 'header and footer icons; content stream mirroring headlines, undated cards.',
+      },
+    pillars: {
+        tickets: 'prominent — white header "Tickets" button beside Shop.',
+        sportHub: 'Hero: fresh — "21 hours ago" CSC Academic All-District lead, relative dates behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A header Tickets button beside Shop is the revenue row done right.',
+  },
+  // SUNY Canton — id 1057 (homepage capture only, 2026-12-16)
+  1057: {
+    schoolId: 1057,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'five cards in Roos Media, one dated Dec 5 in its title.',
+        photos: 'December 4 newest.',
+        social: 'top-bar icons; "ROOS MEDIA" embed mirroring Dec 15/14 headlines, undated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "BIGELOW & COULTER NAMED TO CSC ACADEMIC ALL-DISTRICT TEAM", Dec 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image and Likeness (NIL) Policy".',
+      },
+    steal: 'A media embed mirroring the Dec 15/14 headlines keeps the page current below the hero.',
+  },
+  // SUNY Cobleskill — id 1058 (homepage capture only, 2026-12-16)
+  1058: {
+    schoolId: 1058,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'no header icons; menu social links; "Fighting Tigers Media" Instagram cards mostly blank white visually, undated.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Nabli and Wynter Named Fighting Tigers of the Week", December 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named Fighting Tigers Sports Network brands the stream; fix its singular link text.',
+  },
+  // SUNY Cortland — id 1059 (homepage capture only, 2026-12-16)
+  1059: {
+    schoolId: 1059,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'play overlay on a Dec 12 thumbnail only.',
+        photos: 'menu "Photos" only.',
+        social: 'single Instagram header icon; menu social links; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Ticketing".',
+        sportHub: 'Hero: undated — rotating hero with no date shown; headlines list newest Dec 13, then Dec 12.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named Red Dragon Sports Network brands the stream in the fan menu.',
+  },
+  // SUNY Delhi — id 1060 (homepage capture only, 2026-12-16)
+  1060: {
+    schoolId: 1060,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'generic links only.',
+        photos: 'absent.',
+        social: 'header socials button and footer links, icons mostly blank box; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Swimming & Diving Battles Brooklyn College in Home Meet", DEC 12, 2026; lead image failed, dark placeholder with alt text.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Dec 12 lead is current; its broken image undersells it.',
+  },
+  // SUNY Fredonia — id 1061 (homepage capture only, 2026-12-16)
+  1061: {
+    schoolId: 1061,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Devils Vision" heading with no items or dates — empty section.',
+        photos: 'menu link only.',
+        social: 'fixed right-edge icon rail over the hero; menu text links; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Three qualify for AARTFC meet in indoor opener", Dec 12, auto-advancing.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A fixed social rail over the hero keeps channels one tap away.',
+  },
+  // SUNY Morrisville — id 1062 (homepage capture only, 2026-12-16)
+  1062: {
+    schoolId: 1062,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"MUSTANG VIDEOS" two items, undated.',
+        photos: 'menu link only.',
+        social: 'embedded stream with filters, handle "@morrisvillemustangathletics" singular; no icon rail.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Information".',
+        sportHub: 'Hero: fresh — "VLEER-ELLIOTT SNAGS SPRY SUNYAC PLAYER OF THE WEEK HONORS", December 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image and Likeness" spelled out.',
+      },
+    steal: 'A Dec 15 player-of-the-week lead with a next-game panel is a current front page.',
+  },
+  // SUNY Oneonta — id 1063 (homepage capture only, 2026-12-16)
+  1063: {
+    schoolId: 1063,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'stale — one item "Oneonta Hall of fame 2026", JUNE 22, 2026.',
+        photos: 'menu link only.',
+        social: 'Social tab beside Headlines (not opened); no icons; no visible embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "WRESTLING OVERPOWERS WPI TO SPLIT HOME OPENING TRI-MEET", DECEMBER 13.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A conference network in the menu ("SUNYAC Sports Network") brands every stream at once.',
+  },
+  // SUNY Oswego — id 1064 (homepage capture only, 2026-12-16)
+  1064: {
+    schoolId: 1064,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Latest Videos" undated, lowercase "suny morrisville" in a title.',
+        photos: 'absent.',
+        social: 'per-sport menu links; "LAKERS SOCIAL" embed rendered blank white.',
+      },
+    pillars: {
+        tickets: 'prominent — top-nav "BUY TICKETS".',
+        sportHub: 'Hero: fresh — "Rucireto Named SUNYAC Men\'s Hockey Rookie of the Week, Sponsored by Spry", December 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image and Likeness (NIL)".',
+      },
+    steal: '"BUY TICKETS" in the top nav is the clearest ticket label in the wave — copy it.',
+  },
+  // SUNY Plattsburgh — id 1065 (homepage capture only, 2026-12-16)
+  1065: {
+    schoolId: 1065,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Cardinal Video Zone" undated, hall-of-fame and season-preview titles.',
+        photos: 'slideshow only, undated.',
+        social: 'header icons; content stream, undated posts.',
+      },
+    pillars: {
+        tickets: 'menu "Ticketing Information".',
+        sportHub: 'Hero: fresh — December 15, 2026 lead, Dec 14/13 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image and Likeness (NIL) Policy".',
+      },
+    steal: 'A Dec 15/14/13 headline stack is a current front page; keep the cadence.',
+  },
+  // SUNY Potsdam — id 1066 (homepage capture only, 2026-12-16)
+  1066: {
+    schoolId: 1066,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'hall-of-fame items only, undated, no current-season title.',
+        photos: 'hall-of-fame/awards titles by year, newest 2026.',
+        social: 'header icons; content stream, undated posts.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Policy" (policy, flagged).',
+        sportHub: 'Hero: fresh — Dec 12 headlines in rotation, opened on slide 3.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Policy".',
+      },
+    steal: 'Dec 12 headlines in rotation are current; open the rotator on slide 1.',
+  },
+  // Brevard College — id 1067 (homepage capture only, 2026-12-16)
+  1067: {
+    schoolId: 1067,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Watch", dated December 15/14/11/9, 2026.',
+        photos: 'links only, undated.',
+        social: 'header icons; embed section headed lowercase "social" with posts.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, same-day — "Nunez Receives CSC Academic All-America® First Team Honors for Second Straight Year", December 16, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"FLOCOLLEGE SIGN UP" and "FLOSPORTS FAQ" in the fan menu name the provider and answer the paywall question.',
+  },
+  // Greensboro College — id 1068 (homepage capture only, 2026-12-16)
+  1068: {
+    schoolId: 1068,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'tab present, duplicated "CHAMPIONS OF THE USA SOUTH!", all "0 Views", newest dated title 11/24/26.',
+        photos: 'menu link only.',
+        social: 'header icons including FloCollege; "SOCIAL" tab unopened.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — Dec 15, 2026 lead, CSC Academic All-District story also Dec 15 in rotation.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A header "FloCollege" link puts the provider beside the social icons, not buried in a menu.',
+  },
+  // Mary Baldwin University — id 1069 (homepage capture only, 2026-12-16)
+  1069: {
+    schoolId: 1069,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'undated spring-sport titles, Pfeiffer baseball duplicated with different capitalization.',
+        photos: 'absent.',
+        social: 'none found in header, footer, or menus.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: dated — Dec 12, 2026 lead, Dec 10/8/5 behind; newest item four days old.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'No social icons anywhere is the gap; add the row before building an embed.',
+  },
+  // Meredith College — id 1070 (homepage capture only, 2026-12-16)
+  1070: {
+    schoolId: 1070,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'undated strip, hover date Sep 24, 2026.',
+        social: 'header and footer icons; "// SOCIAL MEDIA" section rendered empty but for a Load More button.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh in rotation — "Caitlyn Russell Recognized with CSC Academic All-District Honors", December 15; first slide observed was December 10.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Form".',
+      },
+    steal: 'Open the rotator on the Dec 15 story, not the Dec 10 one.',
+  },
+  // Methodist University — id 1071 (homepage capture only, 2026-12-16)
+  1071: {
+    schoolId: 1071,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'one card dated Oct 23, 2026.',
+        photos: 'menu link only.',
+        social: 'header icons; "MONARCHS MEDIA" embed with a Dec 16, 2026 gameday card.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Fitzpatrick Named to D3football.com Team of the Week", December 14, 2026, tagged Women\'s Basketball in error.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A "WATCH ON FLO COLLEGE" promo tile names the provider on the page surface.',
+  },
+  // North Carolina Wesleyan University — id 1072 (homepage capture only, 2026-12-16)
+  1072: {
+    schoolId: 1072,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: '"GAlleries" section, undated.',
+        social: 'no header icons; menu text links; "Social" column empty but for an ad.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Bishops Battle at the Jay Bilas Classic", Dec 13, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Provider plus house network in one menu ("Watch on FloSports", "Battling Bishop Sports Network") covers both brands.',
+  },
+  // Pfeiffer University — id 1073 (homepage capture only, 2026-12-16)
+  1073: {
+    schoolId: 1073,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Falcon Vision", undated cards.',
+        photos: 'absent.',
+        social: 'footer icons; embedded wall "@pfeifferathletics".',
+      },
+    pillars: {
+        tickets: 'per-event link only.',
+        sportHub: 'Hero: fresh — "Alex Michael Named USA South Men\'s Basketball Rookie of the Week", December 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — homepage promo "SUPPORT PFEIFFER ATHLETES WITH NIL" with Influxer merch, plus menu policy.',
+      },
+    steal: 'An NIL merch promo on the homepage body is surfaced NIL that sells, not just complies.',
+  },
+  // Salem College — id 1074 (homepage capture only, 2026-12-16)
+  1074: {
+    schoolId: 1074,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Salem Stream" stale September Academy games.',
+        photos: 'absent.',
+        social: 'top-bar and footer icons; "Follow the Spirits" embed empty white box.',
+      },
+    pillars: {
+        tickets: 'prominent — top-bar "Tickets".',
+        sportHub: 'Hero: stale — lead truncated "Spirits Rally, But Fall Short In Overtime Against...", December 6, 2026; newest story ten days old.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Top-bar Tickets is prominent placement; pair it with a dated hero.',
+  },
+  // Southern Virginia University — id 1075 (homepage capture only, 2026-12-16)
+  1075: {
+    schoolId: 1075,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'slideshow region blank grey.',
+        social: 'menu icons, per-sport links; no embed.',
+      },
+    pillars: {
+        tickets: 'per-event icon only.',
+        sportHub: 'Hero: undated — "Bayleigh Armstrong Earns All-American Status, Named NCAA Elite Scholar-Athlete Award Winner", no date shown, image blank grey.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: store menu "NIL: Influxer Merch" only.',
+      },
+    steal: 'A hero that renders blank grey with an undated headline fails before the story starts.',
+  },
+  // William Peace University — id 1076 (homepage capture only, 2026-12-16)
+  1076: {
+    schoolId: 1076,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"RECENT VIDEOS" dated DEC 13/13/3/3.',
+        photos: 'carousel leads with May baseball, includes a 2024 swim item.',
+        social: 'hero share icons; menu text links including "TIK TOK"; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: dated — "WOMEN\'S BASKETBALL STAYS PERFECT IN CONFERENCE PLAY WITH WIN OVER SALEM", DEC 12.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Dated recent videos (Dec 13) beside the hero keep the page current.',
+  },
+  // Cairn University — id 1077 (homepage capture only, 2026-12-16)
+  1077: {
+    schoolId: 1077,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'present, newest Oct 10, 2026.',
+        social: 'header icons; "Social Center" embed empty white bar.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: dated — "MBB: Highlanders Finish Semester at Centenary", Dec 12; Dec 12/11 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Name the streaming destination at the Watch label; Hudl hidden in a link target helps nobody.',
+  },
+  // Cedar Crest College — id 1078 (homepage capture only, 2026-12-16)
+  1078: {
+    schoolId: 1078,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'podcast-led, no dedicated section.',
+        photos: 'menu link only.',
+        social: 'header icon pill; "FALCONSOCIAL" stream rendered empty.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, same-day — "On The Wing Podcast Episode #11", Dec 16, rotating with Dec 11/9/6/2 stories.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NAME, IMAGE & LIKENESS".',
+      },
+    steal: 'A same-day podcast episode as hero lead is a content franchise, not a placeholder.',
+  },
+  // Gallaudet University — id 1079 (homepage capture only, 2026-12-16)
+  1079: {
+    schoolId: 1079,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"MEDIA ZONE" stale, newest June 30.',
+        photos: 'absent.',
+        social: 'drawer and footer icons including TikTok; content stream rendered visually blank.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets".',
+        sportHub: 'Hero: fresh — CSC Academic All-District honor story, December 15, 2026.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL: Influxer" in two menus.',
+      },
+    steal: 'A branded pass ("BISONpass") names the streaming product in one word.',
+  },
+  // Keystone College — id 1080 (homepage capture only, 2026-12-16)
+  1080: {
+    schoolId: 1080,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'present but stale — latest 04.26.22, durations "00:00".',
+        photos: 'menu link and filter, undated.',
+        social: 'no header icons; "SOCIAL" section filters with no cards rendered; text link list below videos.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, same-day — "KEYSTONE ATHLETICS PARTNERS WITH TEAM IMPACT", December 16, 2026; story rail thumbnails blank grey.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL (Name, Image and Likeness) Guide".',
+      },
+    steal: 'A same-day Dec 16 partnership lead is community content with a date on it.',
+  },
+  // Lancaster Bible College — id 1081 (homepage capture only, 2026-12-16)
+  1081: {
+    schoolId: 1081,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none.',
+        photos: 'absent.',
+        social: 'header and footer icons; "#GOCHARGERS" stream band with no cards rendered.',
+      },
+    pillars: {
+        tickets: 'menu "TICKET INFORMATION".',
+        sportHub: 'Hero: fresh — "Baseball Releases 2027 Schedule", December 15, 2026; Dec 14/13/11/10 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A house network name in the fan menu brands every stream at once.',
+  },
+  // Notre Dame of Maryland University — id 1082 (homepage capture only, 2026-12-16)
+  1082: {
+    schoolId: 1082,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'menu links only.',
+        social: 'no header icons; "SOCIAL ZONE" text links with empty embed area; sticky bar icons.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: dated — Dec 12, 2026 lead, Dec 8 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"Gators Network" in the fan menu names the stream; fix "Youtube" capitalization beside it.',
+  },
+  // Penn College — id 1083 (homepage capture only, 2026-12-16)
+  1083: {
+    schoolId: 1083,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"CAT VISION", newest December 5/2, 2026.',
+        photos: 'Nov 21, 2026.',
+        social: 'header icons; "Follow Us" Instagram region empty.',
+      },
+    pillars: {
+        tickets: 'calendar-entry link only.',
+        sportHub: 'Hero: fresh — CSC Academic All-District volleyball honors, December 15, 2026; lead image blank gradient, headline truncated in card.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A branded "CAT VISION" hub with dated December videos is a media product.',
+  },
+  // Penn State Abington — id 1084 (homepage capture only, 2026-12-16)
+  1084: {
+    schoolId: 1084,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'newest December 3, 2026.',
+        photos: 'newest Oct 31, 2026, then April items.',
+        social: 'header icons; "FOLLOW US" text links, no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: dated — "Abington Drops Non-Conference Contest at Moravian", December 12, 2026; Dec 9/8 behind; headline truncated in card.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named network (PSUCA Network) in the fan menu brands the stream.',
+  },
+  // Penn State Berks — id 1085 (homepage capture only, 2026-12-16)
+  1085: {
+    schoolId: 1085,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'absent.',
+        social: 'header icons; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: undated — "Women\'s Launches Team Store; Open From Now to January 4", no date on any of three slides; no news list below.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL DISCLOSURE FORM".',
+      },
+    steal: 'Date the hero slides; undated stories cannot prove freshness.',
+  },
+  // Penn State Brandywine — id 1086 (homepage capture only, 2026-12-16)
+  1086: {
+    schoolId: 1086,
+    audited: '2026-12-16',
+    media: {
+        audio: 'Homepage blocked at capture — blank after passed human verification; nothing recorded.',
+        video: 'Homepage blocked at capture — nothing recorded.',
+        photos: 'Homepage blocked at capture — nothing recorded.',
+        social: 'Homepage blocked at capture — nothing recorded.',
+      },
+    pillars: {
+        tickets: 'Homepage blocked at capture — nothing recorded.',
+        sportHub: 'Homepage at psubrandywineathletics.com rendered blank after passed human verification on 2026-12-16; recorded blocked, nothing invented.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet.',
+      },
+    steal: 'No steal claimed — the homepage rendered blank at capture; a later retry is the remaining route.',
+  },
+  // Penn State Harrisburg — id 1087 (homepage capture only, 2026-12-16)
+  1087: {
+    schoolId: 1087,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"LIONS MEDIA", newest Dec 9.',
+        photos: 'absent.',
+        social: 'header icons; quick-links media list; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Information" plus resale marketplace.',
+        sportHub: 'Hero: fresh — conference defensive player of the week honor, Dec 14; Dec 12/9 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Opendorse (NIL)".',
+      },
+    steal: 'NIL marketplace and ticket information both in menus is the full shelf — surface one.',
+  },
+  // St. Mary's College of Maryland — id 1088 (homepage capture only, 2026-12-16)
+  1088: {
+    schoolId: 1088,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'header icons; embedded "SOCIAL MEDIA" feed, undated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — all-region field hockey honor, December 14; Dec 14/13/13/13 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Dec 14 lead with four Dec 13/14 stories behind it is a current front page.',
+  },
+  // Wilson College — id 1089 (homepage capture only, 2026-12-16)
+  1089: {
+    schoolId: 1089,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'inside media wall, undated.',
+        photos: 'absent.',
+        social: 'per-sport menu icons; "PHOENIX MEDIA WALL" embed, undated cards.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Moreland, Hebert Named To Academic All-District Team", December 15; Dec 12/12/9/8 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A Dec 15 lead with a dated story stack is current; keep the cadence.',
+  },
+  // Brandeis University — id 1090 (homepage capture only, 2026-12-16)
+  1090: {
+    schoolId: 1090,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'absent.',
+        social: 'embedded "Judges Social Wall | #ROLLDEIS"; per-sport menu links; no header/footer icons.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, same-day — "Four volleyball players earn Academic All-District honors", 12-16-26; rotator also carries 12-06-26.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Policy".',
+      },
+    steal: 'A same-day Dec 16 hero lead is the freshness standard.',
+  },
+  // Carnegie Mellon University — id 1091 (homepage capture only, 2026-12-16)
+  1091: {
+    schoolId: 1091,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated verifiable.',
+        photos: 'unverifiable.',
+        social: 'header icon links; no embed in verifiable content.',
+      },
+    pillars: {
+        tickets: 'unverifiable, not claimed absent.',
+        sportHub: 'Hero: not visually displayed; verifiable Recent News lead dated December 15, 2026, with Dec 15/10/9/7/8 behind; next event Dec 16.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: unverifiable (menus would not expand), not claimed absent.',
+      },
+    steal: 'A homepage that renders blank below the nav fails every fan, however fresh the DOM news is.',
+  },
+  // Case Western Reserve University — id 1092 (homepage capture only, 2026-12-16)
+  1092: {
+    schoolId: 1092,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'present but stale — all five items November 14, 2026.',
+        photos: 'absent.',
+        social: 'header icons; embedded "#BlueCWRU on Social Media" with filters.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Info".',
+        sportHub: 'Hero: fresh — "Four Spartans Named to CSC Academic All-America First Team", December 15, 2026; parallax band "COMPETE WIN RESPECT UNITE".',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'FloSports in the top nav names the provider where fans scan first.',
+  },
+  // Emory University — id 1093 (homepage capture only, 2026-12-16)
+  1093: {
+    schoolId: 1093,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Latest Video" dated Nov 21.',
+        photos: 'absent.',
+        social: 'no header/footer icons; menu text links; "Eagles Instagram" tiles, undated.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: stale — newest carousel story "Jessy Chen Recognized in Emory\'s IEW Essay Contest", Dec 8; Dec 2–5 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent as a named item ("Eagle Edge" unlabelled).',
+      },
+    steal: 'FloSports in the top nav is the named-streaming model.',
+  },
+  // New York University — id 1094 (homepage capture only, 2026-12-16)
+  1094: {
+    schoolId: 1094,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"VISION" branded, newest November 20, 2026, then July/June.',
+        photos: 'absent.',
+        social: 'section headers "TWITTER"/"INSTAGRAM"/"FACEBOOK" with no feed content beneath; footer icons.',
+      },
+    pillars: {
+        tickets: 'menu "Ticketing Info".',
+        sportHub: 'Hero: fresh — "Four NYU Women\'s Volleyball Players Earn Academic All-District Honors", Dec 15; Dec 15/14/14/11 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A branded video section ("VISION") with dated items is a product; refresh it past November.',
+  },
+  // University of Chicago — id 1095 (homepage capture only, 2026-12-16)
+  1095: {
+    schoolId: 1095,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'present, newest December 5.',
+        social: 'header icons; embedded stream dated December 16/15, then October.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets" in two menus.',
+        sportHub: 'Hero: fresh, same-day — CSC Academic All-America honor story, December 16, 2026; Dec 15 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NIL Policy".',
+      },
+    steal: 'Same-day hero plus same-day social posts is the freshest front page in the wave.',
+  },
+  // University of Rochester — id 1096 (homepage capture only, 2026-12-16)
+  1096: {
+    schoolId: 1096,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"RECENT VIDEOS" stale — 2023 titles, duplicated card.',
+        photos: 'absent.',
+        social: 'header icons; menu text links; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "Kraemer, Smith Land Spots on CSC Academic All-District Squad", Dec 15; Dec 14/14/12/11/11 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: '"FloSports (Live Video)" in the fan menu names provider and action together.',
+  },
+  // Washington University in St. Louis — id 1097 (homepage capture only, 2026-12-16)
+  1097: {
+    schoolId: 1097,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'absent.',
+        photos: 'present and fresh, newest Dec 8, with photo counts.',
+        social: 'nav icons; menu directory; parallax "#DefendTheStandard"; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh, same-day — "Clemons, Martin Earn CSC Academic All-America Honors", Dec 16; Dec 15/14/11/9/9 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image and Likeness" spelled out.',
+      },
+    steal: 'Same-day hero, dated story stack, dated galleries with photo counts: the complete freshness package.',
+  },
+  // Bethany Lutheran College — id 1098 (homepage capture only, 2026-12-16)
+  1098: {
+    schoolId: 1098,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'present but empty — "There are currently no videos" shown twice.',
+        photos: 'absent.',
+        social: 'header icons; embedded "#BLC VIKINGS" stream.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "THREE VIKINGS NAMED CSC ACADEMIC ALL-DISTRICT VOLLEYBALL", DEC 15.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A conference network in the multimedia menu brands every stream at once.',
+  },
+  // Crown College — id 1099 (homepage capture only, 2026-12-16)
+  1099: {
+    schoolId: 1099,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'menu link only.',
+        social: 'footer icons; embedded section headed "#GoPolars" with accessible heading "Twitter - #OneCrown".',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: dated — men\'s basketball lead, December 12; four days old at capture.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Name the UMAC Sports Network at the WATCH label like the rest of the conference.',
+  },
+  // Martin Luther College — id 1100 (homepage capture only, 2026-12-16)
+  1100: {
+    schoolId: 1100,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'present but stale — all September 2026.',
+        social: 'header icons; no embed.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — "FOUR VOLLEYBALL PLAYERS EARN CSC ACADEMIC ALL-DISTRICT HONORS", December 15, 2026; body text says six players.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A UMAC Sports Network promo below Events names the provider on the surface.',
+  },
+  // North Central University — id 1101 (homepage capture only, 2026-12-16)
+  1101: {
+    schoolId: 1101,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'region present, no items listed.',
+        photos: 'menu link only.',
+        social: 'header icons; embedded stream "# Downtown U" with posts.',
+      },
+    pillars: {
+        tickets: 'resale only — "TicketSmarter" menu/sponsor placement.',
+        sportHub: 'Hero: fresh — "Twelve Rams Earn NCCAA Scholar-Athlete Honors for Fall 2026", 12.15; Dec 14 behind; graphic partly obscured.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A named conference network in the fan zone brands the stream.',
+  },
+  // University of Minnesota Morris — id 1102 (homepage capture only, 2026-12-16)
+  1102: {
+    schoolId: 1102,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Featured Videos" region empty.',
+        photos: 'newest 25 days ago.',
+        social: 'header and footer icons; "Content Stream" heading with no posts rendered.',
+      },
+    pillars: {
+        tickets: 'prominent — header "Tickets" button; menu "Ticket Prices" with no amounts shown.',
+        sportHub: 'Hero: fresh — women\'s basketball preview, "21 hours ago"; a day ago behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'A header Tickets button is prominent placement; show a price beside the promise.',
+  },
+  // University of Northwestern - St. Paul — id 1103 (homepage capture only, 2026-12-16)
+  1103: {
+    schoolId: 1103,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'present and fresh, dated 12/11, 12/9, 12/9, 12/8, 12/2.',
+        photos: 'menu link only.',
+        social: 'menu links only; "Content Stream" black band with no posts rendered.',
+      },
+    pillars: {
+        tickets: 'absent.',
+        sportHub: 'Hero: fresh — UMAC athlete of the week story, 12/15/2026; Dec 12/11 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Dated December videos in a named section is the freshest video rail in the conference.',
+  },
+  // University of Wisconsin–Superior — id 1104 (homepage capture only, 2026-12-16)
+  1104: {
+    schoolId: 1104,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Latest Videos" stale, all Nov 4; duplicate empty region.',
+        photos: 'present and fresh, Dec 12/11/5.',
+        social: 'header icons; per-team menu icons; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "Tickets & Season Passes".',
+        sportHub: 'Hero: fresh — "Davidson Named to CSC Academic All-America Squad", Dec 15; Dec 15/15/12 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent.',
+      },
+    steal: 'Fresh dated galleries (Dec 12) beside a Dec 15 hero keep the page current.',
+  },
+  // UW-Eau Claire — id 1105 (homepage capture only, 2026-12-16)
+  1105: {
+    schoolId: 1105,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'inside stream, Sep 13, 2026 card; podcasts from 2025.',
+        photos: 'stream cards Nov 14/7, 2026.',
+        social: 'no header/footer icons; "Content Stream" filters, cards podcast/video/gallery.',
+      },
+    pillars: {
+        tickets: 'prominent — top-nav "Tickets" plus scoreboard links.',
+        sportHub: 'Hero: fresh — "Four from Blugold Volleyball Named to CSC Academic All-District Team", DEC 15; Dec 15/14/14/13 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: surfaced — top-nav "Blugold NIL" plus menu information.',
+      },
+    steal: '"Blugold NIL" in the top nav is surfaced NIL with the school brand on it — copy it.',
+  },
+  // UW-La Crosse — id 1106 (homepage capture only, 2026-12-16)
+  1106: {
+    schoolId: 1106,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: '"Latest Photos" newest Nov 28.',
+        social: 'no header/footer icons; "Social Media" region rendered empty.',
+      },
+    pillars: {
+        tickets: 'menu "Buy Tickets - GoFan" and "Ticket Prices", no amounts shown.',
+        sportHub: 'Hero: fresh — women\'s basketball lead, Dec 15; Dec 15/12/12/11/11 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: absent as a labelled item; menu lists unlabelled "Influxer" (flagged, not counted).',
+      },
+    steal: '"Buy Tickets - GoFan" names the ticketing platform in the menu.',
+  },
+  // UW-Oshkosh — id 1107 (homepage capture only, 2026-12-16)
+  1107: {
+    schoolId: 1107,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'menu links only.',
+        social: 'header icons; embedded stream, undated cards.',
+      },
+    pillars: {
+        tickets: 'prominent — header pill "Tickets" beside WIAC Network and Donate.',
+        sportHub: 'Hero: fresh — WIAC athlete of the week lead, Dec 15; Dec 14/13 behind.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image & Likeness", plus Opendorse/Influxer menu items.',
+      },
+    steal: 'A "WIAC Network" header pill names the conference stream at scan height — the WIAC model.',
+  },
+  // UW-Platteville — id 1108 (homepage capture only, 2026-12-16)
+  1108: {
+    schoolId: 1108,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'present, undated tiles.',
+        social: 'utility icons; embedded "#SWINGTHEAXE" stream, undated posts.',
+      },
+    pillars: {
+        tickets: 'prominent — main-nav "TICKETS" plus promo tile "Buy Tickets"/"Buy Now".',
+        sportHub: 'Hero: fresh — "OHLINGER EARNS AFCA FIRST TEAM ALL-AMERICA HONORS", December 15; Dec 15/14/14/12 rail.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: buried menu "NAME, IMAGE AND LIKENESS (NOCAP)".',
+      },
+    steal: 'Main-nav TICKETS plus a Buy Now promo tile is double placement done right.',
+  },
+  // UW-River Falls — id 1109 (homepage capture only, 2026-12-16)
+  1109: {
+    schoolId: 1109,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'none dedicated.',
+        photos: 'menu links only.',
+        social: 'nav icons only; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "TICKETS" plus per-event buy links.',
+        sportHub: 'Hero: undated — "Born to be a Falcon", no dates on any Top Story; headline detached from image.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: buried menu "INFLUXER (NIL)".',
+      },
+    steal: '"WIAC NETWORK" in the fan menu names the conference stream.',
+  },
+  // UW-Stevens Point — id 1110 (homepage capture only, 2026-12-16)
+  1110: {
+    schoolId: 1110,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'present, newest 11/30/26.',
+        photos: 'absent; empty slideshow/awards regions.',
+        social: 'header and footer icons; Instagram-only stream, truncated captions.',
+      },
+    pillars: {
+        tickets: 'menu "Ticket Information" plus one per-event buy link.',
+        sportHub: 'Hero: fresh lead — men\'s soccer Academic All-American story, Dec 15, 2026; stale pinned app story dated Mar 31, 2025 sits second in the grid.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "Name, Image, Likeness".',
+      },
+    steal: 'A Dec 15 lead is current; unpin the March 2025 app story beside it.',
+  },
+  // UW-Stout — id 1111 (homepage capture only, 2026-12-16)
+  1111: {
+    schoolId: 1111,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: '"Video Zone" undated, duplicated item, includes a 2024 title.',
+        photos: 'menu link only.',
+        social: 'utility icons; no embed.',
+      },
+    pillars: {
+        tickets: 'menu "TICKET INFORMATION".',
+        sportHub: 'Hero: undated — "GIFFEN AND BUSS SELECTED AS WIAC ATHLETES OF THE WEEK", no date on any slide.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "NAME, IMAGE, LIKENESS" spelled out.',
+      },
+    steal: 'Date the hero slides; athlete-of-the-week honors need a week.',
+  },
+  // UW-Whitewater — id 1112 (homepage capture only, 2026-12-16)
+  1112: {
+    schoolId: 1112,
+    audited: '2026-12-16',
+    media: {
+        audio: 'No audio or listen presence recorded on the homepage.',
+        video: 'present, dated Dec 5/5 and Nov 28, 2026 highlights.',
+        photos: 'link only.',
+        social: 'nav icons; dedicated SOCIAL section with Instagram carousel, truncated captions.',
+      },
+    pillars: {
+        tickets: 'absent (only the headline metaphor).',
+        sportHub: 'Hero: dated — "Semifinal Ticket Punched! Warhawks Take Down SJU in Quarterfinal", December 12, 2026; Dec 11/10/9 rail.',
+        roster: 'Roster pages were not part of this homepage capture — no live notes yet.',
+        giving: 'Giving pages were not part of this homepage capture — no live notes yet. NIL: menu "UW-Whitewater NIL Policy".',
+      },
+    steal: 'Dated December highlight videos beside a Dec 12 hero keep the page current.',
   },
 }
 

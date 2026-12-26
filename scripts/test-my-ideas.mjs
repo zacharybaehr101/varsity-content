@@ -80,7 +80,7 @@ check('addIdeaToChecklist twice does not duplicate', add.added === 0 && add.item
 reset()
 store.set('vc-my-ideas', JSON.stringify([
   { schoolId: 3, ideaKey: '3-floating-ticket-pane', savedAt: '2026-11-14T00:00:00.000Z' },
-  { schoolId: 999, ideaKey: '999-some-idea', savedAt: '2026-11-14T00:00:00.000Z' },
+  { schoolId: 9999, ideaKey: '9999-some-idea', savedAt: '2026-11-14T00:00:00.000Z' },
 ]))
 const migrated = myIdeas.loadSaved()
 check('legacy save migrates to full record', migrated[0].angle === 'Floating ticket pane' && migrated[0].evidence.toLowerCase().includes('floating ticket') && migrated[0].unresolved === false, JSON.stringify(migrated[0]))
